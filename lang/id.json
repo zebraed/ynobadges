@@ -5812,7 +5812,8 @@
       "condition": "Use the Fairy or Spacesuit effects near the duo in the Patchwork Playroom of The Pansy Path"
     },
     "water_edge_check_park": {
-      "name": "Ultramarine Chamber",
+      "name": "Indigo Edge",
+      "description": "A luminous threshold... of light.",
       "condition": "Reach the Blue Checkered Park in Water's Edge"
     },
     "faceless_endless_apartments": {
@@ -8507,8 +8508,8 @@
       "condition": "Visit Beyond"
     },
     "visit_calico_forest": {
-      "name": "Meowing Forest",
-      "description": "Home is where the cats are.",
+      "name": "Purradise",
+      "description": "Meow? Meow.",
       "condition": "Visit Calico Forest"
     },
     "visit_dazzling_garden": {
@@ -8547,8 +8548,8 @@
       "condition": "Get sent to the secret room in Fliperama Hall by the security in the basement."
     },
     "hemlock_lab_girl": {
-      "name": "Research Log-00000",
-      "description": "65 98 115 111 108 117 116 101 108 121 32 100 111 32 110 111 116 32 108 101 116 32 116 104 97 116 32 100 97 116 97 32 98 101 32 108 101 97 107 101 100 32 116 111 32 116 104 101 32 111 117 116 115 105 100 101 46",
+      "name": "Lonely Experiment",
+      "description": "Do not allow unauthorized personnel to enter the ██████████ ████. DO NOT allow anyone to see ███ ████. You must remember that ███ ██ ███ ██████ ██████████. Failure to comply will result in ██████ ██████████. ",
       "condition": "Find the girl in the Hemlock Lab"
     },
     "jazz_station_peace": {
@@ -9575,8 +9576,8 @@
       "condition": "Get caught by the sister chasers in Sunlit Winter Woods"
     },
     "tt_waters_edge": {
-      "name": "Indigo Edge",
-      "description": "A luminous threshold... of light.",
+      "name": "Gateway Edge",
+      "description": "A penumbral threshold... of darkness.",
       "condition": "Reach the final room in Water's Edge in {TIME} or less in Time Trial Mode"
     },
     "visit_amorphous_maroon_space": {
@@ -9641,7 +9642,7 @@
     "calico_forest_statues": {
       "name": "Calico Statues Call",
       "description": "I say AWOO! You say NYAA!",
-      "condition": "View the cat statues' reactions to the Wolf and Chainsaw effects",
+      "condition": "View the Cat Statues' reactions to the Wolf and Chainsaw Effects",
       "checkbox": {
         "calico_forest_statues_wolf": "Wolf",
         "calico_forest_statues_chainsaw": "Chainsaw"
@@ -9788,6 +9789,135 @@
       "name": "Cure Mint",
       "description": "The green earth of tranquility is my strength, you should try it sometime. ♡",
       "condition": "See the weird tree in Mint Town"
+    },
+    "hyoukaku_woodwind_isles": {
+      "name": "Ice Lady",
+      "condition": "See Hyoukaku in Woodwind Isles"
+    },
+    "rainy_town_visit": {
+      "name": "Unfading Flame",
+      "description": "Light the flame, so it may shine through the rain.",
+      "condition": "Visit Rainy Town"
+    },
+    "buy_himawaris_hat": {
+      "name": "This is for You",
+      "description": "You look so cute!",
+      "condition": "Purchase and wear Ms. Himawari's Hat from her shop at the Garden Festival"
+    },
+    "effect_the_rainbow_axis": {
+      "name": "Hue Shift",
+      "description": "Feel the rainbow!",
+      "condition": "See all the reactions to different effects in Rainbow Axis"
+    },
+    "pro_2kki_gamer_surreal": {
+      "name": "A True Gamer",
+      "condition": "Visit the Gamer's Room in Surreal Ruins World"
+    },
+    "flooded_baths_blue_thing": {
+      "name": "Blood Bath",
+      "condition": "See the large blue creature open its eye in Flooded Baths"
+    },
+    "visit_new_japan_town": {
+      "name": "Dream-Runner 2099",
+      "description": "Streetkid, Corpo-Rat, Nomad, Dreamer- Everyone's got something to find here in the City of Tomorrow.",
+      "condition": "Visit New Japan Town"
+    },
+    "2kki_beret_twins": {
+      "name": "The Twins of the Dark & Snow",
+      "description": "Despite the Snowfall, we will still be together in our hearts",
+      "condition": "Interact with both of the Beret Twins "
+    },
+    "aerogel_airport_cliff": {
+      "name": "Sorrowful Winter",
+      "description": "A lonely cliff beneath an endless winter sky",
+      "condition": "Visit the cliff subarea in Aerogel Airport"
+    },
+    "ninetails_reactions": {
+      "name": "Nine Tails of Silver",
+      "description": "Amidst a lake of crimson lilies, only the white fox shone.",
+      "condition": "Interact with Ninetails with the Fairy and Child effect in Red Lily Lake"
+    },
+    "ch_reflections": {
+      "name": "Urotuki in the Water Mirror",
+      "description": "The reflection of \"me\" on the water's surface",
+      "condition": "\"Visit the following locations where you can see Urotsuki's reflection in water: Water Lantern World, Shattered Lake, the tree subarea in Blood Cell Sea, and the glowing part of Gemstone Cave\"",
+      "checkbox": {
+        "glowing_gemstone_cave_b": "Gemstone Cave",
+        "tree_of_life_a": "Blood Cell Sea",
+        "visit_shattered_lake": "Shattered Lake",
+        "water_lantern_world": "Water Lantern World"
+      }
+    },
+    "apple_prison_jail": {
+      "name": "You’re the Apple of my Eye",
+      "description": "And I’ll never let you go…",
+      "condition": "Visit the Apple Prison and get inside the jail cell"
+    },
+    "aerogel_airport_cockpit": {
+      "name": "Sparkling Night View",
+      "description": "Enjoy the view from a special seat!",
+      "condition": "View the cockpit in Aerogel Airport"
+    },
+    "calcarina_sea_variations": {
+      "name": "Calcarina Days",
+      "description": "But don't fret, you get to go to the beach during any time and season! We've got you covered.",
+      "condition": "See all versions of Calcarina Sea."
+    },
+    "dojo_space_fireless": {
+      "name": "Urotsuki And The Tale of Space",
+      "description": "It is only with the heart that one can see rightly.",
+      "condition": "Visit the Dojo's space area."
+    },
+    "rice_paddy": {
+      "name": "Walking along the furrows",
+      "description": "Being out in this rain brings back memories of those days.",
+      "condition": "Visit Rice paddy"
+    },
+    "whirl_world": {
+      "name": "Thoughts Spinning",
+      "description": "A sweet dream of berry sauce and white cream",
+      "condition": "Visit Whirl World"
+    },
+    "wine_cellar_visit": {
+      "name": "Walky Winery",
+      "description": "Aged like fine wine.",
+      "condition": "Visit Wine Cellar"
+    },
+    "ch_visit_lake_worlds": {
+      "name": "Golden Reed and Little Droplet",
+      "description": "I'm half crazy, all for the lakes of you.",
+      "condition": "Visit the following lake worlds: Aurora Lake, Crystal Lake, Dark Pagoda Lake, Firefly Lake, Fossil Lake, Lake of Bones, Luminous Lake, Red Lily Lake, Rotten Fish Lake, Shattered Lake, Shell Lake, Sprite Lake, Underground Lake, & Weeping Lake",
+      "checkbox": {
+        "aurora_lake": "Aurora Lake",
+        "crystal_lake_2kki": "Crystal Lake",
+        "dark_pagoda_lake": "Dark Pagoda Lake",
+        "firefly_lake": "Firefly Lake",
+        "fossil_lake": "Fossil Lake",
+        "lake_of_bones": "Lake of Bones",
+        "luminous_lake": "Luminous Lake",
+        "red_lily_lake": "Red Lily Lake",
+        "rotten_fish_lake": "Rotten Fish Lake",
+        "shell_lake": "Shell Lake",
+        "underground_lake": "Underground Lake",
+        "visit_shattered_lake": "Shattered Lake",
+        "visit_sprite_lake": "Sprite Lake",
+        "weeping_lake": "Weeping Lake"
+      }
+    },
+    "dice_effect": {
+      "name": "Dice To Meet You",
+      "description": "I’ll roll and i’ll roll, till I change my luck..",
+      "condition": "Obtain the dice effect. If you have already unlocked it, return to Acerola World"
+    },
+    "snowy_forest": {
+      "name": "Rough Winter",
+      "description": "Why is the winter so rough here..",
+      "condition": "Visit the main area of Snowy Forest"
+    },
+    "visit_candy_land": {
+      "name": "The Great Gingerbread Adventure",
+      "description": "Sugary dreams and licorice schemes",
+      "condition": "Visit Candyland"
     }
   },
   "flow": {
@@ -11029,6 +11159,16 @@
       "name": "Warmth of God",
       "description": "Won't you pray with me?",
       "condition": "See the Prayer event in Ice Chapel"
+    },
+    "ud_starlit_road_behind": {
+      "name": "The Star Beyond the Ruins",
+      "description": "Even where no one remained, the stars had not gone dark.",
+      "condition": "Visit the area behind the Geschäft in Starlit Road"
+    },
+    "weird_haus": {
+      "name": "Weird House",
+      "description": "Once upon a time, lived a little Totsu in a very weird, little house.",
+      "condition": "Visit the Weirdhaus in Berdplace"
     }
   },
   "braingirl": {
@@ -11152,6 +11292,11 @@
       "name": "The Weirdo That Comes Out At Midnight",
       "description": "What was that",
       "condition": "See the Midnight Yellowman in Mikan's Bedroom during midnight."
+    },
+    "bg_tanuki_towel": {
+      "name": "Fluffy Towel, Cozy Onsen~",
+      "description": "Towel? Check. Swimsuit? Check. Cozy bath time? Absolutely!",
+      "condition": "Wear a towel on your head at the Tanuki Woods Hot Springs"
     }
   },
   "amillusion": {
@@ -11303,8 +11448,8 @@
       "condition": "Reach the Holy Sea"
     },
     "ninas_outpost": {
-      "name": "Disused Groundwork",
-      "description": "What is she researching?",
+      "name": "Abandoned Facility",
+      "description": "Can this place be used for researching?",
       "condition": "Visit Nina's Outpost"
     },
     "pure_creativity": {
@@ -11401,6 +11546,11 @@
       "name": "Omnipresent Meow-Meow",
       "description": "He’s here, he’s there, he's everywhere, who you gonna call? Omnipresent Meow-Meow",
       "condition": "Interact with the cat in both parts of Dreaming Lozère"
+    },
+    "givregel_chase_end": {
+      "name": "Blade of the Azure Flame",
+      "description": "His blade burns with a flame no darkness can extinguish.",
+      "condition": "Complete the Givregel Village chase event"
     }
   },
   "muma": {
@@ -12852,6 +13002,11 @@
       "name": "A True Work Of Art",
       "description": "I am so Lucky to witness this masterpiece!",
       "condition": "Interact with Lucky while looking like her with the Ice Sculpture effect"
+    },
+    "stormy_tower_npc": {
+      "name": "85cm radius is the distance that I can reach",
+      "description": "Someday, when I get worn out from spinning, please be by my side.",
+      "condition": "Interact with the NPC in Stormy Towers"
     }
   },
   "tsushin": {
@@ -13570,6 +13725,10 @@
       "name": "CMYKRGB",
       "description": "My eyes hurt whenever I see you like this.",
       "condition": "Obtain the Primary Colors effect. If you have already unlocked it, return to where it can be found in Monochrome City."
+    },
+    "see_angel_monochrome": {
+      "name": "Shadow Angel",
+      "condition": "See the Angel event in Monochrome Islands"
     }
   },
   "oneshot": {
@@ -14250,6 +14409,11 @@
       "name": "Waves of Starless Sea",
       "description": "Beyond the dark and rolling sea of doubt, there is a beacon of light that never goes out.",
       "condition": "Visit the seaside area of Noir"
+    },
+    "fish_bar_bioluminiscent": {
+      "name": "Drowning in my feelings",
+      "description": "You are the only fish in the sea for me",
+      "condition": "Visit the fish room in Bioluminiscent Ocean"
     }
   },
   "okuri": {
@@ -14348,6 +14512,11 @@
       "name": "Blooming bud of early spring",
       "description": "I hope this young plant grows to be healthy and strong.....",
       "condition": "Obtain the Fuki Shoot effect. If you have already obtained it, return to where it can be found in the Garden."
+    },
+    "okuri_snow_effect": {
+      "name": "Snowball",
+      "description": "Just a fluffy cute little snowball",
+      "condition": "Obtain the Snow effect. If already obtained, return to where you have done so."
     }
   },
   "scarynikki": {
@@ -14412,6 +14581,16 @@
       "name": "Blood Thirsty Knight",
       "description": "Thanks bro.",
       "condition": "Save the knight with a Big Blood in the Swamp Cave"
+    },
+    "space_ending": {
+      "name": "Skies Forever Blue",
+      "description": "Ever since I laid my eyes on you...",
+      "condition": "Defeat the Moon Boss and see the ending of Space Funeral."
+    },
+    "become_fish": {
+      "name": "Phish",
+      "description": "And now, time for your SUITABLY IRONIC PUNISHMENT!",
+      "condition": "Get turned into a fish by the Genie in Space Funeral"
     }
   }
 }
