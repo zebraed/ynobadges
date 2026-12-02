@@ -536,7 +536,8 @@
       "condition": "获得小人效果。若已解锁，请返回Candle World。"
     },
     "severed_head_effect": {
-      "name": "斩首",
+      "name": "Beheaded",
+      "description": "Can you please find my body...?",
       "condition": "获得头颅效果。若已解锁，请返回Guillotine World。"
     },
     "spaceship_crash_event": {
@@ -4055,8 +4056,8 @@
       "condition": "在计时模式在{TIME}以内到达House Over the Rainbow中的Black Rose World"
     },
     "frozen_glade": {
-      "name": "酷酷的林间空地",
-      "description": "我真想喝一口河水……",
+      "name": "Travesty",
+      "description": "An abundance of snowflakes.",
       "condition": "抵达Frozen Glade"
     },
     "vm_kitsune_residence": {
@@ -4763,8 +4764,8 @@
       }
     },
     "cube_of_sweets": {
-      "name": "Cubic Sweets",
-      "description": "现有3种口味！",
+      "name": "Cake Selection",
+      "description": "Strawberry, Chocolate, Crepe... I don't know which one I want!",
       "condition": "抵达Cube of Sweets"
     },
     "glitch_hell": {
@@ -5621,8 +5622,7 @@
       "condition": "看到Binary World被电线缠绕的女性"
     },
     "bear_n_bot_flooded_baths": {
-      "name": "熊&机器人",
-      "description": "浸水浴最受欢迎的武装饮料商！",
+      "name": "A Drink For Every Nyan!!",
       "condition": "在Flooded Baths的饮料店与熊或机器人互动"
     },
     "moth_girl_moth_world": {
@@ -5660,8 +5660,8 @@
       "condition": "抵达Demoscene Tapestry Club"
     },
     "ghost_cafe_urban_under": {
-      "name": "亡灵住所",
-      "description": "把这里当成你家一样放松下来",
+      "name": "Wanna Chill with the Ghost?",
+      "description": "Would you care for a drink?",
       "condition": "抵达Urban Underworld：Ghost Cafe"
     },
     "akabeko_basement_oddities": {
@@ -5680,9 +5680,9 @@
       "condition": "在Poseidon Plaza欣赏刻托雕像"
     },
     "girl_dream_precint": {
-      "name": "报复",
-      "description": "保护你珍视的人们",
-      "condition": "在Dream Precinct锯掉青绿发色的侦探"
+      "name": "Nice try, Urotsuki",
+      "description": "You may have a chainsaw, but I have this sword...",
+      "condition": "Attempt to chainsaw the Police Chief in Dream Precinct"
     },
     "creature_downfall_garden_a": {
       "name": "揉捏者",
@@ -7319,7 +7319,7 @@
       "condition": "抵达Forgotten Station"
     },
     "house_of_vases": {
-      "name": "精致陶瓷",
+      "name": "Stylish Ceramics",
       "condition": "抵达House of Vases"
     },
     "rune_jade_dunes": {
@@ -7333,8 +7333,8 @@
       "condition": "抵达Pop Revoir"
     },
     "pink_house_pastel_dream_sea": {
-      "name": "海面下的粉屋子",
-      "description": "当你看向天空，会看到一只兔兔在欢快地到处蹦跶，大口吃着房子周围的草",
+      "name": "Secret Pink House in the Pastel Vibrant Sea",
+      "description": "Having fun moving to the left over and over again?",
       "condition": "抵达Pastel Dream Sea：Sargat Layer的粉色房屋"
     },
     "city_of_revival_main": {
@@ -7664,8 +7664,8 @@
       "condition": "在Cactus Islands的镜湖遇见Lavender"
     },
     "2kki_bluescreen": {
-      "name": "GPU崩溃",
-      "description": "哦不…… :(",
+      "name": "我才刚把你修好！",
+      "description": "我花了900梦才把它修好的！骗钱啊这是！:(",
       "condition": "抵达Blue Screen Void"
     },
     "system_sounds_5": {
@@ -8278,8 +8278,7 @@
       "condition": "抵达Silhouette Road"
     },
     "stone_hand_land_visit_ok": {
-      "name": "石手平原，Okay",
-      "description": "跟主题8契合不错, okay。",
+      "name": "Pale at Peace",
       "condition": "抵达Stone Hand Flatland"
     },
     "painted_landscape_visit": {
@@ -8602,12 +8601,13 @@
       "condition": "在Coral Shoal与Morita互动"
     },
     "trombone_effect": {
-      "name": "黄金乐器",
-      "description": "嘟嘟",
+      "name": "Silly Little Tunes",
+      "description": "The Goofy Urotsuki Band",
       "condition": "获得效果长号。若已获得，请返回Baddies Bar或Acoustic Lounge获得该效果处。"
     },
     "visit_muffin_spice": {
-      "name": "香料松饼",
+      "name": "Falls Ballade",
+      "description": "Sugar, spice, and everything nice! Wait, are teleporters also an addition to the flavor?",
       "condition": "抵达Muffin Spice World"
     },
     "visit_sunset_mesa": {
@@ -9141,8 +9141,8 @@
       }
     },
     "ch_train_worlds": {
-      "name": "记忆、梦境与铁道",
-      "description": "从早到晚一边观察火车和铁道一边回想旅程，走向旅途的终点。",
+      "name": "Railfan Girl",
+      "description": "Trains will never leave my heart!",
       "condition": "抵达以下含有火车和铁道的区域：Promnesic Terminal、Old Train Station、Train Tracks、Amplitude、Forgotten Station、Crimson District、Dark Forest、Fragmented Station、Crossing Forest、Labyrinth of Dread、Stereo Station、Frozen Smile World、Underground Subway、Rice Field、Wooded Lakeside A、Ticking Blackout Zone、Octagonal Grid Hub (Colorless Pier)",
       "checkbox": {
         "forgotten_station": "Forgotten Station",
@@ -9773,7 +9773,7 @@
       "condition": "弹奏Tessellation Terrace的钢琴"
     },
     "tessellation_terrace_sky": {
-      "name": "Tessera Continuum",
+      "name": "镶嵌连续体",
       "description": "这一切都将归于尘土，只有记忆会留下……",
       "condition": "在Tessellation Terrace看到天空区域"
     },
@@ -9845,7 +9845,7 @@
       "condition": "在Red Lily Lake使用小孩效果和妖精效果与九尾狐互动"
     },
     "ch_reflections": {
-      "name": "水镜中的Urotuki",
+      "name": "水镜中的Urotsuki",
       "description": "“我”在水面上的倒影",
       "condition": "\"抵达以下可以在水中看到Urotsuki倒影的地点：Water Lantern World、Shattered Lake、Blood Cell Sea中有树木的子区域、Gemstone Cave中发光的区域\"",
       "checkbox": {
@@ -9891,9 +9891,9 @@
       "condition": "抵达Wine Cellar"
     },
     "ch_visit_lake_worlds": {
-      "name": "Golden Reed and Little Droplet",
-      "description": "I'm half crazy, all for the lakes of you.",
-      "condition": "Visit the following lake worlds: Aurora Lake, Crystal Lake, Dark Pagoda Lake, Firefly Lake, Fossil Lake, Lake of Bones, Luminous Lake, Red Lily Lake, Rotten Fish Lake, Shattered Lake, Shell Lake, Sprite Lake, Underground Lake, & Weeping Lake",
+      "name": "金色芦苇与小小水滴",
+      "description": "为了湖，我变成浪人模样。",
+      "condition": "抵达以下湖泊世界：Aurora Lake、Crystal Lake、Dark Pagoda Lake、Firefly Lake、Fossil Lake、Lake of Bones、Luminous Lake、Red Lily Lake、Rotten Fish Lake、Shattered Lake、Shell Lake、Sprite Lake、Underground Lake、Weeping Lake",
       "checkbox": {
         "aurora_lake": "Aurora Lake",
         "crystal_lake_2kki": "Crystal Lake",
@@ -9912,19 +9912,209 @@
       }
     },
     "dice_effect": {
-      "name": "Dice To Meet You",
-      "description": "I’ll roll and i’ll roll, till I change my luck..",
-      "condition": "Obtain the dice effect. If you have already unlocked it, return to Acerola World"
+      "name": "“幸”会",
+      "description": "我会不停转动骰子，直到我成功转运……",
+      "condition": "获得骰子效果。若已解锁，请返回Acerola World"
     },
     "snowy_forest": {
-      "name": "Rough Winter",
-      "description": "Why is the winter so rough here..",
-      "condition": "Visit the main area of Snowy Forest"
+      "name": "严冬",
+      "description": "为什么这里的冬天这么冷……",
+      "condition": "抵达Snowy Forest的主区域"
     },
     "visit_candy_land": {
-      "name": "The Great Gingerbread Adventure",
-      "description": "Sugary dreams and licorice schemes",
-      "condition": "Visit Candyland"
+      "name": "姜饼人大冒险",
+      "description": "砂糖梦境与甘草计划",
+      "condition": "抵达Candyland"
+    },
+    "candlestick_world": {
+      "name": "黑暗、阴暗的世界里有着一根孤独的蜡烛……",
+      "condition": "抵达Candlestick World"
+    },
+    "ch_theatre_worlds": {
+      "name": "演出法",
+      "description": "你会参演我的戏剧吗？",
+      "condition": "抵达以下剧院相关世界：Theatre World、Drains Theater: The Cinema、Story Theatre、Dark Room的剧场、Snow White Field: Puppet's Theatre、Chainlink Lees的环形剧场、Planetarium的剧场",
+      "checkbox": {
+        "mechanical_heart": "Chainlink Lees的环形剧场",
+        "dark_room_theatre": "Dark Room的剧场",
+        "drains_theatre_cinema": "Drains Theater: The Cinema",
+        "planetarium_theatre": "Planetarium的剧场",
+        "puppet_theatre_swf": "Snow White Field: Puppet's Theatre",
+        "story_theatre": "Story Theatre",
+        "visit_theatre_world": "Theatre World"
+      }
+    },
+    "escape_flesh_dungeon": {
+      "name": "血肉软嫩，利刃骇人",
+      "description": "切割肌腱与粉碎骨骼的轮回。",
+      "condition": "在时间耗尽之前逃出Flesh Dungeon"
+    },
+    "jukebox_bug_maze": {
+      "name": "音律之大方尖碑",
+      "description": "这块石头知道什么叫滚石！",
+      "condition": "与Bug Maze的点唱机石头互动"
+    },
+    "monochrome_ranch": {
+      "name": "咯咯哞哞",
+      "condition": "抵达Monochrome Ranch"
+    },
+    "visit_escher_path": {
+      "name": "星系间的果冻立方！",
+      "description": "现在有了一整条口味构成的彩虹！",
+      "condition": "抵达Escher Path"
+    },
+    "blood_area_spiked_storm": {
+      "name": "雪中流血的鸟",
+      "description": "谁知道他们经历了什么……",
+      "condition": "见证Spiked Storm中的血腥画面"
+    },
+    "collapsed_figure_glitch_aquarium": {
+      "name": "移动的白色，人影？",
+      "description": "挣扎与受苦——你在这里已经待了多久？",
+      "condition": "在Glitched Aquarium看到倒下的人影"
+    },
+    "interconnected_wire_world": {
+      "name": "共享连接",
+      "description": "这一切只需要电缆……",
+      "condition": "抵达Interconnected Wire World"
+    },
+    "monochrome_room_checktowers": {
+      "name": "通向某处的入口",
+      "description": "我不知道这是什么但是好可怕救救我。",
+      "condition": "抵达Checkered Towers的黑白房间"
+    },
+    "pasteldream_greengirl": {
+      "name": "错位",
+      "description": "哎哟，你干~嘛啊~",
+      "condition": "看到Pastel Dream Sea: Sunken Ship Mansion中绿发女孩的所有反应"
+    },
+    "tunnel_onigiri": {
+      "name": "寿司特快！",
+      "description": "好吧，虽然有这些黑暗的隧道，这里鱼类种群的状况却出奇的好！",
+      "condition": "在Tunnels看到饭团"
+    },
+    "virtual_city_halo_girl": {
+      "name": "来自虚拟城市的酷妹子",
+      "description": "难以捉摸的都市女孩",
+      "condition": "在Virtual City找到两个有光环的女孩"
+    },
+    "visit_circut_board": {
+      "name": "机上的库伦！！",
+      "description": "在软焊之前先保证所有东西都在正确位置上！",
+      "condition": "抵达Circuit Board"
+    },
+    "visit_vacant_rooms": {
+      "name": "像你一样的梦中人们的房间。",
+      "description": "\"透过尖角呼唤我的名字，我就会再次听到你的尖叫。\"",
+      "condition": "抵达Vacant rooms"
+    },
+    "arctic_house_event": {
+      "name": "瞎折腾然后发现了",
+      "description": "这就是你不应该玩电灯开关的原因。",
+      "condition": "在Arctic见证Hisui's House中的事件"
+    },
+    "elysium_big_sniper_pool": {
+      "name": "享受你永恒的休憩吧",
+      "description": "……但一切依然很痛苦",
+      "condition": "看到Elysium pools中趴着的巨大Sniper-san"
+    },
+    "forgotten_study_tenticles": {
+      "name": "蛄蛹到一边去！",
+      "description": "在某处的一个废弃研究所中，地上长出来的触手等待着你……",
+      "condition": "抵达Forgotten Study中的触手房间"
+    },
+    "paralell_hourglass": {
+      "name": "死亡时刻",
+      "description": "生命是短暂的；时间是死亡的同行者。",
+      "condition": "抵达Parallel Graveyard的沙漏处"
+    },
+    "visit_back_halls": {
+      "name": "边界之外。记忆之外。",
+      "description": "我感觉……我现在在自己应该待的地方……",
+      "condition": "抵达Back Halls"
+    },
+    "visit_laboratory_main": {
+      "name": "普通的实验室？",
+      "description": "这些怪大叔们到底在做什么实验啊……",
+      "condition": "抵达Laboratory的主区域"
+    },
+    "visit_woodwind_isles": {
+      "name": "喜悦微风",
+      "description": "迷失在崭新的广阔天地之间，木管乐器的和声在四周回荡。",
+      "condition": "抵达Woodwind Isles"
+    },
+    "abandoned_lightlady_tent": {
+      "name": "Mourning Light",
+      "description": "Such a comforting face in such an unfamiliar place... I wonder why everyone is here.",
+      "condition": "Visit the light lady tent in Abandoned Campsite"
+    },
+    "giant_crow_lady_bwh": {
+      "name": "Super Coffee Drinker Crow Deity",
+      "description": "What separates a god from a mortal, if both can appreciate the same simple pleasures?",
+      "condition": "See the giant crow lady in Black Wing Heaven"
+    },
+    "maiden_sunset_school_reactions": {
+      "name": "The sun sets in the west",
+      "description": "Are you watching the blackboard or the teacher?! Pay attention in class!!!",
+      "condition": "See all the reactions from the Shrine maiden teacher in Sunset School"
+    },
+    "monmon_lantern": {
+      "name": "I am going... to smoke you!",
+      "description": "Last words before I spark it?",
+      "condition": "Kill a monon with the Lantern effect in Marijuana Goddess World. If you have already done so, return to Marijuana Goddess World"
+    },
+    "pierside_girl_reactions": {
+      "name": "Let's play!",
+      "description": "This girl looks ghastly at first glance, but she’s actually creepy.",
+      "condition": "See all the reactions of the girl in Pierside Residence"
+    },
+    "visit_memory_town": {
+      "name": "Reise in die Vergangenheit",
+      "description": "Eins, Zwei, Drei, Vier, Fünf, Sechs, Sieben, Acht, Neun, Zehn.",
+      "condition": "Visit Memory Town"
+    },
+    "visit_sky_kingdoms": {
+      "name": "Restoration of What it Used to Be",
+      "description": "2 Kingdoms that ruled the sky; one in ruins, & one in paradise.",
+      "condition": "Visit Sky Kingdom and Restored S​ky Kingdom",
+      "checkbox": {
+        "visit_restored_sky_kingdom": "Restored S​ky Kingdom",
+        "visit_sky_kingdom": "Sky Kingdom"
+      }
+    },
+    "apple_blue_buildings": {
+      "name": "Good Apple",
+      "description": "\"I heard they made a song called Good Apple or something.\"",
+      "condition": "Interact with the green apple in Perfect Blue buildings"
+    },
+    "menu_type_109": {
+      "name": "Forever-Changing Symmetries",
+      "description": "\"Interact with the world and make it fractal out into time.\"",
+      "condition": "Obtain Menu Type 109. If you have already unlocked it, return to Kaleidoscope."
+    },
+    "menu_type_113": {
+      "name": "Finny Fun!",
+      "description": "It's always a great day for fishin'.",
+      "condition": "Give the girl in Lighthouse Cascades a fish. If you have already done so, return to Lighthouse Cascades"
+    },
+    "neon_tropics_big_fish": {
+      "name": "Sea-MYK",
+      "condition": "See the large sea creature in the top-right of Neon Tropics"
+    },
+    "neon_tropics_fish_rave": {
+      "name": "Ichthychoreology",
+      "description": "Fish friends on the dance floor!",
+      "condition": "See the Fish Rave dance event in Neon Tropics"
+    },
+    "visit_pastel_plains": {
+      "name": "I'm so happy!",
+      "description": "That I found Pastel Plains...",
+      "condition": "Visit Pastel Plains"
+    },
+    "visit_snow_black": {
+      "name": "Snow, Black",
+      "description": "The snow falls and the wind blows.",
+      "condition": "Visit Snow Black"
     }
   },
   "flow": {
@@ -10261,7 +10451,7 @@
     },
     "rust_menu": {
       "name": "锈忆",
-      "condition": "获得菜单主题锈(Rust)。若已解锁，请返回Back Yard。"
+      "condition": "获得菜单主题Rust。若已解锁，请返回Back Yard。"
     },
     "hooded_menace_sabi": {
       "name": "你确定他们不会认出我吗？",
@@ -11173,9 +11363,9 @@
       "condition": "抵达Starlit Road中Geschäft背后的区域"
     },
     "weird_haus": {
-      "name": "Weird House",
-      "description": "Once upon a time, lived a little Totsu in a very weird, little house.",
-      "condition": "Visit the Weirdhaus in Berdplace"
+      "name": "怪房子",
+      "description": "很久很久以前，有个小凸酱住在一座奇怪的、小小的房子里。",
+      "condition": "抵达Berdplace：Weirdhaus、"
     }
   },
   "braingirl": {
@@ -11301,9 +11491,9 @@
       "condition": "在午夜，在Mikan's Bedroom中见到Midnight Yellowman。"
     },
     "bg_tanuki_towel": {
-      "name": "Fluffy Towel, Cozy Onsen~",
-      "description": "Towel? Check. Swimsuit? Check. Cozy bath time? Absolutely!",
-      "condition": "Wear a towel on your head at the Tanuki Woods Hot Springs"
+      "name": "松软毛巾，舒适温泉~",
+      "description": "毛巾？准备好了。泳衣？准备好了。舒适的泡澡时间？那肯定的！",
+      "condition": "在Tanuki Woods：Hot Springs把毛巾放在头上"
     }
   },
   "amillusion": {
@@ -11470,8 +11660,8 @@
       "condition": "在Smugglers' Hideout的舞池上跳舞"
     },
     "amillusion_star": {
-      "name": "传送星",
-      "description": "效果1-1: 通关！",
+      "name": "我要成为大明星！（星！）",
+      "description": "《SIXTEEN》，演唱者是JY——哦算了吧这里是YNOProject…",
       "condition": "装备星星钥匙"
     },
     "yummy_crepes": {
@@ -11558,6 +11748,10 @@
       "name": "苍炎之刃",
       "description": "他的刀刃上燃烧着无法被任何黑暗熄灭的火焰。",
       "condition": "完成Givregel Village的追逐事件"
+    },
+    "golden_shamrock_key": {
+      "name": "黄金Danette奖",
+      "condition": "使用钥匙Shamrock变成黄金Danaë"
     }
   },
   "muma": {
@@ -11840,6 +12034,11 @@
       "name": "旋律中的脚步声",
       "description": "从黎明初启到夜幕降临，每一步都是一个音符。",
       "condition": "听完Sheet Music的整首歌"
+    },
+    "balloon_memory": {
+      "name": "We buy balloons... We let them go",
+      "description": "The staircase slips and fades... From the elevator you smile and wave",
+      "condition": "Obtain the balloon memory, if you have already obtained it, return to Monochrome Building"
     }
   },
   "genie": {
@@ -12041,7 +12240,7 @@
     "spear_of_fear_delusion": {
       "name": "以尖牙抵抗不可避免的命运",
       "description": "不要犹豫。在你面对恐惧之矛的地方站定。记住那穿透你心灵的恐惧，那差点破坏你的命运之卷将在此重写。",
-      "condition": "获得虚伪恐惧之矛。若已解锁，请返回Narrow Apartments获得该效果处。"
+      "condition": "获得虚物恐惧之矛。若已解锁，请返回Narrow Apartments获得该效果处。"
     },
     "qiu_qin_wake_up_train": {
       "name": "另一个我沉睡之处",
@@ -12056,7 +12255,7 @@
     "yes_qiu_slay": {
       "name": "面对杀戮者",
       "description": "在冻结之星的寒冷之下，你感受到了恐惧，你知道我在接近。",
-      "condition": "获得虚像杀戮者。若已获得，请返回Freezing Point。"
+      "condition": "获得虚物杀戮者。若已获得，请返回Freezing Point。"
     },
     "dg_sub_nexus": {
       "name": "世界之间的世界",
@@ -12075,7 +12274,7 @@
     "dg_golden_armor_effect": {
       "name": "黄金甲士",
       "description": "我会永远保护你的。",
-      "condition": "获得虚像黄金甲士。若已获得，请返回Golden Canopy获得该效果处。"
+      "condition": "获得虚物黄金甲士。若已获得，请返回Golden Canopy获得该效果处。"
     },
     "dg_freezing_point_blob": {
       "name": "失衡温度",
@@ -12091,6 +12290,11 @@
       "name": "连接之线",
       "description": "无论我们离得多远，我们都能经常见到对方。",
       "condition": "在梦鬼的Floating Cube RPG孤立区域中见到阴明和:|"
+    },
+    "fairy_delusion": {
+      "name": "精灵的安睡",
+      "description": "穿过淡紫的潮水，窥探之眼见到了闪耀的银发，在清风中飘舞，但你本是金发",
+      "condition": "在Star of Wise Sea B可以获得虚物精灵的位置装备该虚物"
     }
   },
   "mikan": {
@@ -12284,8 +12488,8 @@
       "condition": "见证结局#3"
     },
     "projector_room_muzou": {
-      "name": "后悔幻灯片",
-      "description": "观看你的错误",
+      "name": "后悔的幻灯片",
+      "description": "见证你的错误",
       "condition": "抵达Projector Room"
     },
     "torso_effect": {
@@ -12520,7 +12724,7 @@
       "condition": "进入Pastel Blocks World的星空房间"
     },
     "uv_dark_forest_cliff": {
-      "name": "Viola Nocturna",
+      "name": "夜之紫罗兰",
       "description": "孤崖上的紫罗兰。",
       "condition": "抵达Dark Forest的悬崖"
     },
@@ -13489,7 +13693,7 @@
     },
     "radio_cow_house": {
       "name": "音乐牛",
-      "description": "Cow beats to chill to",
+      "description": "瘫着听的牛牛节拍",
       "condition": "调查Breakfast World的Cow House里的收音机"
     },
     "book_star_dome": {
@@ -13667,8 +13871,8 @@
       "condition": "在Ice Temple触发飞行事件"
     },
     "ink_wash__iffect": {
-      "name": "黑白小可爱",
-      "description": "转瞬即逝",
+      "name": "你看上去有些暗淡",
+      "description": "你的颜色都去哪了？",
       "condition": "获得Ink Wash效果。若已获得，请返回Steel Wilds获得它的地方。"
     },
     "name_isolated_house": {
@@ -13730,8 +13934,8 @@
       "condition": "获得效果Primary Colors。若已解锁，请返回Monochrome City获得该效果处。"
     },
     "see_angel_monochrome": {
-      "name": "Shadow Angel",
-      "condition": "See the Angel event in Monochrome Islands"
+      "name": "影子天使",
+      "condition": "在Monochrome Islands见证天使事件"
     }
   },
   "oneshot": {
@@ -14184,8 +14388,8 @@
       "condition": "获得效果Rasta。若已解锁，请返回Cannabis Plains获得该效果处。"
     },
     "black_lake": {
-      "name": "我是不是太爱你了？",
-      "description": "我的心是一片被毒染黑的巨大湖泊",
+      "name": "Dream Sweet In Sea Major",
+      "description": "Drowning in a lake of my own despair. Yet I dream sweetly.",
       "condition": "抵达Black Lake"
     },
     "strange_tea_party": {
@@ -14239,7 +14443,7 @@
     },
     "just_smile_dog_aesprite": {
       "name": "微笑.ase",
-      "description": "嘻嘻你已经被勾勾诅咒了",
+      "description": "嘻嘻你已经被狗狗诅咒了",
       "condition": "在Sunset Skyscrapers找到神秘狗子"
     },
     "here_comes_the_bride": {
@@ -14282,7 +14486,7 @@
       "condition": "看到Illusion World的天使雕像"
     },
     "ly_night_market_event": {
-      "name": "Wrong move, Kodoko!",
+      "name": "你搞错了，Kodoko！",
       "condition": "见证Black Market的事件"
     },
     "ly_discomfort_bath_corpse": {
@@ -14346,7 +14550,7 @@
     },
     "ly_visit_sunset_skyscrapers": {
       "name": "ly_construct",
-      "description": "Aitsuki'的个人模组。",
+      "description": "Aitsuki的个人模组。",
       "condition": "抵达Sunset Skyscapers"
     },
     "ly_blooming_passage_kiko": {
@@ -14362,7 +14566,7 @@
     "ly_sansara_effect": {
       "name": "业报循环",
       "description": "轮回不止，川流不息……",
-      "condition": "获得效果Sansara effect。若已解锁，请返回Palliative Ward获得该效果处。"
+      "condition": "获得效果Sansara。若已解锁，请返回Palliative Ward获得该效果处。"
     },
     "ly_visit_black_streets": {
       "name": "在黑暗中发光的云朵之间",
@@ -14387,7 +14591,7 @@
     "ly_wingman_effect": {
       "name": "飞向远方",
       "description": "享受本次乘机！",
-      "condition": "获得效果Wingman effect。若已解锁，请返回Crimson Dunes。"
+      "condition": "获得效果Wingman。若已解锁，请返回Crimson Dunes。"
     },
     "ly_foam_world_house": {
       "name": "哦！香皂方块！",
@@ -14414,9 +14618,14 @@
       "condition": "抵达Noir的海滨区域"
     },
     "fish_bar_bioluminiscent": {
-      "name": "Drowning in my feelings",
-      "description": "You are the only fish in the sea for me",
-      "condition": "Visit the fish room in Bioluminiscent Ocean"
+      "name": "沉溺在自我的情感中",
+      "description": "你是这片海里我唯一的鱼",
+      "condition": "抵达Bioluminiscent Ocean的鱼房间"
+    },
+    "trauma_900": {
+      "name": "崩溃点",
+      "description": "你越深入，事情越糟。",
+      "condition": "值大于等于900时在Aitsuki's Room触发事件"
     }
   },
   "okuri": {
@@ -14557,6 +14766,11 @@
       "name": "我的终极炫酷剑！",
       "description": "这只是我真正力量的一个样本，嘿嘿……",
       "condition": "获得omega sword（在获得该效果处装备omega sword）"
+    },
+    "eyes_event_lightningtsuki_room": {
+      "name": "All Eyes On You",
+      "description": "Stop staring at me with them big ol' eyes!",
+      "condition": "View the Eyes event in Lightningtsuki's Room."
     }
   },
   "space": {
@@ -14591,9 +14805,14 @@
       "condition": "打败Moon Boss并见证Space Funeral的结局。"
     },
     "become_fish": {
-      "name": "Phish",
-      "description": "And now, time for your SUITABLY IRONIC PUNISHMENT!",
-      "condition": "Get turned into a fish by the Genie in Space Funeral"
+      "name": "菲sh",
+      "description": "现在，适合你的讽刺性惩罚时间到了！",
+      "condition": "在Space Funeral中被灯神变成一条鱼"
+    },
+    "blood_cavern": {
+      "name": "沼泽的另一侧",
+      "description": "不要让你的善良害了你……",
+      "condition": "进入邪恶的BLOOD cavern"
     }
   }
 }

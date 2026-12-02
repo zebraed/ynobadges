@@ -1,13 +1,13 @@
 {
   "ynoproject": {
     "badge_amulet": {
-      "name": "Амулет Собирателя значков",
-      "description": "Он меняется в соответствие с вашей темой.",
+      "name": "Амулет собирателя значков",
+      "description": "Он меняется в соответствии с вашей темой.",
       "condition": "Соберите не менее 100 значков (Скрытые не учитываются)."
     },
     "badge_amulet_2": {
-      "name": "Амулет Собирателя значков EX",
-      "description": "Он меняется в соответствие с вашей темой.",
+      "name": "Амулет собирателя значков EX",
+      "description": "Он меняется в соответствии с вашей темой.",
       "condition": "Соберите не менее 500 значков (Скрытые не учитываются)."
     },
     "mono": {
@@ -55,7 +55,7 @@
       "condition": "Завершите 75 походов Искателя торговых автоматов."
     },
     "vm_diamond": {
-      "name": "Алмазный Искатель Торговых Автоматов",
+      "name": "Алмазный искатель торговых автоматов",
       "condition": "Завершите 100 походов Искателя торговых автоматов."
     },
     "exp_amulet": {
@@ -155,7 +155,7 @@
     "face": {
       "name": "КьюуКьюу-кун",
       "description": "Не хотите-ли Массаж?",
-      "condition": "Спровоцируйте событие c ЛИЦОМ."
+      "condition": "Вызовите событие c ЛИЦОМ."
     },
     "glitch": {
       "name": "�� �������",
@@ -164,7 +164,7 @@
     },
     "mars": {
       "name": "Марс-сан",
-      "condition": "Посетите Марс-сана."
+      "condition": "Повстречайте Марс-сана."
     },
     "organoid": {
       "name": "Не убежишь",
@@ -536,13 +536,14 @@
       "condition": "Obtain the Midget effect. If you have already unlocked it, return to Candle World."
     },
     "severed_head_effect": {
-      "name": "Decapitation",
+      "name": "Beheaded",
+      "description": "Can you please find my body...?",
       "condition": "Obtain the Severed Head effect. If you have already unlocked it, return to Guillotine World."
     },
     "spaceship_crash_event": {
       "name": "Crashing Out",
       "description": "Perhaps waiting until AFTER we landed to check the structural integrity of the ship was a bad idea...",
-      "condition": "Посмотрите событие падения в Шаттле Масады."
+      "condition": "Просмотрите событие падения в Шаттле Масады."
     },
     "poniko_cat": {
       "name": "C'mere Adorable!",
@@ -592,27 +593,27 @@
   "2kki": {
     "compass": {
       "name": "Медаль путешественника",
-      "condition": "Complete expeditions to 25 unique locations"
+      "condition": "Совершите походы в 25 различных локаций"
     },
     "compass_bronze": {
       "name": "Бронзовая медаль путешественника",
-      "condition": "Complete expeditions to 50 unique locations"
+      "condition": "Совершите походы в 50 различных локаций"
     },
     "compass_silver": {
       "name": "Серебряная медаль путешественника",
-      "condition": "Complete expeditions to 100 unique locations"
+      "condition": "Совершите походы в 100 различных локаций"
     },
     "compass_gold": {
       "name": "Золотая медаль путешественника",
-      "condition": "Complete expeditions to 200 unique locations"
+      "condition": "Совершите походы в 200 различных локаций"
     },
     "compass_platinum": {
       "name": "Платиновая медаль путешественника",
-      "condition": "Complete expeditions to 400 unique locations"
+      "condition": "Совершите походы в 400 различных локаций"
     },
     "compass_diamond": {
       "name": "Алмазная медаль путешественника",
-      "condition": "Complete expeditions to 800 unique locations"
+      "condition": "Совершите походы в 800 различных локаций"
     },
     "uro_trophy_bronze": {
       "name": "Бронзовый трофей Уроцуки",
@@ -640,11 +641,11 @@
     },
     "dogboa": {
       "name": "Собоака",
-      "condition": "Увидьте хотя-бы мельком Собоаку в Sky Kingdom."
+      "condition": "Увидьте хотя бы мельком Собоаку в Sky Kingdom."
     },
     "haunted_mirror": {
       "name": "Проклятое зеркало",
-      "condition": "Просмотрите событие 'Женщина в зеркале' в Ocean Storehouse."
+      "condition": "Просмотрите событие \"Женщина в зеркале\" в Ocean Storehouse."
     },
     "neon_highway": {
       "name": "Неоновый сувенир",
@@ -653,7 +654,7 @@
     "crying_eyes": {
       "name": "100 Слёз",
       "description": "Они всё видели.",
-      "condition": "Используйте Глаз-Бомбу в Crying Eyes Cave в Cloudy World."
+      "condition": "Используйте Глаз-Бомбу в Пещере Плачущих Глаз в Cloudy World."
     },
     "black_king": {
       "name": "Чёрный король",
@@ -702,7 +703,7 @@
     "aooh": {
       "name": "Взор Аооха",
       "description": ";-82)77C%33,C)1)6+)C*631C&)=32(C-2C%,3+)/37C,397)",
-      "condition": "Спровоцируйте событие Аооха в Ahogeko's House"
+      "condition": "Вызовите событие \"Аооха\" в Ahogeko's House"
     },
     "snow_fairy": {
       "name": "Снежная фея",
@@ -723,7 +724,7 @@
     },
     "hakoko_prime": {
       "name": "Хакоко прайм",
-      "condition": "Доберитесь и поговорите с Хакоко за {TIME} или быстрее в Режиме на Время."
+      "condition": "Доберитесь до Хакоко и поговорите с ней за {TIME} или быстрее в Режиме на Время."
     },
     "lotus_waters_lesser": {
       "name": "Водяные цветы",
@@ -809,11 +810,11 @@
     },
     "circus_lesser": {
       "name": "Побег с выступления",
-      "condition": "Завершите событие Верховной жрицы."
+      "condition": "Завершите событие \"Верховная жрица\"."
     },
     "circus": {
       "name": "Величайшее выступление",
-      "condition": "Завершите событие Верховной жрицы, полностью избежав поимки."
+      "condition": "Завершите событие \"Верховная жрица\", полностью избежав поимки."
     },
     "snow_queen": {
       "name": "Снежная королева",
@@ -876,7 +877,7 @@
     },
     "hanako": {
       "name": "Ханако",
-      "condition": "Встретьте Ханако в Комнате лотосовой лампы на Misty Bridges."
+      "condition": "Встретьте Ханако в комнате с лотосовой лампой на Misty Bridges."
     },
     "oni_musume": {
       "name": "Они Мусуме",
@@ -885,12 +886,12 @@
     },
     "deserted_space": {
       "name": "Опустевшее место",
-      "description": "Неплохое место чтобы передохнуть.",
+      "description": "Неплохое место, чтобы передохнуть.",
       "condition": "Найдите секретную комнату в Ruined Garden."
     },
     "moai_bro": {
       "name": "Моаи, братан!",
-      "description": "Выпустите моего братюню Моая, он ни в чём не виноват",
+      "description": "Выпустите моего братюню Моая, он ни в чём не виноват!",
       "condition": "Войдите в Тюрьму братана Моая в Sea of Clouds."
     },
     "hebiko": {
@@ -907,14 +908,14 @@
       }
     },
     "cosmic_cube": {
-      "name": "Cubes Of Cosmos",
-      "description": "Prisms of infinity in a glittering galactic garden",
+      "name": "Кубы космоса",
+      "description": "Призмы бесконечности в сверкающем галактическом саду.",
       "condition": "Доберитесь до Cosmic Cube World."
     },
     "firehead": {
       "name": "Огнеголовый",
       "description": "Пламя вечеринки не затухнет даже в глубинах моря.",
-      "condition": "Спровоцируйте событие Морского диско в Aquatic Cube City."
+      "condition": "Вызовите событие \"Морское диско\" в Aquatic Cube City."
     },
     "rusted_factory_lesser": {
       "name": "Грязные шестерни",
@@ -931,8 +932,8 @@
       "condition": "Доберитесь до Sea Lily World."
     },
     "noranyan": {
-      "name": "Meow?",
-      "description": "This is one cool cat...",
+      "name": "Мяу?",
+      "description": "Какой классный кот...",
       "condition": "Поговорите с Нораняном в Sofa Room."
     },
     "cheese": {
@@ -941,7 +942,7 @@
     },
     "heart_jar": {
       "name": "Хрупкая любовь",
-      "condition": "Спровоцируйте безвременную кончину доктора в Shop Ruins."
+      "condition": "Вызовите безвременную кончину доктора в Shop Ruins."
     },
     "flooded_garden": {
       "name": "Затопленный сад",
@@ -950,7 +951,7 @@
     "biplane": {
       "name": "Биплан",
       "description": "Взлетаем!",
-      "condition": "Спровоцируйте событие Полёта в Urotsuki's Dream Apartments."
+      "condition": "Вызовите событие \"Полёт\" в Urotsuki's Dream Apartments."
     },
     "rainy_docks_girl": {
       "name": "Обитатель острова снов",
@@ -985,7 +986,7 @@
       "condition": "Войдите в Paradise."
     },
     "effects_speedrun": {
-      "name": "Мне через час на работу, но мне надо пройти 2kki!",
+      "name": "Через час на работу, но мне надо пройти 2kki!",
       "condition": "Проснитесь со всеми эффектами сброшенными за {TIME} или быстрее в Режиме на Время."
     },
     "sweets_musume": {
@@ -1007,10 +1008,10 @@
     },
     "hydrangea_skull": {
       "name": "Череп с гортензией",
-      "condition": "Используйте Очки или Надгробие, чтобы увидеть обитателей Ancient Hydrangea City."
+      "condition": "Используйте эффект Очков или Надгробия, чтобы увидеть обитателей Ancient Hydrangea City."
     },
     "originator_garden": {
-      "name": "Secrets Unraveled",
+      "name": "Разгаданные тайны",
       "condition": "Войдите в основную зону Originator Garden."
     },
     "bsides": {
@@ -1051,7 +1052,7 @@
     },
     "mechanical_heart": {
       "name": "Конец",
-      "condition": "Посмотрите на Выступление механического сердца в Chainlink Lees."
+      "condition": "Посмотрите на выступление механического сердца в Chainlink Lees."
     },
     "scenery": {
       "name": "Далёкий вид",
@@ -1077,7 +1078,7 @@
     },
     "opal_archives": {
       "name": "Блестящая академия",
-      "condition": "Спровоцируйте событие Бального танца в Opal Archives."
+      "condition": "Вызовите событие \"Бальный танец\" в Opal Archives."
     },
     "unamused": {
       "name": "Невесёлое",
@@ -1111,7 +1112,7 @@
     },
     "decrepit_smile": {
       "name": "Вялая улыбка",
-      "condition": "Дотроньтесь с эффектом Надгробия до Теневой леди в Decrepit Village."
+      "condition": "Дотроньтесь до теневой леди в Decrepit Village с эффектом Надгробия."
     },
     "nostalgic_house": {
       "name": "Дом спящей",
@@ -1148,15 +1149,15 @@
     "cat_cemetary": {
       "name": "Вечная любовь",
       "description": "Настоящей любви никогда не суждено погибнуть.",
-      "condition": "Используйте Очки возле Серого кота на скамейке в Cat Cemetery."
+      "condition": "Используйте эффект Очков возле серого кота на скамейке в Cat Cemetery."
     },
     "huyure": {
       "name": "Хьюре-чан",
-      "condition": "Посетите Хьюре-чан на Dream Beach."
+      "condition": "Повстречайте Хьюре-чан на Dream Beach."
     },
     "lobster": {
-      "name": "Get Lobstered",
-      "description": "Lobster? I hardly know her...",
+      "name": "Лови лобстера",
+      "description": "Шёл лобстер по лесу, видит — бассейн горит...",
       "condition": "Войдите в бассейн в Flooded Baths."
     },
     "chandelier": {
@@ -1165,16 +1166,16 @@
     },
     "red_rock_caves": {
       "name": "Сны роз",
-      "condition": "Завершите событие Сна роз в Red Rock Caves."
+      "condition": "Завершите событие \"Сон роз\" в Red Rock Caves."
     },
     "paint": {
       "name": "Вихрь красок",
-      "condition": "Завершите событие комнаты со скульптурой в Graveyard World."
+      "condition": "Завершите событие \"Комната со скульптурой\" в Graveyard World."
     },
     "odorika": {
       "name": "Танец фонарей",
       "description": "Её ритм неплох!",
-      "condition": "Спровоцируйте полноэкранное событие танца Одорики эффектом Жрицы."
+      "condition": "Вызовите полноэкранное событие \"Танец Одорики\" эффектом Жрицы."
     },
     "akama": {
       "name": "Дуэль ведьм",
@@ -1220,7 +1221,7 @@
     },
     "mosenite": {
       "name": "Ямато-э",
-      "description": "Идя сквозь ушедшие века",
+      "description": "Путь сквозь ушедшие века.",
       "condition": "Доберитесь до Heian Era Village."
     },
     "heart": {
@@ -1269,9 +1270,9 @@
       "condition": "Доберитесь до определённой комнаты в Never-Ending Hallway."
     },
     "haniwa": {
-      "name": "Танец Ханивы",
+      "name": "Танец ханивы",
       "description": "Взгляни на неё!",
-      "condition": "Посмотрите событие Танца Ханив в Haniwa Temple."
+      "condition": "Просмотрите событие \"Танец ханив\" в Haniwa Temple."
     },
     "snowflake": {
       "name": "Снежное путешествие",
@@ -1294,7 +1295,7 @@
     "five_guardians": {
       "name": "Пять стражей",
       "description": "Её сон продолжается.",
-      "condition": "Посетите всех 5 стражей Dream Park и войдите в Guardians' Temple."
+      "condition": "Повстречайте всех 5 стражей Dream Park и войдите в Guardians' Temple."
     },
     "evil_cube": {
       "name": "Абсолютное зло",
@@ -1331,7 +1332,7 @@
     },
     "rainbow_ruins": {
       "name": "Радужная брошь",
-      "condition": "Доберитесь до Радужных руин в Bright Forest."
+      "condition": "Доберитесь до радужных руин в Bright Forest."
     },
     "yukata": {
       "name": "Юката",
@@ -1340,7 +1341,7 @@
     "blood_ghosts": {
       "name": "Кровавые призраки",
       "description": "Не стоило тебе этого делать.",
-      "condition": "Активируйте событие Кровавого жертвоприношения в Blood World."
+      "condition": "Активируйте событие \"Кровавое жертвоприношение\" в Blood World."
     },
     "scourge_of_guilt": {
       "name": "Flower of Death",
@@ -1367,18 +1368,18 @@
     },
     "tea_party": {
       "name": "Закрытая вечеринка",
-      "description": "Тебя не учили, что пялиться - невежливо?",
+      "description": "Тебя не учили, что пялиться — невежливо?",
       "condition": "Найдите двух теневых леди, наслаждающихся чаем вместе в Twilight Park."
     },
     "sacred_crypt": {
       "name": "Истоки снов",
-      "description": "Где рождаются сны.",
+      "description": "Там, где рождаются сны.",
       "condition": "Найдите теневого Уроцуки-ребёнка в самой глубокой части Sacred Crypt."
     },
     "red_sun": {
-      "name": "Dawn of the Red Sun",
-      "description": "Here it comes.",
-      "condition": "Попробуйте использовать Бензопилу возле леди под Красным солнцем."
+      "name": "Рассвет красного солнца",
+      "description": "Сейчас всё случится.",
+      "condition": "Попробуйте использовать Бензопилу возле леди под красным солнцем."
     },
     "smile_san": {
       "name": "Какофония гогота",
@@ -1404,7 +1405,7 @@
     "clock_pole": {
       "name": "Пунктуальность",
       "description": "Всегда будьте пункуальны!",
-      "condition": "Найдите и приблизьтесь к часам в Garden World (ночь), Blue Forest, Botanical Garden (main area and Flower Path), Sculpture Park, Twilight Park, Monochrome School, Sunrise Road, Pure White Lands и Critter Village",
+      "condition": "Найдите и приблизьтесь к часам в Garden World (ночь), Blue Forest, Botanical Garden (main area and Flower Path), Sculpture Park, Twilight Park, Monochrome School, Sunrise Road, Pure White Lands и Critter Village.",
       "checkbox": {
         "garden_world_clock_pole": "Garden World (ночь)",
         "blue_forest_clock_pole": "Blue Forest",
@@ -1423,8 +1424,8 @@
       "condition": "Встретьте Коммандо и Провост-сана вне их субмарины в The Docks."
     },
     "plaza": {
-      "name": "Marine War Tank",
-      "description": "Does this place sell sushi?",
+      "name": "Морской танк",
+      "description": "Интересно, здесь продают суши?",
       "condition": "Обследуйте Poseidon Plaza."
     },
     "robot": {
@@ -1481,12 +1482,12 @@
     },
     "voxed": {
       "name": "Завокселено",
-      "description": "Убей это! Сейчас-же!",
+      "description": "Убей это! Сейчас же!",
       "condition": "Распилите обитателя Voxel Island."
     },
     "green_tea_cake": {
       "name": "Торт с зелёным чаем",
-      "condition": "Купите Торт с зелёным чаем в Shop Ruins."
+      "condition": "Купите торт с зелёным чаем в Shop Ruins."
     },
     "wedding_cake": {
       "name": "Трёхэтажный торт",
@@ -1523,7 +1524,7 @@
     },
     "rainbow_tiles_glitch": {
       "name": "Друзья ждут меня!",
-      "description": "Забагуйтесь в Rainbow Tiles Maze",
+      "description": "Забагуйтесь в Rainbow Tiles Maze.",
       "condition": "Попадите в обратную сторону Rainbow Tiles Maze."
     },
     "japan_town_bath": {
@@ -1538,13 +1539,13 @@
     },
     "shadowy_caves_puzzle": {
       "name": "Денежные Пуни",
-      "description": "Блестящие монетки",
+      "description": "Блестящие монетки.",
       "condition": "Решите головоломку в Shadowy Caves."
     },
     "abyss_of_farewells_exit": {
       "name": "Подземный перелёт",
-      "description": "Побег из Подземелья",
-      "condition": "Вернитесь в Dream Park после нахождения Малого стража в глубинах парка."
+      "description": "Побег из Подземелья.",
+      "condition": "Вернитесь в Dream Park после нахождения Малого Стража в глубинах парка."
     },
     "sixth_terminal_entrances": {
       "name": "Объединённая сеть",
@@ -1552,7 +1553,7 @@
     },
     "shadow_cat": {
       "name": "Теневой кот",
-      "condition": "Посмотрите на Кота в Techno Condominium и в Vending Machine Factory, во всех местах где он появляется."
+      "condition": "Посмотрите на кота в Techno Condominium и в Vending Machine Factory, во всех местах где он появляется."
     },
     "sculpture_park_monolith": {
       "name": "Липкий монолит",
@@ -1568,7 +1569,7 @@
       "condition": "Посидите на скамейке рядом с Ноем на Промышленной набережной Tesla Garden. "
     },
     "shell_lake_giant_snail": {
-      "name": "Слизкий прохожий",
+      "name": "Склизкий прохожий",
       "description": "Найдите гигантскую улитку в Shell Lake.",
       "condition": "Войдите к Улитке в Shell Lake."
     },
@@ -1586,8 +1587,8 @@
     },
     "cloning_room": {
       "name": "Репликация",
-      "description": "\"Оценка сектора: Клонирующая платформа Активированна. \nПрорыв Клонирующей платформы.\nСостояние: Катастрофическое.\"",
-      "condition": "Активируйте событие Комнаты Клонов в Red Brick Maze."
+      "description": "\"Оценка сектора: клонирующая платформа Активированна. \nПрорыв клонирующей платформы.\nСостояние: катастрофическое.\"",
+      "condition": "Активируйте событие \"Комната Клонов\" в Red Brick Maze."
     },
     "rainbow_towers_ufo": {
       "name": "Undefined Fantastic Object",
@@ -1612,10 +1613,10 @@
     "the_watcher": {
       "name": "Наблюдатель",
       "description": "Оно дышит.",
-      "condition": "Взаимодействуйте с Длинношеим существом в Flesh Paths World, пока кое-что не случится."
+      "condition": "Взаимодействуйте с длинношеим существом в Flesh Paths World, пока кое-что не случится."
     },
     "heishi_kun": {
-      "name": "Раненный солдат",
+      "name": "Раненый солдат",
       "condition": "Узнайте, что произойдёт, если использовать Бензопилу на Хейши-куне."
     },
     "luminous_lake_fish": {
@@ -1625,7 +1626,7 @@
     },
     "the_tiger": {
       "name": "Коты! Коты!!!",
-      "description": "Можно погладить Двух котяток!?",
+      "description": "Можно погладить двух котяток!?",
       "condition": "Посмотрите на двух котов в спальне Shadow Lady Estate."
     },
     "mar_marina": {
@@ -1640,7 +1641,7 @@
     },
     "tree_muncher": {
       "name": "Жеватель деревьев",
-      "description": "*хрум хрум хрусть хрусть*",
+      "description": "*хрум-хрум, хрусть-хрусть*",
       "condition": "Встретьте Розовое существо, поедающее деревья, в Container Forest."
     },
     "rainbow_fish": {
@@ -1677,7 +1678,7 @@
     "get_out_meeting": {
       "name": "БЕГИ!!!",
       "description": "\"СТРАЖА, ВЗЯТЬ ЕЁ!\"",
-      "condition": "Используйте Бензопилу в Зале встреч и будьте отправлены за решётку."
+      "condition": "Используйте Бензопилу в зале встреч и будьте отправлены за решётку."
     },
     "mask_shop_ring": {
       "name": "Остановись!",
@@ -1727,9 +1728,9 @@
       "condition": "Побывайте в обеих версиях Белого сада в Pure White Lands."
     },
     "starry_night": {
-      "name": "Starry Depths",
-      "description": "You look quite divine tonight, underneath these vibrant lights...",
-      "condition": "Enter the Starry Night painting in Windswept Scarlet Sands"
+      "name": "Звёздные глубины",
+      "description": "Этой ночью, в цвете ярких огней, ты выглядишь просто божественно...",
+      "condition": "Войдите в картину \"Звёздная ночь\" в Windswept Scarlet Sands"
     },
     "victorian_festival": {
       "name": "Фестиваль цветов",
@@ -1756,7 +1757,7 @@
     },
     "music_bottom": {
       "name": "Проигрыватель на дне",
-      "description": "Дом, милый дом Большого проигрывателя.",
+      "description": "Дом, милый дом Большого Проигрывателя.",
       "condition": "Войдите в дом Существа-музыкальной коробки в Bottom Garden."
     },
     "falling_up": {
@@ -1786,11 +1787,11 @@
     },
     "mystery_hideaway": {
       "name": "Таинственное укрытие",
-      "description": "Скрытое место, такое знакомое, и всё-же уже другое...",
+      "description": "Скрытое место, такое знакомое, и всё же уже другое...",
       "condition": "Доберитесь до Hidden Shoal."
     },
     "decadent_sunfish": {
-      "name": "Солнечник-Упадочник",
+      "name": "Солнечник-упадочник",
       "condition": "Доберитесь до пути Солнечника в Rainbow Silhouette World."
     },
     "blind_cosmo": {
@@ -1838,7 +1839,7 @@
       "condition": "Доберитесь до Petal Hotel."
     },
     "omurice_rooms": {
-      "name": "Эмблема Борца за пищу",
+      "name": "Эмблема борца за пищу",
       "description": "Прекрасные яства!",
       "condition": "Попадите в скрытые комнаты Omurice Labyrinth."
     },
@@ -1875,7 +1876,7 @@
       "condition": "Доберитесь до Glitched Butterfly Sector в первый раз."
     },
     "floral_interlude": {
-      "name": "Цветочный Антракт",
+      "name": "Цветочный антракт",
       "description": "Мириады цветов, завораживающих взор...",
       "condition": "Посетите все 4 цветочных перехода, соединяющих Adabana Gardens, Field of Cosmos, и Lamplit Stones."
     },
@@ -1908,9 +1909,9 @@
       "condition": "Доберитесь до Water Lantern World."
     },
     "aquarius_prison": {
-      "name": "Submarine Specimen",
-      "description": "This one doesn't seem like it originated underwater...",
-      "condition": "Просмотрите событие Обитателей Электростанции на Power Plant."
+      "name": "Образцы из субмарины",
+      "description": "А вот этот явно зародился не в глубинах океана...",
+      "condition": "Просмотрите событие \"Обитатели электростанции\" на Power Plant."
     },
     "lonely_refrigerator": {
       "name": "Одинокий холодильник",
@@ -1919,7 +1920,7 @@
     },
     "ahogeko_house": {
       "name": "Ахогеко",
-      "description": "Просто тихая милая девочка",
+      "description": "Просто тихая милая девочка.",
       "condition": "Войдите в Дом Ахогеко."
     },
     "lapine_forest": {
@@ -1961,7 +1962,7 @@
     },
     "strawberry_broken_heart_cake": {
       "name": "Сладкое море",
-      "description": "Думаешь, тут вода солёная? А вот и нет!",
+      "description": "Думаешь, вода тут солёная? А вот и нет!",
       "condition": "Найдите торт в форме разбитого сердца в Strawberry Milk Sea."
     },
     "strawberry_milk_sea": {
@@ -1972,22 +1973,22 @@
     "migraine_pin": {
       "name": "Колющая боль",
       "description": "Голова раскалывается...",
-      "condition": "Войдите в комнату с Розовым существом с больной головой в Ecstasy World."
+      "condition": "Войдите в комнату с розовым существом с больной головой в Ecstasy World."
     },
     "robot_friend": {
-      "name": "Друг робот",
+      "name": "Друг-робот",
       "description": "Какой экран вы получили?",
       "condition": "Войдите в комнату Робота Аллеи в Dark Alleys."
     },
     "frozen_disco": {
-      "name": "Замёрзшее Диско",
+      "name": "Замёрзшее диско",
       "description": "Вы на вечеринке, и это место вы уже видели.",
-      "condition": "Посмотрите наверх, чтобы увидеть Развращённого Зажигателя Фонарей на Frozen Disco."
+      "condition": "Посмотрите наверх, чтобы увидеть развращённого Зажигателя Фонарей на Frozen Disco."
     },
     "thrice_chocolate": {
       "name": "Тройной шоколад",
       "description": "Вам белый или молочный? А может оба?",
-      "condition": "Дотроньтесь до Шоколадных плиток с 3 разными вкусами в Chocolate World."
+      "condition": "Дотроньтесь до шоколадных плиток с 3 разными вкусами в Chocolate World."
     },
     "sad_jellyfish": {
       "name": "Sad Jellyfish",
@@ -2040,15 +2041,15 @@
       "condition": "Совершите 1000 или более убийств."
     },
     "cinder_heaven": {
-      "name": "Рай Пепельных Статуй",
+      "name": "Рай пепельных статуй",
       "condition": "Доберитесь до Cinder Statue Heaven."
     },
     "bread_world": {
-      "name": "Лучшая вещь после Нарезного хлеба!",
+      "name": "Лучшая вещь после нарезного хлеба!",
       "condition": "Доберитесь до Bread World."
     },
     "queen_bee_eyes": {
-      "name": "Глаза Пчелиной королевы",
+      "name": "Глаза пчелиной королевы",
       "condition": "Посмотрите в глаза Королевы Пчёл с эффектом Жука на вас."
     },
     "aurous_gear": {
@@ -2057,9 +2058,9 @@
       "condition": "Доберитесь до Aureate Clockworks."
     },
     "takoyaki_dance": {
-      "name": "Танец Такояки",
+      "name": "Танец такояки",
       "description": "Кручу-верчу~",
-      "condition": "Используйте эффект Гакуран чтобы заставить Такояки вращаться."
+      "condition": "Используйте эффект Гакуран, чтобы заставить такояки вращаться."
     },
     "rain_cloud": {
       "name": "Cloudy Mood",
@@ -2067,38 +2068,38 @@
       "condition": "Доведите облака на Rainbow Road до слёз при помощи эффекта Теру-Теру-Бозу."
     },
     "unstable_parking_zone": {
-      "name": "Нестабильное Парковочное место",
+      "name": "Нестабильное парковочное место",
       "description": "Если вам вдруг попадётся глючащее нечто посреди парковки... Дотроньтесь до этого, и всё ваше окружение будет охвачено глюками...",
       "condition": "Дотроньтесь до глючащего объекта в Parking Zone."
     },
     "hatred_palace_painting": {
-      "name": "Любовь и Шоколад",
+      "name": "Любовь и шоколад",
       "description": "Пожалуйста, будь со мной...",
       "condition": "Доберитесь до зоны с картинами в Hatred Palace."
     },
     "strawberry_fields_choco": {
       "name": "Самая сладкая ягодка",
-      "description": "Не хотите-ли десерт?",
+      "description": "Не хотите ли десерт?",
       "condition": "Доберитесь до Strawberry Fields и дотроньтесь до шоколадного фонтана."
     },
     "depths_fall": {
-      "name": "Медуза Ночной Бездны",
+      "name": "Медуза ночной бездны",
       "description": "Дружелюбная медуза, пересекающая бездонное море.",
       "condition": "Упадите в финальную часть Depths."
     },
     "depths_fall_trial": {
-      "name": "Медуза Тёмной Бездны",
+      "name": "Медуза тёмной бездны",
       "description": "Дружелюбная медуза, пронзающая темноту бездонного моря.",
       "condition": "Упадите в финальную часть Depths за {TIME} или быстрее в Режиме на Время."
     },
     "glass_church": {
-      "name": "Витражные Воспоминания",
+      "name": "Витражные воспоминания",
       "description": "Здесь всё началось.",
       "condition": "Войдите в главный зал Rose Church."
     },
     "shadow_forest": {
-      "name": "The Ladies' Secret Forest",
-      "description": "They say that the forest has secrets behind its thin layer of forest wall.",
+      "name": "Тайный лес для леди",
+      "description": "Поговаривают, что за тонкой стеной лесных деревьев таятся секреты.",
       "condition": "Доберитесь до Shadow Woman Forest."
     },
     "dull_scissors": {
@@ -2108,18 +2109,18 @@
     },
     "2kki_afterglow": {
       "name": "Вечерняя заря",
-      "description": "Стоя пред горизонтом, Наблюдая за сумерками.",
+      "description": "Стоя пред горизонтом, наблюдая за сумерками.",
       "condition": "Доберитесь до Sunset Hill."
     },
     "space_battleship": {
       "name": "Боевой космический корабль Yume-to",
-      "description": "Эта галлерея не из этого мира!",
+      "description": "Эта галерея из другого мира!",
       "condition": "Доберитесь до Astronomical Gallery."
     },
     "cube_tsuki": {
       "name": "Полигональная Уроцуки",
-      "description": "Квадруто быть Кубом!",
-      "condition": "Obtain the Polygon effect. If you have already unlocked it, return to the exterior area of the Warehouse, or in the main area of The Desktop."
+      "description": "Квадруто быть кубом!",
+      "condition": "Получите эффект Полигона. Если он уже открыт, вернитесь во внешнюю часть Warehouse или в главную часть Desktop."
     },
     "twintail_maid": {
       "name": "Хвостики-ни наримас",
@@ -2134,7 +2135,7 @@
     "cheese_tactics": {
       "name": "Сырная стратегия",
       "description": "Думаешь, здесь будет какой-нибудь *сыр*н*ой* каламбур?",
-      "condition": "Используйте эффект Торта/Феи, чтобы быть поймаными Сырными Пауками в Dark Cheese Hell."
+      "condition": "Используйте эффект Торта/Феи, чтобы быть поймаными сырными пауками в Dark Cheese Hell."
     },
     "peaceful_pond": {
       "name": "Тихий пруд",
@@ -2142,7 +2143,7 @@
     },
     "clown_chaser": {
       "name": "Клоунада",
-      "description": "\"Ты не просто клоун, Ты - Самый настоящий цирк.\"",
+      "description": "\"Ты не просто клоун, ты - самый настоящий цирк.\"",
       "condition": "Заставьте появиться группу агрессивных клоунов в главной зоне The Circus."
     },
     "polycube_icy_garden": {
@@ -2208,20 +2209,20 @@
       }
     },
     "sanctuary_2kki": {
-      "name": "Мир и Любовь",
+      "name": "Мир и любовь",
       "condition": "Доберитесь до Sanctuary."
     },
     "lost_mutual": {
       "name": "Взаимно потерянные",
       "description": "...Мы раньше не виделись?",
-      "condition": "Доберитесь до Комнаты мальчика в серой кофте в Bleak Future."
+      "condition": "Доберитесь до комнаты мальчика в серой кофте в Bleak Future."
     },
     "digital_heart_space": {
-      "name": "Замороженный Шестигранник",
+      "name": "Замороженный шестигранник",
       "condition": "Доберитесь до Digital Heart Space."
     },
     "angel_starfield_garden": {
-      "name": "Золотой Ангел",
+      "name": "Золотой ангел",
       "description": "Нисхождение Ангела.",
       "condition": "Узрите золотого ангела в Starfield Garden."
     },
@@ -2230,9 +2231,9 @@
       "condition": "Найдите вход в Carnivorous Pit в Decrepit Village."
     },
     "duet_elvis": {
-      "name": "Элвис Одобряет!",
+      "name": "Элвис одобряет!",
       "description": "Элвису понравилось ваше выступление!",
-      "condition": "Спровоцируйте событие Дуэта с Масадой Элвисом в Elvis Masada's Place."
+      "condition": "Вызовите событие \"Дуэт с Масадой Элвисом\" в Elvis Masada's Place."
     },
     "sibling_forever": {
       "name": "Родственники навсегда",
@@ -2250,12 +2251,12 @@
       "condition": "Используйте эффект Летучей Мыши возле Аппурури в Fairy Tale Woods."
     },
     "lamplit_stones": {
-      "name": "Мир и Покой",
+      "name": "Мир и покой",
       "condition": "Доберитесь до Lamplit Stones."
     },
     "monochrome_depression": {
       "name": "Депрессия",
-      "condition": "See the monochrome girl in MAP1679 with the Glasses effect."
+      "condition": "Взгляните на монохромную девушку в MAP1679 при помощи эффекта Очков."
     },
     "duckling_bathhouse": {
       "name": "Кря-кря!",
@@ -2263,11 +2264,11 @@
     },
     "terrarium_corridor": {
       "name": "Террариум",
-      "description": "Немного отдыха между древностью и отражённой реальностью.",
+      "description": "Небольшой перерыв между древностью и отражённой реальностью.",
       "condition": "Войдите в коридор-террариум между The Ceiling и Heian Era Village."
     },
     "shallows_of_deceit": {
-      "name": "Алое Королевство",
+      "name": "Алое королевство",
       "description": "Алые берега и много улыбок!",
       "condition": "Доберитесь до Shallows of Deceit."
     },
@@ -2278,11 +2279,11 @@
     },
     "hooked_fisherman": {
       "name": "На крючке",
-      "description": "Как-же мне неудобно в этом ведре...",
+      "description": "Как же мне неудобно в этом ведре...",
       "condition": "Будьте пойманы рыбаком на Dream Beach."
     },
     "home_within_nowhere": {
-      "name": "Дом Нигде",
+      "name": "Дом нигде",
       "description": "Одинокий дом, что нарисован на пустом холсте.",
       "condition": "Доберитесь до Home Within Nowhere."
     },
@@ -2304,9 +2305,9 @@
       "condition": "Войдите в GB Forest посреди Sketch Plains."
     },
     "brh_event": {
-      "name": "Кроваво красный RNG",
+      "name": "Кроваво-красный RNG",
       "description": "255 Причин не...",
-      "condition": "Спровоцируйте событие в Blood Red House, распилив существо."
+      "condition": "Вызовите событие в Blood Red House, распилив существо."
     },
     "midoriko": {
       "name": "Обитель в шахматной плитке",
@@ -2314,13 +2315,13 @@
       "condition": "Взгляните поближе на Мидорико."
     },
     "witch_embrace": {
-      "name": "Объятия Ведьмы",
+      "name": "Объятия ведьмы",
       "description": "Ты, должно быть, устала после всей этой беготни... Давай же, ко мне, на ручки, - Отдохни.",
-      "condition": "Станьте меньше и будьте пойманы гигантской Теневой Леди в Toy World."
+      "condition": "Станьте меньше и будьте пойманы гигантской теневой леди в Toy World."
     },
     "eschaton": {
       "name": "Эсхатон",
-      "condition": "Просмотрите событие Конца мира в Domino Constructions."
+      "condition": "Просмотрите событие \"Конец мира\" в Domino Constructions."
     },
     "chromatic_limbo": {
       "name": "Обнаружение",
@@ -2333,7 +2334,7 @@
       "condition": "Дотроньтесь до шкафа в Shop Ruins и обнаружьте пистолеты с бантиками."
     },
     "school_boy_shoujo": {
-      "name": "Драмматичный Сёдзё-ветер",
+      "name": "Драмматичный сёдзё-ветер",
       "condition": "Используйте эффект Гакурана возле девочки в School."
     },
     "coral_seahorses": {
@@ -2344,7 +2345,7 @@
     "twin_mountains": {
       "name": "Сон о Горах-близнецах",
       "description": "Тобой пройдено уже так много от того, где тебе пришлось начинать.",
-      "condition": "Посетите следующие зоны с видом на Горы-близнецы: Foliage Estate (Overlook), Flying Fish World (Dream Scene), Mirror Room (Beach), Bleak Future, Saturated Eyeball Zone, Rainy Apartments, Red Sky Cliff (Splash Streetway), Wind Turbine Plateau, Bathhouse",
+      "condition": "Посетите следующие зоны с видом на Горы-близнецы: Foliage Estate (Overlook), Flying Fish World (Dream Scene), Mirror Room (Beach), Bleak Future, Saturated Eyeball Zone, Rainy Apartments, Red Sky Cliff (Splash Streetway), Wind Turbine Plateau, Bathhouse.",
       "checkbox": {
         "foliage_estate_scenery": "Foliage Estate (Overlook)",
         "tw_fish": "Flying Fish World (Dream Scene)",
@@ -2360,11 +2361,11 @@
     "turntable_fairy": {
       "name": "Диджей Фея",
       "description": "Попробуй!",
-      "condition": "Спровоцируйте событие Японских Вертушек в Urban Street Area."
+      "condition": "Вызовите событие \"Японские вертушки\" в Urban Street Area."
     },
     "blue_planet_gallery": {
       "name": "Сверкающие планеты",
-      "condition": "Посмотрите на Синюю планету на втором этаже Astronomical Gallery."
+      "condition": "Посмотрите на синюю планету на втором этаже Astronomical Gallery."
     },
     "insect_effect": {
       "name": "Насекомое Уроцуки",
@@ -2372,14 +2373,14 @@
       "condition": "Получите эффект Жука с алтаря в Scenic Outlook."
     },
     "king_fuun": {
-      "name": "Весёлый Кубик",
+      "name": "Весёлый кубик",
       "description": "Ты ловишь фаан?",
-      "condition": "Поговорите с Королём Фааном в Board Game Islands."
+      "condition": "Поговорите с королём Фааном в Board Game Islands."
     },
     "nice_list_christmas": {
       "name": "Список хороших",
       "description": "Всё прощаю! Но, пожалуйста, больше так не делай...",
-      "condition": "Будьте прощены Теневой Леди в Snowman World после того, как вы атаковали её."
+      "condition": "Будьте прощены теневой леди в Snowman World после того, как вы атаковали её."
     },
     "bishop_checkmate": {
       "name": "Мат!",
@@ -2408,7 +2409,7 @@
       "condition": "Используйте эффект Телефона, чтобы испугать Бармена-Глаза в Domino Constructions."
     },
     "bee_pollinator": {
-      "name": "Профессиональный Опылитель",
+      "name": "Профессиональный опылитель",
       "description": "Некоторые свободные пчёлы решили проследовать за вами на встречу приключениям! Прекрасно!",
       "condition": "Посетите Honeybee Residence, Honeybee Laboratory, Honeycomb World и Pink Honeycomb.",
       "checkbox": {
@@ -2421,12 +2422,12 @@
     "vertigo_parasomnia": {
       "name": "Парасомния",
       "description": "\"Верно, Уроцуки, - Я это ты, ты это я, и вот ещё бензопила.\"",
-      "condition": "Спровоцируйте событие Умопомрачения в Urotsuki's Dream Room."
+      "condition": "Вызовите событие \"Умопомрачение\" в Urotsuki's Dream Room."
     },
     "atlantis_city": {
       "name": "Подводный город",
       "description": "Не утони...",
-      "condition": "Доберитесь до Города в Atlantis."
+      "condition": "Доберитесь до города в Atlantis."
     },
     "angry_dice": {
       "name": "Aleam Ludere",
@@ -2445,7 +2446,7 @@
     "spacesthetic": {
       "name": "Эстетика космоса",
       "description": "\"~Понимаешь? Всё в твоих руках.~\"",
-      "condition": "Просмотрите событие Вапровейва в Virtual City, используя эффект Скафандра."
+      "condition": "Просмотрите событие \"Вапровейв\" в Virtual City, используя эффект Скафандра."
     },
     "red_wilds_sandstorm": {
       "name": "Песчанная буря!",
@@ -2490,7 +2491,7 @@
       "condition": "Посетите Мраморную комнату в Marble Ruins."
     },
     "twilit_savanna": {
-      "name": "Gift of Twilight",
+      "name": "Дар сумерек",
       "description": "Звёзды начинают проглядывать сквозь жиденькие кроны деревьев, в саванне наступают сумерки.",
       "condition": "Доберитесь до Саванны в Закате в Gemstone Cave."
     },
@@ -2499,7 +2500,7 @@
       "condition": "Спуститесь по лестнице в Lonely Home."
     },
     "alice_dreamland": {
-      "name": "Алиса в Стране Грёз",
+      "name": "Алиса в Стране грёз",
       "condition": "Наденьте эффект Красной Шапочки в комнате со свечной девочкой в Snowy Village."
     },
     "azure_flowers": {
@@ -2527,8 +2528,8 @@
     },
     "eternal_dreamer": {
       "name": "Пора проснуться, или пора опуститься в сон глубже?",
-      "description": "Когда я просыпаюсь, то уже не могу разобрать, во сне я или наяву",
-      "condition": "Побывайте в следующих мирах и спровоцируйте события, связанные со сном: Static Noise Hell, Snowy Forest, Lavender Waters, Aquatic Cube City, Home Within Nowhere, Rainy Apartments, Infinite Library.",
+      "description": "Когда я просыпаюсь, то уже не могу разобрать, во сне я или наяву.",
+      "condition": "Побывайте в следующих мирах и вызовите события, связанные со сном: Static Noise Hell, Snowy Forest, Lavender Waters, Aquatic Cube City, Home Within Nowhere, Rainy Apartments, Infinite Library.",
       "checkbox": {
         "dreamer_noise_hell": "Static Noise Hell",
         "dreamer_snow_forest": "Snowy Forest",
@@ -2572,20 +2573,20 @@
     "mono_schoolgirl_trap": {
       "name": "Поле криков",
       "description": "あああ",
-      "condition": "Распилите Монохромную школьницу на Monochrome Fields и будьте высланы в изолированную зону."
+      "condition": "Распилите монохромную школьницу на Monochrome Fields и будьте высланы в изолированную зону."
     },
     "blizzard_fish_trap": {
       "name": "Не вставай на лёд",
       "description": "Пингвины тоже должны следовать правилам, знаешь-ли.",
-      "condition": "Спровоцируйте событие с рыбой в Blizzard Plains."
+      "condition": "Вызовите событие с рыбой в Blizzard Plains."
     },
     "appururi_mask": {
-      "name": "Огромное яблоко и Маленькая летучая мышь",
+      "name": "Огромное яблоко и маленькая летучая мышь",
       "condition": "Наденьте маску Аппурури в одном из Mask Shop-ов."
     },
     "celestial_moth": {
       "name": "Небесная моль",
-      "condition": "Посетите Entomophobia Realm, Butterfly Passage, Nocturnal Grove, и Cosmic Cube World",
+      "condition": "Посетите Entomophobia Realm, Butterfly Passage, Nocturnal Grove, и Cosmic Cube World.",
       "checkbox": {
         "moth_realm": "Entomophobia Realm",
         "moth_passage": "Butterfly Passage",
@@ -2615,7 +2616,7 @@
     },
     "tapir_san_tapir": {
       "name": "Пожиратель снов",
-      "description": "Посетите Тапир-сана.",
+      "description": "Повстречайте Тапир-сана.",
       "condition": "Увидьтесь с Тапир-саном в Tapir-san's Place."
     },
     "fossil_lake_creature": {
@@ -2635,7 +2636,7 @@
     "haniwa_rave": {
       "name": "Хани-вау!",
       "description": "Станцуйте вместе со своими терракотовыми друзьями!",
-      "condition": "Просмотрите событие Танца Ханив на Underground Burial Site."
+      "condition": "Просмотрите событие \"Танец ханив\" на Underground Burial Site."
     },
     "virtual_techno_cube": {
       "name": "Техно куб",
@@ -2643,13 +2644,13 @@
       "condition": "Дотроньтесь до кубоголового существа в Virtual City."
     },
     "virtual_techno_bar": {
-      "name": "Сёстры из Техно-бара",
+      "name": "Сёстры из техно-бара",
       "description": "Они убедятся, что ты прекрасно, с музыкой проведёшь время у них~",
       "condition": "Сходите в Бар в Virtual City."
     },
     "pollywog_pal": {
       "name": "Головастый братан",
-      "condition": "Дотроньтесь до Лягушки в Wooded Lakeside B."
+      "condition": "Дотроньтесь до лягушки в Wooded Lakeside B."
     },
     "lakeside_grovetop": {
       "name": "Крыша во сне",
@@ -2668,7 +2669,7 @@
     },
     "glowing_tree_path": {
       "name": "Ночной путь",
-      "description": "Незабываемый, и такой знакомый вид",
+      "description": "Незабываемый и такой знакомый вид.",
       "condition": "Доберитесь до Glowing Tree Path."
     },
     "nose_drinker_woods": {
@@ -2678,7 +2679,7 @@
     },
     "bar_aqua_cave": {
       "name": "Водяной бармен",
-      "description": "\"Что-же будет?\"",
+      "description": "\"Что же будет?\"",
       "condition": "Войдите в бар в Aquamarine Cave."
     },
     "cyclops_dreamers": {
@@ -2692,7 +2693,7 @@
       "condition": "Доберитесь до Deserted Center."
     },
     "dripping_ceiling": {
-      "name": "Кап Кап... Кап Кап Буль",
+      "name": "Кап-кап... кап-кап-буль",
       "description": "\"Где там что капает?\"",
       "condition": "Взгляните на свисающее существо в Marshmallow Shallows."
     },
@@ -2702,13 +2703,13 @@
       "condition": "Пните странно выглядящий знак стройки в Overgrown Condominium."
     },
     "depths_gorge": {
-      "name": "Сон об утоплении - Глубоководные руины",
+      "name": "Сон об утоплении — Глубоководные руины",
       "description": "Задержи дыхание, прежде чем провалиться в глубочайший из снов...",
       "condition": "Найдите вход в Depths в Square Ruins."
     },
     "evil_quatuor": {
-      "name": "Злобный смех Невинных девочек",
-      "description": "Некоторым девочкам просто хочется развлечься",
+      "name": "Злобный смех невинных девочек",
+      "description": "Некоторым девочкам просто хочется развлечься.",
       "condition": "Убейте всех девочек в Holiday Hell."
     },
     "never_ending_roadway": {
@@ -2723,8 +2724,8 @@
     },
     "wardrobe_face": {
       "name": "За маской",
-      "description": "Знание о Каждом объекте",
-      "condition": "Спровоцируйте событие Лица в Гардеробе на Board Game Islands."
+      "description": "Знание о каждом объекте.",
+      "condition": "Вызовите событие \"Лицо\" в гардеробе на Board Game Islands."
     },
     "olhuda_dream_pool": {
       "name": "Ольхуда",
@@ -2746,7 +2747,7 @@
     },
     "purple_jelly": {
       "name": "Фиолетовое желе",
-      "condition": "Найдите фиолетовое желатинистое существо на Тропе в Фиолетовом Лесу, что в Sculpture Park."
+      "condition": "Найдите фиолетовое желатинистое существо на тропе в Фиолетовом Лесу, что в Sculpture Park."
     },
     "marshmallow_shallows": {
       "name": "Сладкие грёзы",
@@ -2755,20 +2756,20 @@
     },
     "abandoned_swan": {
       "name": "Лебеди",
-      "condition": "Доберитесь до Нижних аппартаментов Abandoned Apartments."
+      "condition": "Доберитесь до нижних апартаментов в Abandoned Apartments."
     },
     "sculpture_rage": {
       "name": "Ярость скульптуры",
-      "description": "Не шуми по пустякам",
+      "description": "Не шуми по пустякам.",
       "condition": "Используйте эффекты Бочки или Телефона, чтобы спровоцировать преследователей-скульптур, после чего будьте пойманы."
     },
     "uro_dye": {
-      "name": "Покрась в Мой цвет",
-      "description": "Лучший цвет.",
+      "name": "Покрась в мой цвет",
+      "description": "Самый лучший цвет.",
       "condition": "Покрасьте свою машину на Blue House Road в свой цвет."
     },
     "shark_pianist": {
-      "name": "Песнь Моря",
+      "name": "Песнь моря",
       "description": "Просто она не слышна человеческому уху, вот и всё.",
       "condition": "Найдите акулу, играющую на пианино, в Cyber Bar."
     },
@@ -2791,14 +2792,14 @@
       "condition": "Используйт эффект Мальчика в Coffee Cup World."
     },
     "shimako_adabana": {
-      "name": "Память о Когда-то",
+      "name": "Память о \"Когда-то\"",
       "description": "Девочка, что выглядит знакомо...?",
       "condition": "Найдите, где можно взглянуть на Шимако в Adabana Gardens."
     },
     "shimako_deluge": {
       "name": "Загадочная красота",
       "description": "Не беги слишком быстро, иначе утонешь.",
-      "condition": "Просмотрите событие Утопления Шимако в Wooded Lakeside B."
+      "condition": "Просмотрите событие \"Утопления Шимако\" в Wooded Lakeside B."
     },
     "blob_scared": {
       "name": "И-И-И-И-И!!!",
@@ -2811,7 +2812,7 @@
       "condition": "Доберитесь до Eyeberry Orchard."
     },
     "moonlit_street": {
-      "name": "Лавандовая Луна",
+      "name": "Лавандовая луна",
       "description": "Полная луна хороша, не так ли?",
       "condition": "Доберитесь до Moonlit Street."
     },
@@ -2823,7 +2824,7 @@
     "welcome_home": {
       "name": "Добро пожаловать домой :)",
       "description": "Ностальгично...",
-      "condition": "Дотроньтесь до Телевизора в Primary Estate, используя эффект Очков."
+      "condition": "Дотроньтесь до телевизора в Primary Estate, используя эффект Очков."
     },
     "pufferfish_girl": {
       "name": "Рыбалка за фугами",
@@ -2831,8 +2832,8 @@
       "condition": "Дотроньтесь до рыбачащей школьницы на Pufferfish Extraction Funland."
     },
     "big_uro_thrift_shop": {
-      "name": "Королева Сновидец",
-      "description": "Я - Гигант сновидений, и это Я задаю правила!",
+      "name": "Королева-сновидец",
+      "description": "Я - гигант сновидений, и это Я задаю правила!",
       "condition": "Взгляните на огромную Уроцуки в Thrift Shop."
     },
     "small_uro_thrift_shop": {
@@ -2841,7 +2842,7 @@
       "condition": "Превратитесь в подвижную фигурку в Thrift Shop."
     },
     "marginal_herbarium": {
-      "name": "Открой свой Третий глаз",
+      "name": "Открой свой третий глаз",
       "condition": "Используйте эффект Маргинала в Herbarium."
     },
     "blue_palm_eyes": {
@@ -2851,12 +2852,12 @@
     },
     "computer_red_screen": {
       "name": "Утопление",
-      "description": "Странная же картинка",
+      "description": "Странная же картинка...",
       "condition": "Дотроньтесь до компьютера в Urotsuki's Dream Room, пока у него красный экран."
     },
     "baddies_coffee": {
-      "name": "Жуки и Кофе",
-      "condition": "Закажите себе Кофе в Baddies Bar."
+      "name": "Жуки и кофе",
+      "condition": "Закажите себе кофе в Baddies Bar."
     },
     "arachnophobia_nest": {
       "name": "Арахнофобия",
@@ -2864,21 +2865,21 @@
       "condition": "Окажитесь связаны в Spiders' Nest после того, как распилите Королеву Пауков."
     },
     "giant_spider": {
-      "name": "Огромный Вражеский Паук",
-      "condition": "Просмотрите событие Паучьей Паутины в Scenic Outlook."
+      "name": "Огромный вражеский паук",
+      "condition": "Просмотрите событие \"Паучья паутина\" в Scenic Outlook."
     },
     "bloody_house_illusive": {
       "name": "Сузь свой взор",
       "description": "Она сделала вид, что не заметила.",
-      "condition": "Наденьте эффект Хвостиков в Доме окровавленного глаза в Illusive Forest."
+      "condition": "Наденьте эффект Хвостиков в доме окровавленного глаза в Illusive Forest."
     },
     "cataclysm_overgrown": {
-      "name": "Нечто, Уничтожившее Мир",
+      "name": "Нечто, уничтожившее мир",
       "description": "Кости давно павшего гигантского создания.",
-      "condition": "Взгляните на Нечто, уничтожившее Мир, в Overgrown City."
+      "condition": "Взгляните на Нечто, уничтожившее мир, в Overgrown City."
     },
     "teru_teru_bozu_pond": {
-      "name": "Теру-Теру-Пруд",
+      "name": "Теру-теру-пруд",
       "description": "Пусть твой день будет свободен от дождя.",
       "condition": "Доберитесь до Teru Teru Bozu Pond."
     },
@@ -2936,14 +2937,14 @@
       "condition": "Go to sleep in the Pierside Residence after killing the house's resting inhabitants"
     },
     "streetlight_monster": {
-      "name": "World Treader",
-      "description": "Light the way.",
-      "condition": "Chainsaw the giant, mobile streetlight creature in Eldritch Streetlight Zone"
+      "name": "Вселенский Ходок",
+      "description": "Освети мне путь.",
+      "condition": "Атакуйте гигантский подвижный фонарь Бензопилой в Eldritch Streetlight Zone"
     },
     "nightshade_corridor": {
       "name": "Gyazo",
-      "description": "Today, I wanted to eat a gyoza.",
-      "condition": "Visit Nightshade Corridor"
+      "description": "Сегодня мне хотелось цзяоцзы.",
+      "condition": "Посетите Nightshade Corridor"
     },
     "sugar_road": {
       "name": "Множество телепортов",
@@ -2959,9 +2960,9 @@
       "condition": "Find the butcher in Realm of Gluttony"
     },
     "realm_of_gluttony": {
-      "name": "Feast for a Glutton",
-      "description": "A burger of indescribable flavor that is said to be out of this world! Whether it's true or not, is for you to find out.",
-      "condition": "Enter Realm of Gluttony"
+      "name": "Пир для обжор",
+      "description": "Легенда гласит о бургере с непередаваемым вкусом, который не сравним ни с чем в этом мире! А правда это или нет, предстоит узнать тебе.",
+      "condition": "Посетите Realm of Gluttony"
     },
     "sepia_clouds_creatures": {
       "name": "Nostalgic Clouds",
@@ -2970,7 +2971,7 @@
     },
     "inu_san_psyche": {
       "name": "Ину-сан",
-      "description": "Застрявший в водовороте",
+      "description": "Застрявший в водовороте.",
       "condition": "Войдите в Inu-san's Psyche"
     },
     "seaside_road_basket": {
@@ -3010,9 +3011,9 @@
       "condition": "Пройдите между камнями в Gentle Meadows"
     },
     "halloween_urotsuki": {
-      "name": "Halloween Outfit",
-      "description": "It fits well.",
-      "condition": "Interact with the pumpkin in Halloween Forest"
+      "name": "Наряд на Хэллоуин",
+      "description": "Мне он в самый раз.",
+      "condition": "Взаимодействуйте с тыквой в Halloween Forest"
     },
     "green_shirt_man": {
       "name": "I'm just reading books, and you?",
@@ -3039,9 +3040,9 @@
       "condition": "Reach the cliff in Budding Life World"
     },
     "autumn_sky": {
-      "name": "Fall Wind",
-      "description": "The sky spirals in color.",
-      "condition": "Visit Autumn Sky"
+      "name": "Осенний ветер",
+      "description": "Небо закручивается в красочную спираль.",
+      "condition": "Посетите Autumn Sky"
     },
     "cotton_candy_haven": {
       "name": "Сладкая гавань",
@@ -3049,9 +3050,9 @@
       "condition": "Посетите Cotton Candy Haven"
     },
     "sunset_sanctum_ramen": {
-      "name": "Ramen Shop at the End of the World",
-      "description": "Lovely view, huh?",
-      "condition": "Buy some ramen at Sunset Sanctum"
+      "name": "Раменная на краю света",
+      "description": "Прекрасный вид, не так ли?",
+      "condition": "Купите рамена в Sunset Sanctum"
     },
     "creature_solstice_forest": {
       "name": "Swimming Eye",
@@ -3062,9 +3063,9 @@
       "condition": "Enter the Antiquated Bathhouse in Oblique Hell"
     },
     "pink_red_beach": {
-      "name": "Roseate Shore",
-      "description": "Enjoy the beautiful sunset.",
-      "condition": "Visit the pink beach in Blood Red Beach"
+      "name": "Розовый берег",
+      "description": "Полюбуйся прекрасным закатом.",
+      "condition": "Посетите розовый пляж на Blood Red Beach"
     },
     "fish_lost_shoal": {
       "name": "Meet the Jimmy",
@@ -3082,7 +3083,7 @@
     },
     "hourglass_desert": {
       "name": "Сквозь время и песок",
-      "description": "Путь Анубиса займёт немало времени",
+      "description": "Путь Анубиса займёт немало времени.",
       "condition": "Посетите Hourglass Desert"
     },
     "holiday_hell_fish": {
@@ -3091,9 +3092,9 @@
       "condition": "See the night scenery with the fishing boat in Holiday Hell"
     },
     "doppelganger_room": {
-      "name": "My Reflection",
-      "description": "A haven of silence in the sea of noise",
-      "condition": "Enter the Doppelgänger Room in the Static Labyrinth"
+      "name": "Моё отражение",
+      "description": "Уголок тишины в море шума.",
+      "condition": "Посетите комнату Доппельгангера в Static Labyrinth"
     },
     "hallucination_laboratory": {
       "name": "Little Stumbling Dreamer",
@@ -3121,14 +3122,14 @@
       }
     },
     "kigaru": {
-      "name": "Heavenly Haven's Key",
-      "description": "In the haven of fluffy pink cotton sits a dressed girl with a shimmering key as her headwear.",
-      "condition": "Take Kīgāru's key in Cotton Candy Haven"
+      "name": "Ключик от райского уголка",
+      "description": "В пристанище пушистой розовой ваты сидит нарядная девочка, которая носит на голове сверкающий ключик.",
+      "condition": "Возьмите ключ у Кигару в Cotton Candy Haven"
     },
     "foliage_estate_satellite_dish": {
-      "name": "Eternal Night",
-      "description": "A stardust reverie.",
-      "condition": "Visit the Satellite Dish in Foliage Estate"
+      "name": "Вечная ночь",
+      "description": "Грёзы о звёздной пыли.",
+      "condition": "Посетите спутниковую тарелку в Foliage Estate"
     },
     "shallows_of_deceit_rooftop": {
       "name": "Starry Rooftop",
@@ -3147,7 +3148,7 @@
     },
     "streetlights_azure_garden": {
       "name": "Ночной сад",
-      "description": "Мягкое сияние цветов в саду ночи",
+      "description": "Мягкое сияние цветов в саду ночи.",
       "condition": "Встаньте под цветочным фонарём в Azure Garden"
     },
     "celestial_garden_bluz": {
@@ -3165,18 +3166,18 @@
       "condition": "Admire the scenery at the top of the Mountain Range"
     },
     "victorian_drains_scenery": {
-      "name": "Golden Night",
-      "description": "Distant lights, nostalgic nights",
-      "condition": "See the distant city and UFO in Victorian Drains"
+      "name": "Золотая ночь",
+      "description": "Далёкие огни и взор ночной тоски.",
+      "condition": "Посмотрите на далёкий город и НЛО в Victorian Drains"
     },
     "fox_temple": {
-      "name": "The Path to Fox Shrine",
-      "description": "Have you come to offer a prayer?",
-      "condition": "Reach Fox Temple"
+      "name": "Путь к лисьему храму",
+      "description": "Ты пришла помолиться?",
+      "condition": "Доберитесь до Fox Temple"
     },
     "gentle_meadows_picnic": {
       "name": "Безмятежная посиделка",
-      "description": "Я завожу новых друзей в самых неожиданных местах",
+      "description": "Я завожу новых друзей в самых неожиданных местах.",
       "condition": "Посмотрите на пикник во второй зоне Gentle Meadows"
     },
     "grand_beach_shark": {
@@ -3189,9 +3190,9 @@
       "condition": "Посетите Fabric World"
     },
     "pastel_grassland": {
-      "name": "Pastel Grassy Town",
-      "description": "A nice place to sit and contemplate the Pastel Grass",
-      "condition": "Visit the Pastel Grassland"
+      "name": "Пастельный травянистый городок",
+      "description": "Здесь приятно просто сидеть и созерцать пастельные травы.",
+      "condition": "Посетите Pastel Grassland"
     },
     "cat_school": {
       "name": "Hey, little guy...",
@@ -3200,22 +3201,22 @@
     },
     "big_cat_school": {
       "name": "Любимый сноходец",
-      "description": "Теперь он не так одинок, как раньше",
+      "description": "Теперь он не так одинок, как раньше.",
       "condition": "Посмотрите на большого кота в School"
     },
     "doll_house": {
-      "name": "Delicate Doll",
-      "description": "Porcelain hearts; delicate and precious",
-      "condition": "Visit the Doll House"
+      "name": "Изящная кукла",
+      "description": "Фарфоровые сердца; прекрасные и хрупкие.",
+      "condition": "Посетите Doll House"
     },
     "the_ceiling": {
       "name": "Когда пол стал потолком",
       "condition": "Посетите The Ceiling"
     },
     "board_game_islands": {
-      "name": "Poing Poing",
-      "description": "Let's jump~~!",
-      "condition": "Visit Board Game Islands"
+      "name": "Прыг-скок",
+      "description": "Скачи с нами~~!",
+      "condition": "Посетите Board Game Islands"
     },
     "aquatic_cafe_creature": {
       "name": "Huh Wuh",
@@ -3247,9 +3248,9 @@
       "condition": "Visit the Streetlight Thief's lair in the Dream Pool"
     },
     "bat_jigsaw_puzzle": {
-      "name": "Flight Encounter",
-      "description": ">w< hello my flying friend!",
-      "condition": "Use the Bat effect in Jigsaw Puzzle World around the flying creatures"
+      "name": "Встреча в полёте",
+      "description": ">w< привет, летающий друг!",
+      "condition": "Используйте эффект Летучей Мыши рядом с летающими существами в Jigsaw Puzzle World"
     },
     "fashion_vaporwave_mall": {
       "name": "Fuchsia Fashionista",
@@ -3258,7 +3259,7 @@
     },
     "sugar_road_pyramid": {
       "name": "Треугольный человек-пирамида",
-      "description": "Жизнь в этом месте - просто сахар!",
+      "description": "Жизнь в этом месте — просто сахар!",
       "condition": "Поговорите с треугольноголовым существом в Sugar Road"
     },
     "head_wasteland": {
@@ -3297,8 +3298,8 @@
       "condition": "Use the Fairy effect to examine the Santa hat in Christmas World"
     },
     "bird_dream_mexico": {
-      "name": "Sweet Dreams Urotsuki!",
-      "condition": "Visit the red bird in Dream Mexico"
+      "name": "Спокойной ночи, Уроцуки!",
+      "condition": "Повстречайте красную птичку в Dream Mexico"
     },
     "city_subtractive_color": {
       "name": "Subtractive!",
@@ -3327,7 +3328,7 @@
     },
     "2kki_warzone": {
       "name": "Взгляд на 2000 снов",
-      "description": "Кажется, она через многое прошла.",
+      "description": "Кажется, она многое повидала.",
       "condition": "Посетите Warzone"
     },
     "execution_hallway": {
@@ -3390,19 +3391,19 @@
       "condition": "Cause a thunderstorm to appear outside of Overgrown Condominium"
     },
     "wacky_worms": {
-      "name": "Wormy Wormers!",
-      "description": "Who's ready to embark on a worm odyssey?!",
-      "condition": "Enter Wacky Worms"
+      "name": "Червивые червячки!",
+      "description": "Нас ждёт червичная одиссея!",
+      "condition": "Посетите Wacky Worms"
     },
     "depths_aquarium": {
-      "name": "Atlantis Aquarium",
-      "description": "Radiant aquarium hidden in the Depths",
-      "condition": "Visit the aquarium in Depths"
+      "name": "Аквариум Атлантиды",
+      "description": "Сияющий аквариум, что таится в глубинах",
+      "condition": "Посетите аквариум в Depths"
     },
     "toy_desert_mushroom": {
-      "name": "Cute Mushrooms",
-      "description": "Awwww! Are you mushroom dogs?",
-      "condition": "Find mushrooms in Toy Desert"
+      "name": "Милые грибочки",
+      "description": "Какая прелесть! Вы грибные пёсики?",
+      "condition": "Найдите грибы в Toy Desert"
     },
     "chaser_collision_world": {
       "name": "LOOK OUT",
@@ -3431,17 +3432,17 @@
       }
     },
     "snowy_theatre_lesser": {
-      "name": "Snowy Journey",
-      "condition": "Reach the seating places of the theater in Snowy Village"
+      "name": "Снежное приключение",
+      "condition": "Доберитесь до сидений театра в Snowy Village"
     },
     "snowy_theatre": {
       "name": "Colorful Brilliance",
       "condition": "Reach the seating places of the theater in Snowy Village in {TIME} or less in Time Trial Mode"
     },
     "rainbow_snow_plateau": {
-      "name": "Rainbow Snowglobe",
-      "description": "Oh, how the colored snow flies.",
-      "condition": "Visit Rainbow Snow Plateau"
+      "name": "Радужный снежный шар",
+      "description": "О, как красив в полёте цветной снег.",
+      "condition": "Посетите Rainbow Snow Plateau"
     },
     "stingray_skies": {
       "name": "Последние лучи солнца",
@@ -3469,14 +3470,14 @@
       "condition": "Посетите Magic Nexus"
     },
     "decrepit_dwg_statue": {
-      "name": "Giant Woman",
-      "description": "What a peaceful melody",
-      "condition": "Reach the hidden forest in Decrepit Dwellings and see the gigantic statue of a woman"
+      "name": "Гигантская леди",
+      "description": "Какая умиротворяющая мелодия...",
+      "condition": "Доберитесь до тайного леса в Decrepit Dwellings и взгляните на громадную статую женщины"
     },
     "rainbow_pipe_organ": {
-      "name": "Colorful Sounds",
-      "description": "Hear the gentle pastel chimes",
-      "condition": "Create a rainbow in Snowy Pipe Organ"
+      "name": "Разноцветные звуки",
+      "description": "Вслушайся в нежный пастельный звон.",
+      "condition": "Сделайте радугу в Snowy Pipe Organ"
     },
     "cats_udg_subway": {
       "name": "Catfish Corner",
@@ -3508,9 +3509,9 @@
       "condition": "Reach the limits of the Dream Pool and enter the Red Culvert"
     },
     "hitogata_elvis_place": {
-      "name": "Glowing Figure",
-      "description": "A sight that I'm used to",
-      "condition": "See Bubbleman Hitogata in the transition between Elvis Masada's Place and Power Plant"
+      "name": "Светящаяся фигура",
+      "description": "Уже привычная мне картина.",
+      "condition": "Взгляните на Пузырного Хитогату в переходе между Elvis Masada's Place и Power Plant"
     },
     "cheesecake_mount_girl": {
       "name": "Breakfast Addict",
@@ -3523,7 +3524,7 @@
     },
     "shinto_fortune": {
       "name": "Повезёт ли тебе?",
-      "description": "Случиться может всё: и хорошее, и плохое",
+      "description": "Случиться может всё: и хорошее, и плохое.",
       "condition": "Узнайте предсказание о вашем сне в Shinto Shrine"
     },
     "big_red_factory": {
@@ -3541,16 +3542,16 @@
     },
     "sands_of_self": {
       "name": "Suipelagic",
-      "description": "In an ocean of one's self.",
-      "condition": "Visit Sands of Self"
+      "description": "Путешествие по океану собственного \"я\".",
+      "condition": "Посетите Sands of Self"
     },
     "mountaintop_ruins": {
-      "name": "Mountaintop Ruins",
+      "name": "Руины на вершинах гор",
       "description": "Неподвластные времени строения средь гор лежат вблизи растений и глазных яблок.",
       "condition": "Посетите Mountaintop Ruins"
     },
     "valentine_meadow": {
-      "name": "Valentine Meadow",
+      "name": "Валентиновый луг",
       "description": "Понюхай розы...",
       "condition": "Посетите Valentine Meadow"
     },
@@ -3564,14 +3565,14 @@
       "condition": "Enter the Angler's Depths sub-area of Streetlight Docks"
     },
     "axolotl_abode": {
-      "name": "Axolotl's Comfort",
-      "description": "Oh, welcome! Please do enjoy your stay~",
-      "condition": "Visit Axolotl Abode"
+      "name": "Гостеприимные аксолотли",
+      "description": "Ой, здравствуй! Будь как дома~",
+      "condition": "Посетите Axolotl Abode"
     },
     "bridge_medical_utopia": {
       "name": "Chill Pill",
-      "description": "Make sure to relax after your hospital trip!",
-      "condition": "Visit the Red Sun Outlook"
+      "description": "Как следует отдохни после визита в больницу!",
+      "condition": "Посетите Red Sun Outlook"
     },
     "hex_factory_polygon": {
       "name": "Simulated Nature",
@@ -3579,9 +3580,9 @@
       "condition": "Use the Polygon effect near the lone tree in the Hexagonal Tile Factory of Critter Village"
     },
     "moonlight_rose_manor": {
-      "name": "Roses and Moonlight",
-      "description": "A breathtaking view that brings you serenity... and thorns to your sides.",
-      "condition": "See the moonlight view outside of the Rose Manor"
+      "name": "Розы в лунном свете",
+      "description": "Столь завораживающий вид дарует душевный покой... и риск уколоться шипами.",
+      "condition": "Взгляните на луну снаружи Rose Manor"
     },
     "hexagonal_pillar_psg": {
       "name": "Hexagonal Ruins",
@@ -3594,7 +3595,7 @@
     },
     "flicker_trail": {
       "name": "ЭЛТартар",
-      "description": "Знаешь, я научился бродить по собственному сознанию",
+      "description": "Знаешь, я научился бродить по собственному сознанию.",
       "condition": "Посетите Flicker Trail"
     },
     "twin_forests": {
@@ -3611,9 +3612,9 @@
       "condition": "Visit the secret area behind the locked door of the Legacy Nexus"
     },
     "salmon_shaded_set": {
-      "name": "Ribbon Chimney",
-      "description": "It's not salmon shaped, but it's cool!",
-      "condition": "Visit Salmon-shaded Settlement"
+      "name": "Дымоход-ленточка",
+      "description": "Эти дома как лосось только по цвету, но здесь всё равно классно!",
+      "condition": "Посетите Salmon-shaded Settlement"
     },
     "miso_dungeon_throne": {
       "name": "Ruler of the Dungeon",
@@ -3631,8 +3632,8 @@
       "condition": "Step on the red あ tile in Doodle Path"
     },
     "witch_heaven": {
-      "name": "Magic Paradise",
-      "condition": "Visit Witch Heaven"
+      "name": "Колдовской рай",
+      "condition": "Посетите Witch Heaven"
     },
     "lamps_house_vases": {
       "name": "Ceramic Daydream",
@@ -3682,13 +3683,13 @@
     },
     "2kki_marginal_effect": {
       "name": "Милое чудовище",
-      "description": "Третья нога в комплект (не) входит",
+      "description": "Третья нога в комплект (не) входит.",
       "condition": "Получите эффект Маргинала. Если он уже открыт, вернитесь в Broken Faces Area."
     },
     "2kki_cake_effect": {
       "name": "Вишенка на торте!",
       "description": "Вкусно...",
-      "condition": "Получите эффект Торта. Если он уже открыт, посетите Шимофури-тан в Cutlery World."
+      "condition": "Получите эффект Торта. Если он уже открыт, вернитесь к Шимофури-тан в Cutlery World."
     },
     "shimofuri_mask_sweets": {
       "name": "Cake! Cake! Cake!",
@@ -3706,9 +3707,9 @@
       "condition": "Взаимодействуйте с серым котом в Violet Galaxy"
     },
     "glowing_gemstone_cave": {
-      "name": "Crystal Haven",
-      "description": "Sparkle overload!!",
-      "condition": "Reach the glowing cave part of Gemstone Cave"
+      "name": "Кристальный уголок",
+      "description": "Перегрузка блеском!!",
+      "condition": "Доберитесь до грота сияющих кристаллов в Gemstone Cave"
     },
     "rain_bubble_world": {
       "name": "No More Bubbles!",
@@ -3754,14 +3755,14 @@
       "condition": "Trigger the Toxic Corruption event in Nerium Lab"
     },
     "herb_cat_pls_street": {
-      "name": "Catnip",
-      "description": "It'll all be better soon.",
-      "condition": "Interact with the cat-like creature in the Coffee Shop on Pleasure Street"
+      "name": "Кошачья мята",
+      "description": "Скоро всё исправится.",
+      "condition": "Взаимодействуйте с существом-кошкой в кофейне на Pleasure Street"
     },
     "mouse_furnace_pls_street": {
-      "name": "Radiating Warmth",
-      "description": "The mice nestle by the furnace in its soft, flickering glow while being surrounded by hanging stars and fruits - it's a whimsical scene fit for a children's book...",
-      "condition": "Enter the Mouse Furnace in Pleasure Street"
+      "name": "Лучащееся тепло",
+      "description": "Мышки ютятся поближе к мерцающей печи, что излучает нежный свет. Над их головами свисают звезды и разноцветные фрукты. Кажется, словно эта чудесная сцена прямиком из детской книжки...",
+      "condition": "Посетите дом с мышиной печью на Pleasure Street"
     },
     "mermaid_hunger_pls_street": {
       "name": "Something's Fishy",
@@ -3774,32 +3775,32 @@
       "condition": "See the creature in Claustrophobia"
     },
     "scrap_metal_passage": {
-      "name": "Scrapped Star",
-      "description": "A starry sky on a junkyard",
-      "condition": "Visit the two passages in Scrap Metal Passage"
+      "name": "Выброшенная звезда",
+      "description": "Звёздное небо на свалке.",
+      "condition": "Пройдите по обеим частям Scrap Metal Passage"
     },
     "alt_seaside_highway": {
       "name": "City Sights",
       "condition": "Visit the alternate cliffside at Seaside Highway"
     },
     "overdose_sniper_san": {
-      "name": "Lights Out",
-      "description": "What did you take?",
-      "condition": "Visit Sniper-san's Room in the Red Sun Outlook while the lights are out"
+      "name": "Света нет!",
+      "description": "Что ты принял?",
+      "condition": "Посетите комнату Снайпер-сана в Red Sun Outlook при выключенном свете"
     },
     "fantasy_dream": {
-      "name": "End of the Fantasy...",
-      "description": "... but the beginning of a new dream.",
-      "condition": "See the Ending #1. If you have already watched it, see it again from the Data menu of the computer."
+      "name": "Конец фантазии...",
+      "description": "... но и начало нового сна.",
+      "condition": "Посмотрите Концовку #1. Если она уже была достигнута, посмотрите её снова в разделе \"Данные\" вашего компьютера."
     },
     "dream_wanderer": {
-      "name": "A Breeze Leading to Home",
-      "description": "\"... because in the end, what other choice do we have other than keep on moving foward?\"",
-      "condition": "See the Ending #2. If you have already watched it, see it again from the Data menu of the computer."
+      "name": "Ветер, ведущий меня домой",
+      "description": "\"... ведь в конце концов, что нам остаётся, кроме как продолжать двигаться дальше?\"",
+      "condition": "Посмотрите Концовку #2. Если она уже была достигнута, посмотрите её снова в разделе \"Данные\" вашего компьютера."
     },
     "dreaming_doll": {
-      "name": "Dreaming Doll",
-      "condition": "See the Ending #3. If you have already watched it, see it again from the Data menu of the computer."
+      "name": "Кукла-сновидец",
+      "condition": "Посмотрите Концовку #3. Если она уже была достигнута, посмотрите её снова в разделе \"Данные\" вашего компьютера."
     },
     "cake_shop_repentance": {
       "name": "Chocolate Cake Shop",
@@ -3816,9 +3817,9 @@
       "condition": "Enter Blood Red Beach through Legacy Nexus and cause Sarah to appear"
     },
     "fish_oil_crab_shore": {
-      "name": "Rest Ashored",
-      "description": "It's like heaven (if you're a crab)",
-      "condition": "Reach the Crab Shore of Fish Oil Swamp"
+      "name": "Лежу на пляжу",
+      "description": "Райское местечко (если ты краб).",
+      "condition": "Доберитесь до пляжа с крабами на Fish Oil Swamp"
     },
     "fish_oil_swamp_angel": {
       "name": "I Sea Angel",
@@ -3831,13 +3832,13 @@
       "condition": "Equip the Penguin effect in front of the pointy penguin in Fish Oil Swamp"
     },
     "violet_galaxy_collectible": {
-      "name": "Effect Not Found",
-      "description": "E.V.E.R.Y.T.H.I.N.G.S. H.A.P.P.Y.",
-      "condition": "Trigger the event in Violet Galaxy"
+      "name": "Эффект не найден",
+      "description": "Б.Е.З.Г.Р.А.Н.И.Ч.Н.А.Я Р.А.Д.О.С.Т.Ь",
+      "condition": "Вызовите событие в Violet Galaxy"
     },
     "dragon_statue_world": {
-      "name": "Dragons Woah!",
-      "condition": "Visit Dragon Statue World"
+      "name": "Ого, драконы!",
+      "condition": "Посетите Dragon Statue World"
     },
     "karma_pleasure_street": {
       "name": "Instant Karma",
@@ -3878,9 +3879,9 @@
       "condition": "Interact with the Light Lady on the Hopeful Road of the Pitch Black Plateau"
     },
     "lemonade_office_phone": {
-      "name": "Phone of Doom",
-      "description": "I'm not sorry.",
-      "condition": "Use the yellow phone in Lemonade Edifice"
+      "name": "Судьбоносный телефон",
+      "description": "Я ни о чём не жалею.",
+      "condition": "Воспользуйтесь жёлтым телефоном в Lemonade Edifice"
     },
     "paint_shop_pls_street": {
       "name": "It's All Sunshine and Rainbows",
@@ -3912,9 +3913,9 @@
       "condition": "Visit the Grand Scientific Museum in {TIME} or less in Time Trial Mode"
     },
     "sour_void": {
-      "name": "Easy Peasy, Lemon Squeezy",
-      "description": "Lemons are pretty tasty, though they're a lil' sour!",
-      "condition": "Reach Sour Void"
+      "name": "Изи-пизи лемон сквизи",
+      "description": "Лимоны довольно вкусные, хоть и чутка кислые!",
+      "condition": "Доберитесь до Sour Void"
     },
     "maiden_snowy_village": {
       "name": "Maiden of the Frost",
@@ -3922,14 +3923,14 @@
       "condition": "Use the Glasses effect in the Maiden's Room in Snowy Village"
     },
     "planet_pollution_district": {
-      "name": "Saturn's Sibling",
-      "description": "A pure vessel resides in the sky.",
-      "condition": "See the giant planet in Pollution District"
+      "name": "Брат Сатурна",
+      "description": "В небе витает чистый сосуд.",
+      "condition": "Взгляните на гигантскую планету в Pollution District"
     },
     "tcn_condominium_floors": {
-      "name": "Linear Technology Complex",
-      "description": "An abandoned condominium in the snow, home of the spirits.",
-      "condition": "Pass through the nine floors of the Techno Condominium"
+      "name": "Линейный технологический комплекс",
+      "description": "Заброшенная высотка среди снега, что стала домом для духов.",
+      "condition": "Пройдите все девять этажей Techno Condominium"
     },
     "tch_condominium_ghost": {
       "name": "Wandering Curiosity",
@@ -3937,9 +3938,9 @@
       "condition": "Interact with the ghost on the fourth floor of the Techno Condominium"
     },
     "b_w_challenge": {
-      "name": "Black and White",
-      "description": "And also red, sometimes...",
-      "condition": "Visit the following monochrome worlds: Monochrome School, Monochrome Wastelands, Monochrome Feudal Japan, Monochromatic Abyss, Fused Faces World, Sea of Clouds, Monochrome Ranch, Monochrome Street, Doll House",
+      "name": "Чёрно-белое",
+      "description": "А порой и красное...",
+      "condition": "Посетите следующие монохромные миры: Monochrome School, Monochrome Wastelands, Monochrome Feudal Japan, Monochromatic Abyss, Fused Faces World, Sea of Clouds, Monochrome Ranch, Monochrome Street и Doll House.",
       "checkbox": {
         "b_w_mono_school_a|b_w_mono_school_b": "Monochrome School",
         "b_w_mono_wastelands": "Monochrome Wastelands",
@@ -3953,8 +3954,8 @@
       }
     },
     "moon_fox_kitsune_res": {
-      "name": "Lunar Protector",
-      "condition": "View the fox sitting on the moon in Kitsune Residence"
+      "name": "Лунная защитница",
+      "condition": "Взгляните на сидящую на луне лису в Kitsune Residence"
     },
     "cookie_isle": {
       "name": "Хрустящий остров",
@@ -4011,9 +4012,9 @@
       }
     },
     "bunny_ears_effect": {
-      "name": "Hop!",
-      "description": "A bunny goes...",
-      "condition": "Obtain the Bunny Ears effect. If you have already unlocked it, return to the top of the Eyeball Archives."
+      "name": "Скок!",
+      "description": "Зайчик прыгает...",
+      "condition": "Получите эффект Заячьих Ушей. Если он уже открыт, вернитесь на самую вершину Eyeball Archives."
     },
     "chicken_gift_balloon": {
       "name": "Surprise!",
@@ -4046,8 +4047,8 @@
       "condition": "Reach the Black Rose World of House Over the Rainbow in {TIME} or less in Time Trial Mode"
     },
     "frozen_glade": {
-      "name": "Свежесть и прохлада",
-      "description": "Вот бы попить воду из реки...",
+      "name": "Карикатура",
+      "description": "Бесконечное множество снежинок.",
       "condition": "Посетите Frozen Glade"
     },
     "vm_kitsune_residence": {
@@ -4056,9 +4057,9 @@
       "condition": "Interact with the fox vending machine in Kitsune Residence"
     },
     "kitsune_residence": {
-      "name": "Fox Heaven",
-      "description": "Where all fox spirits come to rest",
-      "condition": "Reach Kitsune Residence"
+      "name": "Лисий рай",
+      "description": "Души всех лис находят здесь покой.",
+      "condition": "Посетите Kitsune Residence"
     },
     "light_stargazing_puddle": {
       "name": "Star Puddles",
@@ -4089,9 +4090,9 @@
       "condition": "See the creatures in the shape of eight change their color by using the Boy and Marginal effects on the 8th floor of the Techno Condominium"
     },
     "guardian_forest_pier": {
-      "name": "The Forest's Angel",
-      "description": "Left to guard a now forgotten place",
-      "condition": "See the guardian in Forest Pier"
+      "name": "Лесной ангел",
+      "description": "Ему навечно суждено защищать это позабытое место.",
+      "condition": "Взгляните на стража в Forest Pier"
     },
     "town_maze": {
       "name": "О тьме и звёздном свете",
@@ -4099,8 +4100,8 @@
       "condition": "Посетите Town Maze"
     },
     "view_blissful_clinic": {
-      "name": "Sweet Moon",
-      "condition": "See the outside view of Blissful Clinic"
+      "name": "Сладкая луна",
+      "condition": "Полюбуйтесь видом наружу из Blissful Clinic"
     },
     "eye_golden_pyramid_path": {
       "name": "Golden Eye",
@@ -4108,9 +4109,9 @@
       "condition": "See the yellow eye in Golden Pyramid Path"
     },
     "diner_bathhouse": {
-      "name": "Family-Owned Diner",
-      "description": "Take a load off before OR after your bath.",
-      "condition": "Enter the dining hall of the Bathhouse"
+      "name": "Семейная закусочная",
+      "description": "Присядь и отдохни до ИЛИ после бани",
+      "condition": "Войдите в столовую Bathhouse"
     },
     "telephone_virtual_city": {
       "name": "Unexpected Call",
@@ -4133,8 +4134,8 @@
       "condition": "See the girl in Cherry Willow Path"
     },
     "girl_colorless_rose_garden": {
-      "name": "Colorless Girl",
-      "condition": "Obtain the menu type 58. If you have already unlocked it, return to the Colorless Rose Garden."
+      "name": "Бесцветная девочка",
+      "condition": "Получите стиль меню 58. Если он уже открыт, вернитесь в Rose Garden."
     },
     "girl_candyfloss_sea": {
       "name": "Cotton Candy Friends",
@@ -4234,9 +4235,9 @@
       "condition": "See the girl's corpse in Nerium Lab"
     },
     "archeology_dunes": {
-      "name": "Scarlet Extinction",
-      "description": "Dinosaur eats man, woman inherits the earth",
-      "condition": "Visit Paleontology Dunes"
+      "name": "Багровое вымирание",
+      "description": "Динозавр съел мужчин, теперь будущее за женщинами.",
+      "condition": "Посетите Paleontology Dunes"
     },
     "shroom_pollution_strict": {
       "name": "Sporedic Gaze",
@@ -4259,9 +4260,9 @@
       "condition": "Sit next to the green-haired girl in Port City and hear her sing"
     },
     "bird_cuckoo_skyline": {
-      "name": "Free Bird",
-      "description": "The sky's the limit!",
-      "condition": "See the mechanical bird at Cuckoo Skyline Express"
+      "name": "Вольная птица",
+      "description": "Свободна, словно птица в небесах!",
+      "condition": "Взгляните на механическую птицу в Cuckoo Skyline Express"
     },
     "cat_spiked_fence_garden": {
       "name": "Kitty-clops",
@@ -4270,7 +4271,7 @@
     },
     "sweet_medical_utopia": {
       "name": "Sweettopia.exe",
-      "description": "Добро пожаловать в нашу чудесную, милую больницу!",
+      "description": "Добро пожаловать в нашу чудесную и милую больницу!",
       "condition": "Посетите Sweet Medical Utopia"
     },
     "novaflow_mask_balloon": {
@@ -4379,14 +4380,14 @@
       "condition": "Chainsaw the Mouth Girl in Underground TV Complex"
     },
     "bat_tribe_settlement": {
-      "name": "Chiropteran Conversion",
-      "description": "It's always good for you, it's always good for me.",
-      "condition": "Obtain the Bat effect. If you have already unlocked it, return on its side of the river in Tribe Settlement."
+      "name": "Превращение в рукокрылого",
+      "description": "Всегда полезно и для тебя, и для меня.",
+      "condition": "Получите эффект Летучей Мыши. Если он уже открыт, ещё раз пересеките реку в Tribe Settlement."
     },
     "pinwheel_countryside": {
-      "name": "Ceaseless Breeze",
-      "description": "Don't let their spin hypnotize you!",
-      "condition": "Visit Pinwheel Countryside"
+      "name": "Неустанный бриз",
+      "description": "Не смотри на них долго, иначе впадёшь в транс!",
+      "condition": "Посетите Pinwheel Countryside"
     },
     "boy_spiked_fence_garden": {
       "name": "Pearly Whites",
@@ -4399,9 +4400,9 @@
       "condition": "Chainsaw the couple standing under the rest area in Tulip Lamp World"
     },
     "redips_sweet_medical": {
-      "name": "Crunch",
-      "description": "Nothing better than the taste of rifles in the morning",
-      "condition": "Find the red spider creature in the Red Sun Outlook"
+      "name": "Хруст",
+      "description": "Ничто не сравнится со вкусом утренних винтовок.",
+      "condition": "Найдите красное паукообразное существо в Red Sun Outlook"
     },
     "crystal_lake_2kki": {
       "name": "Мерцающие воды",
@@ -4414,9 +4415,9 @@
       "condition": "Look at the overgrown statue in Mountaintop Ruins"
     },
     "massage_vm_factory": {
-      "name": "All the Right Spots",
-      "description": "This feels amazing!",
-      "condition": "Sit on the massage chair in Vending Machine Factory"
+      "name": "Правильные точки",
+      "description": "Как же это приятно!",
+      "condition": "Сядьте в массажное кресло в Vending Machine Factory"
     },
     "dining_bathhouse_odd": {
       "name": "An Abandoned Flower",
@@ -4429,28 +4430,28 @@
       "condition": "Enter the store in Dice Swamp"
     },
     "pianist_moonlit_street": {
-      "name": "Moonlight Pianist",
-      "description": "Her song feels familiar somehow.",
-      "condition": "Visit the lovely pianist in Moonlit Street"
+      "name": "Лунная пианистка",
+      "description": "Почему-то её музыка кажется знакомой.",
+      "condition": "Повстречайте прелестную пианистку на Moonlit Street"
     },
     "moon_castles_cliff": {
-      "name": "The Castle's Satellite",
-      "condition": "Visit the cliff area of Moon and Castles"
+      "name": "Спутник замка",
+      "condition": "Посетите утёс в Moon and Castles"
     },
     "broken_shoal": {
-      "name": "Peaceful Ashes",
-      "description": "Who knew wrecks could be so beautiful?",
-      "condition": "Visit Broken Shoal"
+      "name": "Пепел спокойствия",
+      "description": "Даже не верится, что развалины могут быть настолько красивыми.",
+      "condition": "Посетите Broken Shoal"
     },
     "techno_rave_ruins": {
-      "name": "Hollow Rave",
-      "description": "Even without a soul to be seen, the party's still going on strong.",
-      "condition": "Visit Techno Rave Ruins"
+      "name": "Безжизненная тусовка",
+      "description": "Здесь ни души, но вечеринка всё же продолжается.",
+      "condition": "Посетите Techno Rave Ruins"
     },
     "sealed_rainbow_pillars": {
-      "name": "Sealed Light",
-      "description": "What kind of light needs to be sealed away...?",
-      "condition": "Visit Sealed Rainbow Pillars"
+      "name": "Запечатанный свет",
+      "description": "Каким должен быть свет, чтобы его решили запечатать...?",
+      "condition": "Посетите Sealed Rainbow Pillars"
     },
     "fragmented_station_kper": {
       "name": "Lonesome Key Keeper",
@@ -4468,8 +4469,8 @@
     },
     "bloom_nineny_nine": {
       "name": "Bloom 99",
-      "description": "Blooming along with the music.",
-      "condition": "Visit Bloom 99"
+      "description": "Расцветай под музыку.",
+      "condition": "Посетите Bloom 99"
     },
     "wheat_field_wheat": {
       "name": "Field of Dreams",
@@ -4477,7 +4478,7 @@
       "condition": "Visit the Wheat Field while the wheat is alive"
     },
     "wooden_cubes_playground": {
-      "name": "Wooden Cubes Playground",
+      "name": "Детская площадка с деревянными кубиками",
       "description": "Поиграй со мной!",
       "condition": "Посетите Wooden Cubes Playground"
     },
@@ -4508,9 +4509,9 @@
       }
     },
     "florist_flower_girl": {
-      "name": "Flowerhead",
-      "description": "You noticed me, Dear?",
-      "condition": "Interact with the flower girl in the Neon Phantasm sub-area of Florist"
+      "name": "Цветоголовая",
+      "description": "Ты меня заметила, дорогуша?",
+      "condition": "Взаимодействуйте с девушкой-цветком из зоны Неонового Фантазма в Florist"
     },
     "deep_cold_path_event": {
       "name": "Chilling Fate",
@@ -4572,9 +4573,9 @@
       "condition": "Interact with one of the apple creatures with the Red Riding Hood effect equipped in Sunset Road"
     },
     "puzzle_scattered_sky_fld": {
-      "name": "Scattered Scenery",
-      "description": "A view that is scattered all around.",
-      "condition": "Reach the end of the puzzle in Scattered Sky Fields"
+      "name": "Рассеянный пейзаж",
+      "description": "Вид отсюда во всех смыслах рассеянный.",
+      "condition": "Доберитесь до конца головоломки в Scattered Sky Fields"
     },
     "penseur_crimson_chair": {
       "name": "Lonely Sitter",
@@ -4592,9 +4593,9 @@
       }
     },
     "photo_overture_grs_bksh": {
-      "name": "Grayscale Photo Album",
-      "description": "From a vintage gray library",
-      "condition": "Reach the Photograph Overture in Grayscale Bookshelves"
+      "name": "Фотоальбом в серых тонах",
+      "description": "Из серой винтажной библиотеки.",
+      "condition": "Доберитесь до Увертюры Фотографий в Grayscale Bookshelves"
     },
     "banana_cerulean_school": {
       "name": "Potassium",
@@ -4614,8 +4615,8 @@
       }
     },
     "bittersweet_love": {
-      "name": "Dream Pigment Moon",
-      "description": "Get a good night of sleep!",
+      "name": "Луна с пигментом сна",
+      "description": "Выспись хорошенько!",
       "condition": "Доберитесь до конца Celestial Night."
     },
     "researcher_lover": {
@@ -4673,9 +4674,9 @@
       "condition": "Найдите Ничиё-сан в Flying Fish World"
     },
     "comet_infinite_library": {
-      "name": "Cosmic Tides",
-      "description": "Still here. Struggling against the cosmic tides, compared to which you are so... small.",
-      "condition": "Find the comet by using the telescope in Infinite Library"
+      "name": "Космические приливы",
+      "description": "Я до сих пор здесь и всё так же борюсь с космическими приливами. По сравнению с ними ты такая... крошечная.",
+      "condition": "Найдите комету при помощи телескопа в Infinite Library"
     },
     "arcade_travel_hotel": {
       "name": "Linear Equation Arcade",
@@ -4694,7 +4695,7 @@
     },
     "rune_dunes": {
       "name": "Пески Одала",
-      "description": "Могучие древние разломы между снами",
+      "description": "Могучие древние разломы между снами.",
       "condition": "Посетите Rune Dunes"
     },
     "broken_city_complete": {
@@ -4703,28 +4704,28 @@
       "condition": "Visit all of the areas of Broken City"
     },
     "rainbow_clock": {
-      "name": "Colorful Memories",
-      "description": "If you enjoyed the moment, then it wasn't wasted time",
+      "name": "Разноцветные воспоминания",
+      "description": "Если тебе было радостно, значит время прошло не зря.",
       "condition": "Посмотрите на Гигантские часы в Rainbow Silhouette World."
     },
     "fishy_friends": {
-      "name": "Jelly Friends",
-      "description": "Hidden deep within the dense, long reclaimed city, a lone aquarium of serenity...",
+      "name": "Друзья-медузы",
+      "description": "В глубинах города, что давно поглотила зелень, таится одинокий аквариум спокойствия...",
       "condition": "Доберитесь до Аквариума в Overgrown City."
     },
     "windswept_souls": {
-      "name": "Windswept Wilds",
-      "description": "The hollow shell of a former civilization now submerged under scarlet sand and the turquoise sky",
+      "name": "Ветреная пустошь",
+      "description": "Пустая оболочка былой цивилизации, ныне погребённая под алыми песками и бирюзовом небом.",
       "condition": "Узрите пустошь с одной из башен."
     },
     "2kki_wolf_effect": {
       "name": "Багряный вой",
-      "description": "Он воет на море",
+      "description": "Он воет на море.",
       "condition": "Взаимодействуйте с мальчиком-волком Оками на White Beach"
     },
     "the_assistant": {
       "name": "Упрямство",
-      "description": "Не нажимай на кнопки",
+      "description": "Не нажимай на кнопки.",
       "condition": "Сделайте покрытие Субмарины прозрачным."
     },
     "bodhisattva_glasses": {
@@ -4734,7 +4735,7 @@
     },
     "turtle_pond": {
       "name": "Мир джойстиков",
-      "description": "Озеро с ретро-контроллерами",
+      "description": "Озеро с ретро-контроллерами.",
       "condition": "Доберитесь до Handheld Game Pond в первый раз."
     },
     "chaos_exhibition_complete": {
@@ -4750,8 +4751,8 @@
       }
     },
     "cube_of_sweets": {
-      "name": "Cubic Sweets",
-      "description": "Now in 3 different flavors!",
+      "name": "Cake Selection",
+      "description": "Strawberry, Chocolate, Crepe... I don't know which one I want!",
       "condition": "Enter Cube of Sweets"
     },
     "glitch_hell": {
@@ -4760,8 +4761,8 @@
       "condition": "Reach Glitch Hell"
     },
     "alto_2kki": {
-      "name": "Flyin' Fresh Tunas!",
-      "condition": "Visit Alto"
+      "name": "Полёт свежих тунцов!",
+      "condition": "Посетите Alto"
     },
     "flower_lily_path": {
       "name": "Polychrome Morph",
@@ -4911,9 +4912,9 @@
       "condition": "Interact with one of the chasers in City of Revival's tower while using the Railroad Crossing effect"
     },
     "graveyard_master": {
-      "name": "Called by the Grave",
-      "description": "Choose 1 dreamer from your opponent's Graveyard; banish it and, if this happens, until the end of the next turn, its effects are negated.",
-      "condition": "Visit Graveyard World, Dim Graveyard, and Parallel Graveyard",
+      "name": "Могильный зов",
+      "description": "Выбери 1 сновидца на кладбище противника, а затем изгони его. Если это случится, эффекты этого сновидца отменятся до конца хода.",
+      "condition": "Посетите Graveyard World, Dim Graveyard и Parallel Graveyard",
       "checkbox": {
         "graveyard_world": "Graveyard World",
         "dim_graveyard": "Dim Graveyard",
@@ -4934,9 +4935,9 @@
       "condition": "Visit Scarlet Corridors"
     },
     "antiquated_h_v_promenade": {
-      "name": "Abandoned Resthouse",
-      "description": "Memories of a now forgotten love",
-      "condition": "Reach the Antiquated Resthouse in Verdant Promenade"
+      "name": "Заброшенный дом отдыха",
+      "description": "Воспоминания о позабытой любви.",
+      "condition": "Доберитесь до старого дома отдыха в Verdant Promenade"
     },
     "grayscale_books": {
       "name": "Magic Pages",
@@ -4945,7 +4946,7 @@
     },
     "arc_de_pillar_world": {
       "name": "Arc de Pilier",
-      "description": "Символ триумфа",
+      "description": "Символ триумфа.",
       "condition": "Посетите Arc de Pillar World"
     },
     "boss_dream_tropics": {
@@ -5003,8 +5004,8 @@
       "condition": "Enter the Blue Hand Passage in Faraway Forest"
     },
     "faucet_marsh_shallows": {
-      "name": "Squeezed to a Pulp",
-      "condition": "Get pressed in the faucet of Marshmallow Shallows"
+      "name": "Выжатая, как лимон",
+      "condition": "Окажитесь расплющены в кране из Marshmallow Shallows"
     },
     "shimakorpse_r_apartments": {
       "name": "Body in the Stairwell",
@@ -5026,9 +5027,9 @@
       "condition": "Получите стиль меню 19. Если он уже открыт, вернитесь в Chocolate World."
     },
     "midenwa_binding_site": {
-      "name": "Become One with the Phone... Again",
-      "description": "Is one Telephone effect not enough for you?",
-      "condition": "Equip the green telephone mask in Binding Site"
+      "name": "Стань едина с телефоном... снова",
+      "description": "Неужели одного эффекта Телефона тебе мало?",
+      "condition": "Наденьте маску зелёного телефона в Binding Site"
     },
     "race_unfamiliar_city": {
       "name": "Urotsuki Bike Championship",
@@ -5072,7 +5073,7 @@
     },
     "aurora_lake": {
       "name": "Флюоритовое озеро",
-      "description": "Вокруг столько свечения, что ориентироваться стало трудно",
+      "description": "Вокруг столько свечения, что ориентироваться стало трудно.",
       "condition": "Посетите Aurora Lake"
     },
     "cheese_c_candy_haven": {
@@ -5116,9 +5117,9 @@
       "condition": "Trigger the event that makes the Sierpinski Maze tentacle appears in Lamplit Stones"
     },
     "kite_adabana_gardens": {
-      "name": "Lost Kite",
-      "description": "Noo! My kite is stuck in the tree!",
-      "condition": "Find the kite stuck in a tree in Adabana Gardens"
+      "name": "Пропавший воздушный змей",
+      "description": "О нет! Мой воздушный змей запутался в листве!",
+      "condition": "Найдите упавшего на дерево воздушного змея в Adabana Gardens"
     },
     "blood_river_kaleidscope_w": {
       "name": "Crazy Kaleidoscopic Psychedelic Party",
@@ -5127,7 +5128,7 @@
     },
     "ocean_subsurface": {
       "name": "Рассекатели тьмы",
-      "description": "Под скрытым антарктическим океаном живут существа, способные прорезать мрак",
+      "description": "Под скрытым антарктическим океаном живут существа, способные прорезать мрак.",
       "condition": "Посетите Ocean Subsurface"
     },
     "sierpinski_magic": {
@@ -5150,7 +5151,7 @@
     },
     "tv_room_glitched_butterfly": {
       "name": "Триангулированный глаз",
-      "description": "Глаз бесконечности",
+      "description": "Глаз бесконечности.",
       "condition": "Посетите комнату с глазами в телевизорах в Glitched Butterfly Sector"
     },
     "coffee_deserted_town": {
@@ -5165,18 +5166,18 @@
     },
     "wing_deserted_town": {
       "name": "Крылья тени",
-      "description": "На крыльях тьмы",
+      "description": "На крыльях тьмы.",
       "condition": "Найдите крылатую статую в Deserted Town"
     },
     "flower_deserted_town": {
       "name": "Цветок мрака",
-      "description": "Пусть тень всегда берёт верх",
+      "description": "Пусть тень всегда берёт верх.",
       "condition": "Найдите гигантский цветок в Deserted Town"
     },
     "barricated_gate_complex": {
-      "name": "The Second Obstruction",
-      "description": "What lies beyond these walls?",
-      "condition": "Reach the barricaded gate in the Complex"
+      "name": "Второе препятствие",
+      "description": "Что же таится за этими стенами?",
+      "condition": "Доберитесь до заграждённых врат в Complex"
     },
     "old_train_station_link": {
       "name": "Sacred Cone of Salvation",
@@ -5238,9 +5239,9 @@
       "condition": "Reach the top of the Birthday Tower"
     },
     "madouro_binding_site": {
-      "name": "Proto-Uro",
-      "description": "Quite a familiar face...",
-      "condition": "Equip the Prototype Urotsuki mask in Binding Site"
+      "name": "Прото-Уро",
+      "description": "Какое знакомое лицо...",
+      "condition": "Наденьте маску Прототипа Уроцуки в Binding Site"
     },
     "limbus_plains": {
       "name": "Непостижимый пазл",
@@ -5253,14 +5254,14 @@
       "condition": "Equip the cursor mask in ASCII Symbol Zone"
     },
     "english_thunder_ovlook": {
-      "name": "English Thunderstorm",
+      "name": "Английская гроза",
       "description": "But it's time to crush this feeling, as soon as it rains.",
-      "condition": "Reach the overlook in English Thundershower"
+      "condition": "Выйдите на балкон в English Thundershower"
     },
     "aquatic_c_c_bedroom_light": {
-      "name": "Comfy Cubicle",
-      "description": "The perfect place to live",
-      "condition": "See Firehead's bedroom when the lights are ON and when the lights are OFF in Aquatic Cube City"
+      "name": "Уютный кубик",
+      "description": "Идеальное место для жизни.",
+      "condition": "Взгляните на спальню Огнеглава в Aquatic Cube City и при включенном, и при выключенном свете"
     },
     "gakuran_kun_monster_jaw": {
       "name": "Snork Mimimimi...",
@@ -5269,7 +5270,7 @@
     },
     "hourglass_s_sky_coast": {
       "name": "Высоченный таймер",
-      "description": "Интересный способ пустить в дело весь этот песок",
+      "description": "Интересный способ пустить в дело весь этот песок.",
       "condition": "Доберитесь до вершины песочных часов в Summer Sky Coast"
     },
     "big_fish_underground_lake": {
@@ -5385,9 +5386,9 @@
       "condition": "See all of the variations in the Bone-Chewing Creature area in Overlapping Moons"
     },
     "grapex_grape_mall": {
-      "name": "Grapex-Man",
-      "description": "Do you think he's made out of grapes?",
-      "condition": "See Grapex-Man sitting on the couch in Grape Mall"
+      "name": "Виногс-мен",
+      "description": "Думаешь, он сделан из винограда?",
+      "condition": "Взгляните на Виногс-мена, который сидит в Grape Mall"
     },
     "scott_waterlogged_flats": {
       "name": "Paying a Friend a Visit",
@@ -5436,9 +5437,9 @@
       "condition": "Equip the Red Riding Hood or Grave effect near the silhouette in Black Sphere World"
     },
     "star_whispering_palace": {
-      "name": "Stars and Serenity",
-      "description": "Come dust collecting with us :3",
-      "condition": "Visit the star storage in Whispering Palace"
+      "name": "Звёзды и безмятежность",
+      "description": "Давай собирать пыль вместе с нами :3",
+      "condition": "Войдите в хранилище звёзд в Whispering Palace"
     },
     "blood_rose_canal": {
       "name": "Sweet Bloodied Fragrance",
@@ -5455,9 +5456,9 @@
       "condition": "Reach the Pillar of Rest in Amoeba Woods"
     },
     "dream_pool_entrance": {
-      "name": "Burst Water Pipes",
-      "description": "A good entrance to the frontier of darkness, drowning in the depths...",
-      "condition": "Reach the entrance of the Dream Pool"
+      "name": "Прорыв водопроводных труб",
+      "description": "Необычный вход в рубеж тьмы, что таится на глубине...",
+      "condition": "Доберитесь до входа в Dream Pool"
     },
     "cube_space_dark_nexus": {
       "name": "Living in a Cubicle",
@@ -5485,9 +5486,9 @@
       "condition": "Reach the Realm of Damnation in the Dark Nexus"
     },
     "azure_garden": {
-      "name": "Azurite Garden",
-      "description": "Pristine blue gardens located deep within one's subconciousness...",
-      "condition": "Visit Azure Garden"
+      "name": "Азуритовый сад",
+      "description": "Нетронутые синие сады в глубине моего подсознания...",
+      "condition": "Посетите Azure Garden"
     },
     "eye_room_magical_passage": {
       "name": "Magical Cube of Wonders",
@@ -5496,7 +5497,7 @@
     },
     "orange_forest_bird": {
       "name": "Двойственная пташка",
-      "description": "Коридорный часовой",
+      "description": "Коридорный часовой.",
       "condition": "Посмотрите на птицеподобное оранжевое существо в Orange Forest"
     },
     "swamp_azure_garden": {
@@ -5548,8 +5549,8 @@
       "condition": "Equip the Lantern effect near the lonely man in the Tomato Hole of Domino Maze"
     },
     "myriad_blossoms": {
-      "name": "Is it Mist or Clouds?",
-      "description": "Come now, come now ~ Let's go and see them ~",
+      "name": "Здесь туманно или облачно?",
+      "description": "Ну пойдём же, пойдём ~ Давай на них посмотрим ~",
       "condition": "Доберитесь до Sakura Path через Shinto Shrine."
     },
     "maiko_sakura_forest": {
@@ -5608,8 +5609,7 @@
       "condition": "See the woman tangled in wires in Binary World"
     },
     "bear_n_bot_flooded_baths": {
-      "name": "Bear-N-Bot",
-      "description": "Flooded Baths' favorite armored drink vendor!",
+      "name": "A Drink For Every Nyan!!",
       "condition": "Interact with the bear or robot at the drink stand in Flooded Baths"
     },
     "moth_girl_moth_world": {
@@ -5647,8 +5647,8 @@
       "condition": "Посетите Demoscene Tapestry Club"
     },
     "ghost_cafe_urban_under": {
-      "name": "Обитель духов",
-      "description": "Чувствуй себя как дома",
+      "name": "Wanna Chill with the Ghost?",
+      "description": "Would you care for a drink?",
       "condition": "Посетите призрачное кафе в Urban Underworld"
     },
     "akabeko_basement_oddities": {
@@ -5667,9 +5667,9 @@
       "condition": "Взгляните на статую Кета в Poseidon Plaza"
     },
     "girl_dream_precint": {
-      "name": "Retaliation",
-      "description": "Protect your loved ones",
-      "condition": "Chainsaw the Detective with turquoise hair in Dream Precinct"
+      "name": "Nice try, Urotsuki",
+      "description": "You may have a chainsaw, but I have this sword...",
+      "condition": "Attempt to chainsaw the Police Chief in Dream Precinct"
     },
     "creature_downfall_garden_a": {
       "name": "The Squisher",
@@ -5686,14 +5686,14 @@
       "condition": "Let the plant girl heal you while using the Plaster Cast effect in Moss World"
     },
     "glittering_desert": {
-      "name": "Twilight Desert",
-      "description": "Vibing in a glimmering atmosphere",
-      "condition": "Visit Glittering Desert"
+      "name": "Сумрачная пещера",
+      "description": "Кайфую в мерцающей атмосфере.",
+      "condition": "Посетите Glittering Desert"
     },
     "twintails_effect": {
-      "name": "The Wolf of Infinite Dream",
-      "description": "Essence of twintails",
-      "condition": "Obtain the Twintails effect. If you have already unlocked it, return where it can be found at The Deciding Street."
+      "name": "Волк вечного сна",
+      "description": "Сама сущность хвостиков.",
+      "condition": "Получите эффект Хвостиков. Если он уже открыт, вернитесь к месту его нахождения на Deciding Street."
     },
     "quarter_flats": {
       "name": "Ceramic Islands",
@@ -5838,7 +5838,7 @@
     },
     "roux_art_exposition": {
       "name": "Глаза смотрящего",
-      "description": "\"Человеческое тело — словно произведение искусства. Нравится многим, но не владельцу.\" -T",
+      "description": "\"Человеческое тело — словно произведение искусства. Нравится многим, но не владельцу.\"",
       "condition": "Взаимодействуйте с картиной искаженной Уроцуки в Art Exposition"
     },
     "sea_sponge_path": {
@@ -5919,9 +5919,9 @@
       "condition": "Visit the inside of the Museum of Curiosities and unlock all of its connections"
     },
     "maiko_effect": {
-      "name": "My, My, Maiko",
-      "description": "You've shown some respect.",
-      "condition": "Obtain the Maiko effect. If you have already unlocked it, return inside the Shinto Shrine."
+      "name": "Май, май, майко",
+      "description": "Ты выразила должное почтение.",
+      "condition": "Получите эффект Майко. Если он уже открыт, вернитесь внутрь Shinto Shrine."
     },
     "light_graveyard_of _rep": {
       "name": "Danger Prediction",
@@ -5929,9 +5929,9 @@
       "condition": "Use the Lantern effect in the pink room of Graveyard of Repentance"
     },
     "kagami_mochi_golden_sunset": {
-      "name": "Kagami Uro",
-      "description": "Mochiii~ so cute!!!",
-      "condition": "Equip the Kagami Mochi mask in Golden Sunset Estate"
+      "name": "Кагами Уро",
+      "description": "Мотиии~ как мило!!!",
+      "condition": "Наденьте маску Кагами Моти в Golden Sunset Estate"
     },
     "sheep_mask": {
       "name": "World's Sleepiest Sheep",
@@ -5944,19 +5944,19 @@
       "condition": "Try the two menu styles at the Nerium Lab"
     },
     "rose_factory": {
-      "name": "Resilient Rose",
-      "description": "\"Amidst the myriads of mechanizations scattered inside this factory, rosebuds grew on the edge of light, the light of the sunsetting sky.\"",
-      "condition": "Visit Rose Factory"
+      "name": "Непреклонная роза",
+      "description": "\"Среди бесчисленных механизмов, разбросанных по этому заводу, распустились бутоны красных роз. Заходящее солнце проливает на них последние отблески своего света.\"",
+      "condition": "Посетите Rose Factory"
     },
     "chainlink_purple_world": {
-      "name": "Plance Dants",
-      "description": "(Pssst, they like the Fairy effect)",
-      "condition": "Reach the Chainlink Path of Garden World from Purple World"
+      "name": "Фанец тлоры",
+      "description": "(Пссс, им нравится эффект Феи)",
+      "condition": "Доберитесь до Сетчатого Пути в Garden World из Purple World"
     },
     "gachapon_plains": {
-      "name": "Capsules",
-      "description": "I got the one I wanted! Yay!",
-      "condition": "Visit Gachapon Plains"
+      "name": "Капсулы",
+      "description": "Попалась та, которую я и хотела! Ура!",
+      "condition": "Посетите Gachapon Plains"
     },
     "insect_clover_ponds": {
       "name": "The Pond Dancing Bugs",
@@ -5992,9 +5992,9 @@
       "condition": "Visit the Tropical Jungle of Grand Scientific Museum"
     },
     "galactic_park": {
-      "name": "Little Starry Paradise",
-      "description": "A beautiful, starry park ☆",
-      "condition": "Visit Galactic Park"
+      "name": "Маленький звёздный рай",
+      "description": "Прекрасный звёздный парк ☆",
+      "condition": "Посетите Galactic Park"
     },
     "jigsaw_junction": {
       "name": "Фрагменты пазла",
@@ -6017,9 +6017,9 @@
       "condition": "Equip the Bunny Ears effect near the shapeshifting statue in Animated Hub"
     },
     "neon_caves": {
-      "name": "Neon Den",
-      "description": "The dance of the neon creatures!!",
-      "condition": "Visit Neon Caves"
+      "name": "Неоновое логово",
+      "description": "Танец неоновых существ!!",
+      "condition": "Посетите Neon Caves"
     },
     "snake_woman_snowdrop_garden": {
       "name": "Snowy Hisstress",
@@ -6143,7 +6143,7 @@
     "tissue_effect": {
       "name": "Идя по твоим салфеткам",
       "description": "Восхитительный способ найти обратный путь.",
-      "condition": "Получите эффект Салфеток. Если он уже открыт, вернитесь в локацию с ним в White Fern World."
+      "condition": "Получите эффект Салфеток. Если он уже открыт, вернитесь к месту его нахождения в White Fern World."
     },
     "cyborg_windy_factory": {
       "name": "Cyborg Girl",
@@ -6152,7 +6152,7 @@
     },
     "tiled_canvas": {
       "name": "Ностальгическая плитка",
-      "description": "Воспоминания о прекрасной мелодии и огнях, что мерцают в этом мире",
+      "description": "Воспоминания о прекрасной мелодии и огнях, что мерцают в этом мире.",
       "condition": "Посетите Tiled Canvas"
     },
     "crimson_park": {
@@ -6166,9 +6166,9 @@
       "condition": "Obtain the menu type 100. If you have already unlocked it, return where it can be found in Glitched Digits."
     },
     "radiant_waters": {
-      "name": "Bioluminescent Lantern",
-      "description": "These scattered stone lanterns hold the light from the accompanying bioluminescent mushrooms and grass.",
-      "condition": "Visit Radiant Waters"
+      "name": "Биолюминисцентный светильник",
+      "description": "Свет биолюминисцентных грибов и трав питает разбросанные по этому миру камни-светильники.",
+      "condition": "Посетите Radiant Waters"
     },
     "house_rockbound_beach": {
       "name": "Junk in the Trunk",
@@ -6340,9 +6340,9 @@
       "condition": "Throw a coin in the fountain in Butterfly Garden"
     },
     "drum_effect": {
-      "name": "Drum 'n' Fun!",
-      "description": "Urotsuki sized drum? Or drum sized Urotsuki?",
-      "condition": "Obtain the Drum effect. If you have already unlocked it, return to Onyx Tile World."
+      "name": "Драм-н-фан!",
+      "description": "Барабан размером с Уроцуки? Или Уроцуки размером с барабан?",
+      "condition": "Получите эффект Барабана. Если он уже открыт, вернитесь в Onyx Tile World."
     },
     "eldritch_sands_of_self": {
       "name": "Archangel of Oneirophobia",
@@ -6405,9 +6405,9 @@
       "condition": "Найдите кровавое лицо в in Dark Museum"
     },
     "luminous_lake_statue": {
-      "name": "Dragon's Peak",
-      "description": "The majestic dragon overlooking the gentle twilight lake...",
-      "condition": "Visit the Dragon's Peak in Luminous Lake and see the dragon through the telescope"
+      "name": "Пик дракона",
+      "description": "Величественный дракон взирает на озеро в мягких сумерках...",
+      "condition": "Посетите Драконий пик в Luminous Lake и взгляните на дракона в телескоп"
     },
     "2kki_menu_59": {
       "name": "Moonlit Enchantress",
@@ -6420,9 +6420,9 @@
       "condition": "Visit the interior of the large lantern in Rural Starflower Field"
     },
     "deity_olympus_ruins": {
-      "name": "Guardian of Olympus",
-      "description": "Sacred Protector overlooking the once powerful, long fallen megalopolis...",
-      "condition": "See the deity in Olympus Ruins"
+      "name": "Страж Олимпа",
+      "description": "Священный защитник, что следит за некогда могущественным, но давно павшим мегаполисом...",
+      "condition": "Взгляните на божество в Olympus Ruins"
     },
     "chainsaw_tv_tvland": {
       "name": "TURN IT OFF!",
@@ -6463,9 +6463,9 @@
       "condition": "Interact with the cat pillar in Vivian's Room in Balloon Park"
     },
     "peach_teru_bridge_swamp_islands": {
-      "name": "Peach Teru Teru Bōzu",
-      "description": "Always here, no matter rain or shine",
-      "condition": "See the peach teru teru bōzu at Bridge Swamp Islands"
+      "name": "Персиковые теру-теру-бозу",
+      "description": "Всегда здесь: и под дождём, и под солнцем",
+      "condition": "Взгляните на персиковых теру-теру-бозу в Bridge Swamp Islands"
     },
     "pink_udg_runo_warehouse": {
       "name": "Matching Cute Beanie",
@@ -6530,9 +6530,9 @@
       "condition": "Visit Boolean Plains"
     },
     "lovestruck_realm": {
-      "name": "Lovestruck Realm Bears",
-      "description": "In the dark void emerged a glowing red land, filled with smiling faces, drifting hearts, and giant bears beneath a crimson moon.",
-      "condition": "Visit Lovestruck Realm"
+      "name": "Земли влюблённых мишек",
+      "description": "Среди кромешной тьмы возник сияющий красный мир, полный улыбающихся лиц, дрейфующих сердец и огромных медведей под багровой луной.",
+      "condition": "Посетите Lovestruck Realm"
     },
     "blue_sanctuary": {
       "name": "Безмятежность",
@@ -6540,9 +6540,9 @@
       "condition": "Посетите Blue Sanctuary"
     },
     "cinnabar_new_japan_town": {
-      "name": "Red Girl",
-      "description": "The girl at the bus stop earlier!",
-      "condition": "Visit Cinnabar's Room in New Japan Town"
+      "name": "Красная девушка",
+      "description": "Та самая девушка с остановки!",
+      "condition": "Посетите комнату Киновари в New Japan Town"
     },
     "lezaxzasea_docks": {
       "name": "Floating Lanterns",
@@ -6648,9 +6648,9 @@
       "condition": "Use the Insect effect in Glowing Hives"
     },
     "bodacious_rotation_station": {
-      "name": "Radical Revolutions",
-      "description": "Spinning the day away!",
-      "condition": "Visit Bodacious Rotation Station"
+      "name": "Полные обороты",
+      "description": "Крутятся днями напролёт!",
+      "condition": "Посетите Bodacious Rotation Station"
     },
     "grave_effect": {
       "name": "Покоюсь с миром",
@@ -6669,7 +6669,7 @@
     },
     "rice_dumpling_plateau": {
       "name": "Ланчбокс с онигири",
-      "description": "ням ням ням",
+      "description": "ням-ням-ням",
       "condition": "Посетите Rice Dumpling Plateau"
     },
     "2kki_menu_92": {
@@ -6678,9 +6678,9 @@
       "condition": "Obtain the menu type 92. If you have already unlocked it, return where it can be found in Sushi Roll Swamp."
     },
     "maiden_outlook": {
-      "name": "Crazy Hina Doll",
-      "description": "Oh, that wasn't supposed to happen...",
-      "condition": "Visit Maiden Outlook"
+      "name": "Безумная кукла хина",
+      "description": "Ой, что-то пошло не по плану...",
+      "condition": "Посетите Maiden Outlook"
     },
     "reclaimed_town": {
       "name": "Единение с природой",
@@ -6718,9 +6718,9 @@
       "condition": "Obtain the menu type 104. If you have already unlocked it, return where it can be found in Frozen Stratosphere."
     },
     "crowbar_abyss": {
-      "name": "Untrusty Hardware",
-      "description": "We were not in fact, ready for unforeseen consequences.",
-      "condition": "Visit Crowbar Abyss"
+      "name": "Ненадёжные инструменты",
+      "description": "И всё же мы не были готовы к неожиданным последствиям.",
+      "condition": "Посетите Crowbar Abyss"
     },
     "outlook_heartclipse_sea_sniper": {
       "name": "All I can see is red...",
@@ -6756,7 +6756,7 @@
     },
     "checkered_towers": {
       "name": "Проклятье башен!",
-      "description": "Они никогда не падут",
+      "description": "Они никогда не падут.",
       "condition": "Посетите Checkered Towers"
     },
     "vm_quartzite_corridors": {
@@ -6800,9 +6800,9 @@
       "condition": "See the structure in the dark area in Twilight Park"
     },
     "ornament_world": {
-      "name": "Ornament Pendulum",
-      "description": "And there it goes... oh... it's gone... OH, it's back!",
-      "condition": "Visit Ornament World"
+      "name": "Маятник с орнаментом",
+      "description": "Вот-вот приблизится... ой... ушёл... ОЙ, он вернулся!",
+      "condition": "Посетите Ornament World"
     },
     "sign_room_fake_apartments": {
       "name": "Signage",
@@ -6887,8 +6887,8 @@
       "condition": "Visit Litter Heaven"
     },
     "still_life": {
-      "name": "Eternalized Nature",
-      "condition": "Visit Still Life"
+      "name": "Увековеченная природа",
+      "condition": "Посетите Still Life"
     },
     "moonlit_pharmacy_society": {
       "name": "Remembered Me?",
@@ -6945,9 +6945,9 @@
       "condition": "Visit Artist's Block"
     },
     "nobodys_park": {
-      "name": "If you love nobody...",
-      "description": "Nobody loves you too.",
-      "condition": "Visit Nobody's Park"
+      "name": "Даже если ты не любишь никого...",
+      "description": "Никого всё равно любит тебя.",
+      "condition": "Посетите Nobody's Park"
     },
     "keroshi_rain_forest": {
       "name": "Keroshi the Frog",
@@ -7064,9 +7064,9 @@
       "condition": "Visit Stone Age"
     },
     "sink_catalog": {
-      "name": "It's All Forgotten Now",
-      "description": "Peruse the catalog.",
-      "condition": "Visit Sink Catalog"
+      "name": "Сейчас всё позабыто",
+      "description": "Ознакомься с каталогом.",
+      "condition": "Посетите Sink Catalog"
     },
     "cockerel_mosenite": {
       "name": "Flowing Tail Plumage",
@@ -7088,9 +7088,9 @@
       "condition": "Interact with the green creature in the north part of Highway"
     },
     "fall_shoal": {
-      "name": "Undulating Fall Ears",
-      "description": "Autumn ears are waving their hands...",
-      "condition": "Visit Fall Shoal"
+      "name": "Колыхание колосьев",
+      "description": "Осенние колоски машут тебе рукой...",
+      "condition": "Посетите Fall Shoal"
     },
     "boy_cake_room_pleasure_street": {
       "name": "Secret of the Cake Room",
@@ -7148,9 +7148,9 @@
       "condition": "Взаимодействуйте с существом из палочек для еды в Rice Bowl World"
     },
     "field_of_cosmos": {
-      "name": "Floral Sincerity ",
-      "description": "Every step I take, flowers bloom, they lead me to tranquility, the flora embraces me and everything feels okay again.",
-      "condition": "Visit Field of Cosmos"
+      "name": "Цветочная искренность",
+      "description": "С каждым шагом под моими ногами распускаются цветы. Они ведут меня к безмятежности, заключают в свои объятия — и кажется, что всё снова становится хорошо.",
+      "condition": "Посетите Field of Cosmos"
     },
     "sky_outlook_port_city": {
       "name": "Cloud Gazing",
@@ -7158,9 +7158,9 @@
       "condition": "Reach the outlook and see the blue sky in Port City"
     },
     "twitching_child_night_world": {
-      "name": "Leave Me Alone",
-      "description": "Perhaps this was a bad time to walk in...",
-      "condition": "Trigger the Twitching Child event in Night World"
+      "name": "Отстань от меня",
+      "description": "Кажется, я не вовремя...",
+      "condition": "Вызовите событие \"Дёргающийся ребёнок\" в Night World"
     },
     "m_wave_indeterminate_atrium": {
       "name": "Starchaser",
@@ -7222,9 +7222,9 @@
       "condition": "Obtain the menu type 99. If you have already unlocked it, return where it can be found in Radiant Waters."
     },
     "mint_town": {
-      "name": "Chasing the Mint Breeze",
-      "description": "Where the windmills sing and the air smells like mint.",
-      "condition": "Visit Mint Town"
+      "name": "В погоне за мятным бризом",
+      "description": "Там, где поют мельницы, а ветер пахнет мятой.",
+      "condition": "Посетите Mint Town"
     },
     "house_holographic_reef": {
       "name": "Crystallized Echo Chamber",
@@ -7301,13 +7301,13 @@
       "condition": "Reach the monochrome passage in Olympus Ruins"
     },
     "forgotten_station": {
-      "name": "Last Train Home",
-      "description": "Just leaving town, but I really want tonight to last forever.",
-      "condition": "Visit Forgotten Station"
+      "name": "Последний поезд домой",
+      "description": "Я уезжаю из города, но очень хочу, чтобы эта ночь никогда не заканчивалась.",
+      "condition": "Посетите Forgotten Station"
     },
     "house_of_vases": {
-      "name": "Lovely Ceramics",
-      "condition": "Visit House of Vases"
+      "name": "Stylish Ceramics",
+      "condition": "Посетите House of Vases"
     },
     "rune_jade_dunes": {
       "name": "Jade Rune",
@@ -7315,19 +7315,19 @@
       "condition": "Interact with the jade rune in Jade Dunes"
     },
     "pop_revoir": {
-      "name": "Plastic Blues",
-      "description": "\"I guess trees are blue now.\"",
-      "condition": "Visit Pop Revoir"
+      "name": "Пластичная синева",
+      "description": "\"Кажется, деревья теперь синие.\"",
+      "condition": "Посетите Pop Revoir"
     },
     "pink_house_pastel_dream_sea": {
-      "name": "Pink House Under The Sea",
-      "description": "As you gaze at sky, you see a bunny, hopping around and feasting on the fresh grass near the house",
+      "name": "Secret Pink House in the Pastel Vibrant Sea",
+      "description": "Having fun moving to the left over and over again?",
       "condition": "Reach the pink house in the Sargat Layer of Pastel Dream Sea"
     },
     "city_of_revival_main": {
-      "name": "The City that Revives You",
-      "description": "A fresh take at the future of cities, maybe?",
-      "condition": "Visit the main area of City of Revival"
+      "name": "Город, который тебя возродит",
+      "description": "Свежий взгляд на будущее городов?",
+      "condition": "Посетите главную часть City of Revival"
     },
     "secret_room_secret_society": {
       "name": "An Eternal Cycle of Death and Birth",
@@ -7345,9 +7345,9 @@
       "condition": "Trigger the Photorealistic Event in Fused Faces World"
     },
     "window_room": {
-      "name": "Lonely Windows",
-      "description": "Just gazing out a little bit...",
-      "condition": "Visit Window Room"
+      "name": "Одинокие окна",
+      "description": "Я лишь мельком в них посмотрю...",
+      "condition": "Посетите Window Room"
     },
     "silver_girl_crossing_archipelago": {
       "name": "She of Silver",
@@ -7365,9 +7365,9 @@
       "condition": "Obtain the menu type 105. If you have already unlocked it, return to Garden Festival."
     },
     "invisible_effect": {
-      "name": "Yukata's Maze",
-      "description": "Now you see Uro, now you don't.",
-      "condition": "Obtain the Invisible effect. If you have already unlocked it, return where it can be found in the Invisible Maze."
+      "name": "Лабиринт Юкаты",
+      "description": "Сейчас Уро видно, а сейчас — нет.",
+      "condition": "Получите эффект Невидимки. Если он уже открыт, вернитесь к месту его нахождения в Invisible Maze."
     },
     "worker_the_clocktower": {
       "name": "Стойкие удары сердца, питаемого механизмами",
@@ -7389,9 +7389,9 @@
       "condition": "Interact with the bloody figure in White Lily Laboratory"
     },
     "eyeball_bomb_effect": {
-      "name": "3, 2, 1... Boom Blast!",
-      "description": "Who gave the bomb that adorable eye?",
-      "condition": "Obtain the Eyeball Bomb effect. If you have already unlocked it, return to Mini-Maze."
+      "name": "3, 2, 1... Ба-бах!",
+      "description": "И откуда у бомбы такой милый глазик?",
+      "condition": "Получите эффект Глаза-Бомбы. Если он уже открыт, вернитесь в Mini-Maze."
     },
     "snake_water_reclamation_facility": {
       "name": "Snake of the Wastewater",
@@ -7425,7 +7425,7 @@
     "red_riding_hood_effect": {
       "name": "Фрукты не срывать!",
       "description": "Эти яблочки велено отнести бабушке...",
-      "condition": "Получите эффект Красной Шапочки. Если он уже открыт, вернитесь в локацию с ним в Fairy Tale Woods или Birch Forest."
+      "condition": "Получите эффект Красной Шапочки. Если он уже открыт, вернитесь к месту его нахождения в Fairy Tale Woods или Birch Forest."
     },
     "plant_roadkill_forest": {
       "name": "The Mournful Hue",
@@ -7502,9 +7502,9 @@
       "condition": "Reveal the face of the girl wearing Noh masks in Lively Tower"
     },
     "festive_archipelago": {
-      "name": "Festivity",
-      "description": "Happy holidays!",
-      "condition": "Visit Festive Archipelago"
+      "name": "Торжества",
+      "description": "С праздником!",
+      "condition": "Посетите Festive Archipelago"
     },
     "swamp_of_remembrance": {
       "name": "A Place That Dreamed You Back",
@@ -7529,14 +7529,14 @@
       }
     },
     "valentine_mail": {
-      "name": "Decorated Mail for You",
-      "description": "Will you accept my feelings?",
-      "condition": "Visit Valentine Mail"
+      "name": "Украшенный конвертик для тебя",
+      "description": "Ты примешь мои чувства?",
+      "condition": "Посетите Valentine Mail"
     },
     "glasses_effect": {
-      "name": "Esoteric Optics",
-      "description": "What enigmas await beyond these lenses?",
-      "condition": "Obtain the Glasses effect. If you have already unlocked it, return where it can be found in the Dark Museum."
+      "name": "Эзотерическая оптика",
+      "description": "Какие загадки ждут за этими линзами?",
+      "condition": "Получите эффект Очков. Если он уже открыт, вернитесь к месту его нахождения в Dark Museum."
     },
     "tower_moonlight_lantern_forest": {
       "name": "Look At This Tower!",
@@ -7651,8 +7651,8 @@
       "condition": "Встретьтесь с Лавандой в Зеркальном озере Blue Cactus Islands."
     },
     "2kki_bluescreen": {
-      "name": "GPU Failure",
-      "description": "Aw man... :(",
+      "name": "Тебя же только что починили!",
+      "description": "Я отдала за ремонт целых 900 Уро! Какой-то развод! :(",
       "condition": "Доберитесь до Blue Screen Void."
     },
     "system_sounds_5": {
@@ -7713,14 +7713,14 @@
       }
     },
     "drunk": {
-      "name": "A bAr aT tHe nIghT",
-      "description": "I think I've had four drinks... or did I have 57? I don't even know anymore...",
+      "name": "НоЧноЙ бАр",
+      "description": "Кажется, я выпила четыре стакана... или всё-таки 57? Честно, уже и не вспомню...",
       "condition": "Напейтесь до отключки в Подземном баре в Japan Town."
     },
     "vending_machine_factory_balcony": {
-      "name": "A Smoke Before Sunrise",
-      "description": "The city slowly awakens beneath a curl of morning smoke.",
-      "condition": "See the skyline from the high rise of the Vending Machine Factory"
+      "name": "Дымок перед рассветом",
+      "description": "Город медленно пробуждается под завитками утреннего дыма.",
+      "condition": "Взгляните на городской пейзаж с высотки в Vending Machine Factory"
     },
     "nightmare_inn_chapel_event": {
       "name": "In His Name",
@@ -7766,9 +7766,9 @@
       "condition": "Visit Radioactive Garden"
     },
     "chicken_world": {
-      "name": "Which Came First?",
-      "description": "The plot chickens...",
-      "condition": "Visit Chicken World"
+      "name": "Что появилось раньше?",
+      "description": "Вопросов у меня — куры не клюют...",
+      "condition": "Посетите Chicken World"
     },
     "journeys_road_purapura": {
       "name": "Now what do YOU Want?",
@@ -7826,9 +7826,9 @@
       "condition": "Взаимодействуйте с изогнутым винтом в Cog Maze"
     },
     "march_of_progress": {
-      "name": "Evolurotion",
-      "description": "Through countless eons the Uro has changed in fascinating ways.",
-      "condition": "Experience the March of Progress event"
+      "name": "Уролюция",
+      "description": "За бесчисленное множество эонов Уро поразительно изменилась.",
+      "condition": "Просмотрите событие \"Марш прогресса\""
     },
     "fairy_hole": {
       "name": "Fairyland",
@@ -7866,8 +7866,8 @@
       "condition": "Interact with Pupula-Toru in 4 different states (awake, sleeping, looking down, lying down)"
     },
     "space_2kki": {
-      "name": "Lost in Space",
-      "condition": "Reach Space"
+      "name": "Пропавшая в космосе",
+      "condition": "Доберитесь до Space"
     },
     "dancing_queen": {
       "name": "Миф о завтрашнем дне",
@@ -7885,14 +7885,14 @@
       "condition": "Взаимодействуйте с белым существом в Apartments"
     },
     "principal": {
-      "name": "Detention",
-      "description": "I should've known",
-      "condition": "Get caught and chewed out by the principal in the School for using the Bike"
+      "name": "Проступок",
+      "description": "Не стоило этого делать.",
+      "condition": "Будьте пойманы директором и наказаны за езду на мотоцикле в School."
     },
     "teru_teru_bozu_effect": {
-      "name": "Tomorrow, Be Sunny!",
-      "description": "Bye-bye, rain! Hello, sunshine!",
-      "condition": "Obtain the Teru Teru Bōzu effect. If you have already unlocked it, return in the main part of Dark Alleys."
+      "name": "Пусть завтра будет солнечно!",
+      "description": "Прощай, дождик! Привет, солнышко!",
+      "condition": "Получите эффект Теру-Теру-Бозу. Если он уже открыт, вернитесь в главную часть Dark Alleys."
     },
     "guts_world_red_sewers": {
       "name": "An Organ Returning To Its Living Hue",
@@ -8032,9 +8032,9 @@
       "condition": "Witness ???-tsuki's agony hidden within the Gutter's confines"
     },
     "dark_nexus": {
-      "name": "Buried Dreamscape",
-      "description": "Some memories are buried for a reason.",
-      "condition": "Enter the Dark Nexus"
+      "name": "Мир захороненных грёз",
+      "description": "Порой воспоминания зарыты специально.",
+      "condition": "Войдите в Dark Nexus"
     },
     "twisted_thickets_beasts": {
       "name": "Guardians of the Thickets",
@@ -8134,7 +8134,7 @@
     },
     "aquatic_prairie_visit": {
       "name": "Затопленный тростник",
-      "description": "Остатки ушедших под воду лугов",
+      "description": "Остатки ушедших под воду лугов.",
       "condition": "Посетите Aquatic Prairie"
     },
     "blue_undergrowth_money": {
@@ -8178,7 +8178,7 @@
     },
     "serene_waters": {
       "name": "To Blip_63",
-      "description": "Балкон, где когда-то раздавалась мелодия из космоса",
+      "description": "Балкон, где когда-то раздавалась мелодия из космоса.",
       "condition": "Enter the balcony in Mansion"
     },
     "legacy_ruins_figure": {
@@ -8265,8 +8265,7 @@
       "condition": "Visit Silhouette Road"
     },
     "stone_hand_land_visit_ok": {
-      "name": "Stone Hand Flatland Okay",
-      "description": "A great match with menu type 8, okay.",
+      "name": "Pale at Peace",
       "condition": "Visit Stone Hand Flatland"
     },
     "painted_landscape_visit": {
@@ -8294,9 +8293,9 @@
       "condition": "Find the photorealistic cat monster in Calico Forest"
     },
     "mushroom": {
-      "name": "Bioluminescent Nymph",
-      "description": "Awaken, fungi princess!",
-      "condition": "Unseal the mushroom girl from her stone prison"
+      "name": "Биолюминисцентная нимфа",
+      "description": "Проснись, принцесса грибов!",
+      "condition": "Спасите грибную девушку из каменной тюрьмы"
     },
     "flying_whale_in_paradise": {
       "name": "Soaring through Paradise",
@@ -8304,9 +8303,9 @@
       "condition": "See the flying whale in Paradise"
     },
     "cosmic_daydream": {
-      "name": "Watch your 6",
-      "description": "Amidst the cosmic chaos, something lurks.",
-      "condition": "Enter the \"Dark Room\" in Cosmic World"
+      "name": "Дойду на своих шестерых",
+      "description": "Что-то кроется среди космического хаоса.",
+      "condition": "Посетите тёмную комнату в Cosmic World"
     },
     "lonely_garden": {
       "name": "Secret Undergrowth",
@@ -8326,9 +8325,9 @@
       }
     },
     "windy_mountain_pass": {
-      "name": "Windy Valley",
-      "description": "These flowers will only bloom for a short time, so let's enjoy them while they last.",
-      "condition": "Visit the mountain range area of Azalea Passage"
+      "name": "Ветреная долина",
+      "description": "Эти цветы распускаются ненадолго, так давай полюбуемся ими, пока ещё можем.",
+      "condition": "Посетите горный хребет в Azalea Passage"
     },
     "red_marble_world_visit": {
       "name": "Red Marble",
@@ -8373,9 +8372,9 @@
       "condition": "Escape the chasers in the Electromagnetic Terminal and enter the parking area"
     },
     "knit_plains_visit": {
-      "name": "A Dice of My Own",
-      "description": "Smells like Grandma's house.",
-      "condition": "Visit Knit Plains"
+      "name": "Мой личный игральный кубик",
+      "description": "Пахнет домом бабушки.",
+      "condition": "Посетите Knit Plains"
     },
     "sheltered_drains_visit": {
       "name": "Covering",
@@ -8513,9 +8512,9 @@
       "condition": "Visit Beyond"
     },
     "visit_calico_forest": {
-      "name": "Purradise",
-      "description": "Meow? Meow.",
-      "condition": "Visit Calico Forest"
+      "name": "Муррр-рай",
+      "description": "Мяу? Мяу.",
+      "condition": "Посетите Calico Forest"
     },
     "visit_dazzling_garden": {
       "name": "Glitter Bombed Stone",
@@ -8574,7 +8573,7 @@
     "mushroom_worlds": {
       "name": "Mushy Shrookki",
       "description": "\"Shimako these mushrooms aren't doing anything fo- WOAH\"",
-      "condition": "Visit the main areas of the following worlds: Vibrant Mushroom World, Sunken Spore Sea, Mushroom World, Spore Forest, and Bleeding Mushroom Garden",
+      "condition": "Visit the main areas of the following worlds: Mushroom World, Sunken Spore Sea, Vibrant Mushroom World, Spore Forest, and Bleeding Mushroom Garden",
       "checkbox": {
         "bleeding_mush_grd": "Bleeding Mushroom Garden",
         "sunken_spore_sea": "Sunken Spore Sea",
@@ -8589,12 +8588,13 @@
       "condition": "Interact with Morita in Coral Shoal"
     },
     "trombone_effect": {
-      "name": "Golden Instrument",
-      "description": "doot doot",
+      "name": "Silly Little Tunes",
+      "description": "The Goofy Urotsuki Band",
       "condition": "Obtain the Trombone effect. If already obtained, return to where you have done so in the Baddies Bar or Acoustic Lounge."
     },
     "visit_muffin_spice": {
-      "name": "Spicy Muffin",
+      "name": "Falls Ballade",
+      "description": "Sugar, spice, and everything nice! Wait, are teleporters also an addition to the flavor?",
       "condition": "Visit Muffin Spice World"
     },
     "visit_sunset_mesa": {
@@ -8628,8 +8628,8 @@
     },
     "star_planetarium": {
       "name": "Странник & Звёздный марш",
-      "description": "Звёзды, что когда-то пробуждали кометы",
-      "condition": "Просмотрите событие \"Звёздного неба\" в Planetarium."
+      "description": "Звёзды, что когда-то пробуждали кометы.",
+      "condition": "Просмотрите событие \"Звёздное небо\" в Planetarium."
     },
     "burgundy_flats_snack": {
       "name": "Пора перекусить",
@@ -8676,7 +8676,7 @@
     },
     "2kki_bike_effect": {
       "name": "Yume SR400",
-      "description": "Твой верный мотоцикл, всегда готовый мчаться сквозь бесконечный сон",
+      "description": "Твой верный мотоцикл, всегда готовый мчаться сквозь бесконечный сон.",
       "condition": "Получите эффект Мотоцикла. Если он уже открыт, вернитесь к месту, где вы его нашли."
     },
     "farm_world_farmer": {
@@ -8719,9 +8719,9 @@
       "condition": "Посетите Cornfolk's Grounds"
     },
     "visit_crosswalk_to_nowhere": {
-      "name": "Crossing Guard of The Future",
-      "description": "Rumor has it this thing and the World Treader are related, it's not that far-fetched if you think about it.",
-      "condition": "Visit Crosswalk To Nowhere"
+      "name": "Регулировщик будущего",
+      "description": "Ходят слухи, что это существо и Вселенский Ходок как-то связаны. По правде говоря, в такое нетрудно поверить.",
+      "condition": "Посетите Crosswalk To Nowhere"
     },
     "visit_shadow_lady_isolated": {
       "name": "Wardrobe Secret",
@@ -8814,11 +8814,11 @@
       "condition": "Visit Sunflower Fields"
     },
     "2kki_crossing_effect": {
-      "name": "And... STOP!!!",
-      "condition": "Obtain the Railroad Crossing effect. If you have already unlocked it, return to Heart World."
+      "name": "И... СТОП!!!",
+      "condition": "Получите эффект Стоп-Знака. Если он уже открыт, вернитесь в Heart World."
     },
     "2kki_visit_museums": {
-      "name": "Идол забытого мечтателя",
+      "name": "Идол забытого сновидца",
       "description": "Этот странный идол был найден в разрушенном японском храме. Никто не знает, что он символизирует, но от него исходит аномальное свечение. Идол был помещён в музей под надзор двоих охранников, которые по неясным причинам никогда не спускают с этой реликвии глаз...",
       "condition": "Посетите и Museum, и Dark Museum",
       "checkbox": {
@@ -9033,9 +9033,9 @@
       "condition": "See the patch of pink flowers in the Rapeseed Fields"
     },
     "deluxe_mask_shop_purchase": {
-      "name": "The Mask Counter",
-      "description": "Where identities can be bought and worn.",
-      "condition": "Buy masks in the Deluxe Mask Shop"
+      "name": "Прилавок с масками",
+      "description": "Здесь личности можно купить и надеть.",
+      "condition": "Купите маски в the Deluxe Mask Shop"
     },
     "2kki_crimson_drains_heart": {
       "name": "Terra Incognita",
@@ -9128,8 +9128,8 @@
       }
     },
     "ch_train_worlds": {
-      "name": "Memories, Dreams, and Railways",
-      "description": "Recalling the journey took while observing various trains and railways for a long time from morning till night, move forward toward the end of that journey.",
+      "name": "Railfan Girl",
+      "description": "Trains will never leave my heart!",
       "condition": "Visit the following areas with trains and railways: Promnesic Terminal, Old Train Station, Train Tracks, Amplitude, Forgotten Station, Crimson District, Dark Forest, Fragmented Station, Crossing Forest, Labyrinth of Dread, Stereo Station, Frozen Smile World, Underground Subway, Rice Field, Wooded Lakeside A, Ticking Blackout Zone, and Octagonal Grid Hub (Colorless Pier)",
       "checkbox": {
         "forgotten_station": "Forgotten Station",
@@ -9181,7 +9181,7 @@
       "condition": "Equip the Akama Witch mask in Jigsaw Puzzle World"
     },
     "shoal_blue_cactus": {
-      "name": "Умиротворённая жизнь",
+      "name": "Жизнь в умиротворении",
       "description": "Один раз сюда попадёшь, и уходить куда-то больше не захочется.",
       "condition": "Посетите Blue Cactus Islands"
     },
@@ -9230,9 +9230,9 @@
       "condition": "See the gold dolphin in Vaporwave Mall"
     },
     "visit_hand_hub": {
-      "name": "Disco Hand",
-      "description": "Limbs on The Dance Floor!",
-      "condition": "Visit the Hand Hub"
+      "name": "Диско-руки",
+      "description": "Конечности жгут на танцполе!",
+      "condition": "Посетите Hand Hub"
     },
     "visit_animism": {
       "name": "Animistic spirits",
@@ -9466,9 +9466,9 @@
       }
     },
     "visit_limestone_dam": {
-      "name": "Drizzling Dam",
-      "description": "A structure made of limestone enduring even in a never ending rain.",
-      "condition": "Visit Limestone Dam"
+      "name": "Моросящая дамба",
+      "description": "Эта постройка из известняка не рушится даже под бесконечным дождём.",
+      "condition": "Посетите Limestone Dam"
     },
     "2kki_aoi_sister_chainsaw": {
       "name": "Little Sister",
@@ -9540,9 +9540,9 @@
       "condition": "See the conductor in Mountain Range"
     },
     "2kki_visit_art_gallery": {
-      "name": "True Painter's Exhibit",
-      "description": "The abstract catalogue of works designed by the masked painter.",
-      "condition": "Visit Art Gallery"
+      "name": "Выставка истинного художника",
+      "description": "Набор абстрактных работ за авторством художника в маске.",
+      "condition": "Посетите Art Gallery"
     },
     "2kki_visit_cloudy_world": {
       "name": "The white wind is howling...",
@@ -9912,6 +9912,196 @@
       "name": "The Great Gingerbread Adventure",
       "description": "Sugary dreams and licorice schemes",
       "condition": "Visit Candyland"
+    },
+    "candlestick_world": {
+      "name": "A lone candlestick in a dark, dark world...",
+      "condition": "Visit Candlestick World"
+    },
+    "ch_theatre_worlds": {
+      "name": "Dramaturgique",
+      "description": "Will you play my play ?",
+      "condition": "Visit the following theatre related worlds: Theatre World, Drains Theater: The Cinema, Story Theatre, The Theatre in Dark Room, Snow White Field: Puppet's Theatre, The Amphitheater in Chainlink lees and The Theatre in Planetarium",
+      "checkbox": {
+        "mechanical_heart": "The Amphitheater in Chainlink lees",
+        "dark_room_theatre": "The Theatre in Dark Room",
+        "drains_theatre_cinema": "Drains Theater: The Cinema",
+        "planetarium_theatre": "The Theatre in Planetarium",
+        "puppet_theatre_swf": "Snow White Field: Puppet's Theatre",
+        "story_theatre": "Story Theatre",
+        "visit_theatre_world": "Theatre World"
+      }
+    },
+    "escape_flesh_dungeon": {
+      "name": "Tender is the Flesh, Sharp is the Fear",
+      "description": "Samsara of cut sinew and crushed bone.",
+      "condition": "Escape the Flesh Dungeon before time runs out"
+    },
+    "jukebox_bug_maze": {
+      "name": "Great Obelisk of Tunes",
+      "description": "This rock knows how to rock!",
+      "condition": "Interact with the Jukebox Stone in Bug Maze"
+    },
+    "monochrome_ranch": {
+      "name": "Кукаре-мууу!",
+      "condition": "Посетите Monochrome Ranch"
+    },
+    "visit_escher_path": {
+      "name": "Intergalactic Jell-O Cubes!",
+      "description": "Now in a whole rainbow of flavors!",
+      "condition": "Visit Escher Path"
+    },
+    "blood_area_spiked_storm": {
+      "name": "Bleeding Dove and Snow",
+      "description": "Who knows what they've both been through...",
+      "condition": "See the Bloody Scene in Spiked Storm"
+    },
+    "collapsed_figure_glitch_aquarium": {
+      "name": "A moving white, figure?",
+      "description": "Struggling and suffering—how long have you been there?",
+      "condition": "See the Collapsed Figure in Glitched Aquarium"
+    },
+    "interconnected_wire_world": {
+      "name": "Sharing Connections",
+      "description": "It's all just wires...",
+      "condition": "Visit Interconnected Wire World"
+    },
+    "monochrome_room_checktowers": {
+      "name": "Entrance To Somewhere",
+      "description": "I dunno what's this but I'm scared help me.",
+      "condition": "Visit the Monochrome Room in Checkered Towers"
+    },
+    "pasteldream_greengirl": {
+      "name": "Misplaced",
+      "description": "What are you doing, aiyo~",
+      "condition": "See all the reactions of the green haired girl in Pastel Dream Sea: Sunken Ship Mansion"
+    },
+    "tunnel_onigiri": {
+      "name": "Sushi Express!",
+      "description": "Well, despite these dark tunnels, the fish population is doing surprisingly well!",
+      "condition": "See the Onigiri in Tunnels"
+    },
+    "virtual_city_halo_girl": {
+      "name": "A cool girl from Virtual City",
+      "description": "An elusive city girl",
+      "condition": "Find two girls with halos in Virtual City"
+    },
+    "visit_circut_board": {
+      "name": "Electric Coulomb!!",
+      "description": "Make sure everything is in place before soldering!",
+      "condition": "Visit Circuit Board"
+    },
+    "visit_vacant_rooms": {
+      "name": "The Rooms of Dreamers, Just Like You.",
+      "description": "\"Call my name through the cream, & i'll hear you scream again.\"",
+      "condition": "Visit Vacant rooms"
+    },
+    "arctic_house_event": {
+      "name": "Fiddle Around and Find Out",
+      "description": "That's why you don't play with the lights.",
+      "condition": "Veiw the event in Hisui's House in Arctic"
+    },
+    "elysium_big_sniper_pool": {
+      "name": "Enjoy your eternal rest",
+      "description": "...but everything still hurts",
+      "condition": "See the laying giant Sniper-san in Elysium pools"
+    },
+    "forgotten_study_tenticles": {
+      "name": "Wriggling away!",
+      "description": "Somewhere in a deserted study, there are tentacles grew from the ground waiting for you...",
+      "condition": "Visit the tentacle room in Forgotten Study"
+    },
+    "paralell_hourglass": {
+      "name": "Tempus Mortis",
+      "description": "Life is short; time and death go hand-in-hand.",
+      "condition": "View the Hourglass in Parallel Graveyard"
+    },
+    "visit_back_halls": {
+      "name": "Out of Bounds. Out of Memory.",
+      "description": "I feel like... I'm right where I'm supposed to be...",
+      "condition": "Visit Back Halls"
+    },
+    "visit_laboratory_main": {
+      "name": "Ordinary laboratory?",
+      "description": "What kind of experiments are these creepy uncles doing...",
+      "condition": "Visit the main area of Laboratory"
+    },
+    "visit_woodwind_isles": {
+      "name": "Breezy Bliss",
+      "description": "Lost amongst new expanses with the harmonious sounds of woodwind echoing all around.",
+      "condition": "Visit Woodwind Isles"
+    },
+    "abandoned_lightlady_tent": {
+      "name": "Mourning Light",
+      "description": "Such a comforting face in such an unfamiliar place... I wonder why everyone is here.",
+      "condition": "Visit the light lady tent in Abandoned Campsite"
+    },
+    "giant_crow_lady_bwh": {
+      "name": "Super Coffee Drinker Crow Deity",
+      "description": "What separates a god from a mortal, if both can appreciate the same simple pleasures?",
+      "condition": "See the giant crow lady in Black Wing Heaven"
+    },
+    "maiden_sunset_school_reactions": {
+      "name": "The sun sets in the west",
+      "description": "Are you watching the blackboard or the teacher?! Pay attention in class!!!",
+      "condition": "See all the reactions from the Shrine maiden teacher in Sunset School"
+    },
+    "monmon_lantern": {
+      "name": "I am going... to smoke you!",
+      "description": "Last words before I spark it?",
+      "condition": "Kill a monon with the Lantern effect in Marijuana Goddess World. If you have already done so, return to Marijuana Goddess World"
+    },
+    "pierside_girl_reactions": {
+      "name": "Let's play!",
+      "description": "This girl looks ghastly at first glance, but she’s actually creepy.",
+      "condition": "See all the reactions of the girl in Pierside Residence"
+    },
+    "visit_memory_town": {
+      "name": "Reise in die Vergangenheit",
+      "description": "Eins, Zwei, Drei, Vier, Fünf, Sechs, Sieben, Acht, Neun, Zehn.",
+      "condition": "Visit Memory Town"
+    },
+    "visit_sky_kingdoms": {
+      "name": "Restoration of What it Used to Be",
+      "description": "2 Kingdoms that ruled the sky; one in ruins, & one in paradise.",
+      "condition": "Visit Sky Kingdom and Restored S​ky Kingdom",
+      "checkbox": {
+        "visit_restored_sky_kingdom": "Restored S​ky Kingdom",
+        "visit_sky_kingdom": "Sky Kingdom"
+      }
+    },
+    "apple_blue_buildings": {
+      "name": "Good Apple",
+      "description": "\"I heard they made a song called Good Apple or something.\"",
+      "condition": "Interact with the green apple in Perfect Blue buildings"
+    },
+    "menu_type_109": {
+      "name": "Forever-Changing Symmetries",
+      "description": "\"Interact with the world and make it fractal out into time.\"",
+      "condition": "Obtain Menu Type 109. If you have already unlocked it, return to Kaleidoscope."
+    },
+    "menu_type_113": {
+      "name": "Finny Fun!",
+      "description": "It's always a great day for fishin'.",
+      "condition": "Give the girl in Lighthouse Cascades a fish. If you have already done so, return to Lighthouse Cascades"
+    },
+    "neon_tropics_big_fish": {
+      "name": "Sea-MYK",
+      "condition": "See the large sea creature in the top-right of Neon Tropics"
+    },
+    "neon_tropics_fish_rave": {
+      "name": "Ichthychoreology",
+      "description": "Fish friends on the dance floor!",
+      "condition": "See the Fish Rave dance event in Neon Tropics"
+    },
+    "visit_pastel_plains": {
+      "name": "I'm so happy!",
+      "description": "That I found Pastel Plains...",
+      "condition": "Visit Pastel Plains"
+    },
+    "visit_snow_black": {
+      "name": "Snow, Black",
+      "description": "The snow falls and the wind blows.",
+      "condition": "Visit Snow Black"
     }
   },
   "flow": {
@@ -9933,7 +10123,7 @@
     },
     "rainbow_sweeper": {
       "name": "Уборка радуги",
-      "condition": "Спровоцируйте событие полёта в Радужном лабиринте."
+      "condition": "Вызовите событие полёта в Радужном лабиринте."
     },
     "orange_experiments": {
       "name": "Оранжевые эксперименты",
@@ -9966,7 +10156,7 @@
     "moonlight_flower": {
       "name": "Psychedelic Flower",
       "description": "A hidden beauty",
-      "condition": "Дотроньтесь до цветка в Психоделическом городе и посмотрите событие Радужных цветов."
+      "condition": "Дотроньтесь до цветка в Психоделическом городе и просмотрите событие Радужных цветов."
     },
     "oreko": {
       "name": "Ореко",
@@ -9974,8 +10164,8 @@
     },
     "onigo_childbirth": {
       "name": "Роды Ониго",
-      "description": "Посмотрите событие Родов.",
-      "condition": "Спровоцируйте событие Родов в Утробном мире."
+      "description": "Просмотрите событие Родов.",
+      "condition": "Вызовите событие Родов в Утробном мире."
     },
     "bar_kaibutsu": {
       "name": "Барный Кайбуцу",
@@ -9990,7 +10180,7 @@
     "metal_tan": {
       "name": "Метал-тян",
       "description": "Бип буп.",
-      "condition": "Посетите Метал-тян."
+      "condition": "Повстречайте Метал-тян."
     },
     "smile_happy": {
       "name": "Он так счастлив!",
@@ -10021,7 +10211,7 @@
     },
     "flow_sabi_all_effects": {
       "name": "Идеальное",
-      "condition": "Спровоцируйте событие Глюка Отвращения."
+      "condition": "Вызовите событие Глюка Отвращения."
     },
     "razor_head": {
       "name": "Бритвоголовый",
@@ -10336,7 +10526,7 @@
     "warm_embrace": {
       "name": "Тёплые обьятия",
       "description": "Обнимитесь с Тецуко.",
-      "condition": "Посмотрите событие Тецуко в её комнате в Субнексусе."
+      "condition": "Просмотрите событие Тецуко в её комнате в Субнексусе."
     },
     "apparition_creature": {
       "name": "Светлый фантом",
@@ -10733,7 +10923,7 @@
     "el_bebe": {
       "name": "эль бебе",
       "description": "оно родилось.",
-      "condition": "Спровоцируйте событие эль бебе."
+      "condition": "Вызовите событие эль бебе."
     },
     "clay": {
       "name": "Сокрытое глиняное",
@@ -10747,7 +10937,7 @@
     },
     "inkblot_test": {
       "name": "Тест чернильных пятен",
-      "condition": "Спровоцируйте событие Терапии в Зоне безумных лиц."
+      "condition": "Вызовите событие Терапии в Зоне безумных лиц."
     },
     "blockgirl": {
       "name": "Блокодевочка",
@@ -10777,7 +10967,7 @@
     "sun_flower": {
       "name": "Цветок для солнца",
       "description": "Стоило-ли оно того?",
-      "condition": "Спровоцируйте событие Гнева повелителя солнца."
+      "condition": "Вызовите событие Гнева повелителя солнца."
     },
     "turbine": {
       "name": "Lone Kite",
@@ -10813,7 +11003,7 @@
     },
     "static": {
       "name": "Чистый шум",
-      "condition": "Посмотрите событие Корродировавшего сна."
+      "condition": "Просмотрите событие \"Корродировавшего сна\"."
     },
     "hermit_crab": {
       "name": "Рак-отшельник",
@@ -11183,7 +11373,7 @@
     "shrine_garden": {
       "name": "Cracked Orb",
       "description": "Beware",
-      "condition": "Спровоцируйте событие в Святилище духов."
+      "condition": "Вызовите событие в Святилище духов."
     },
     "vista": {
       "name": "Прекрасный вид!",
@@ -11302,7 +11492,7 @@
     "pouleine_ride": {
       "name": "Пряйкрасное упряйкжнение",
       "description": "Прокатитесь на куре до пляжа!",
-      "condition": "Спровоцируйте событие Верховой езды."
+      "condition": "Вызовите событие \"Верховой езды\"."
     },
     "midnight_mall_haircut": {
       "name": "Стильно!",
@@ -11393,7 +11583,7 @@
     "chicken_revenge": {
       "name": "Killer Chicken",
       "description": "This chicken is not normal",
-      "condition": "Спровоцируйте событие Мести Куриц при помощи Ключа Ярости."
+      "condition": "Вызовите событие Мести Куриц при помощи Ключа Ярости."
     },
     "ski_hill_event": {
       "name": "Faster Than a Snow Monster",
@@ -11457,8 +11647,8 @@
       "condition": "Dance on the dance floor in Smugglers' Hideout"
     },
     "amillusion_star": {
-      "name": "Warp Star",
-      "description": "Effect 1-1 Clear!",
+          "name": "I’m Gonna Be A Star! (Star!)",
+      "description": "SIXTEEN With JY- oh wait nevermind this is YNOProject…",
       "condition": "Equip the Star key where it can be found in Space"
     },
     "yummy_crepes": {
@@ -11545,6 +11735,10 @@
       "name": "Blade of the Azure Flame",
       "description": "His blade burns with a flame no darkness can extinguish.",
       "condition": "Complete the Givregel Village chase event"
+    },
+    "golden_shamrock_key": {
+      "name": "Gold Danette Trophy",
+      "condition": "Transform into Golden Danaë using the Shamrock key"
     }
   },
   "muma": {
@@ -11613,7 +11807,7 @@
     },
     "ok_drinks": {
       "name": "Лучшие напитки",
-      "description": "Хочешь чего-нибудь выпить? Сейчас-же налью тебе чего-нибудь газированного.",
+      "description": "Хочешь чего-нибудь выпить? Сейчас же налью тебе чего-нибудь газированного.",
       "condition": "Просмотрите обе рекламы напитков на улицах Чикаго."
     },
     "best_thief": {
@@ -11827,6 +12021,11 @@
       "name": "Footsteps in Melody",
       "description": "Each step becomes a music note, from daybreak to nightfall.",
       "condition": "Listen to the whole song in Sheet Music"
+    },
+    "balloon_memory": {
+      "name": "We buy balloons... We let them go",
+      "description": "The staircase slips and fades... From the elevator you smile and wave",
+      "condition": "Obtain the balloon memory, if you have already obtained it, return to Monochrome Building"
     }
   },
   "genie": {
@@ -11857,7 +12056,7 @@
     },
     "beyond_reach": {
       "name": "Вне досягаемости",
-      "description": "Почти, но всё-же не достаточно.",
+      "description": "Почти, но всё же не достаточно.",
       "condition": "Найдите Фальшивый эффект на Антично-Райском Небе."
     },
     "vision_me": {
@@ -12078,13 +12277,18 @@
       "name": "Strings of Connection",
       "description": "No matter how far apart we are, we can always see each other.",
       "condition": "Meet Yin Ming & :| in Dream Genie in the isolated location of Floating Cube RPG"
+    },
+    "fairy_delusion": {
+      "name": "Faerie’s Slumber",
+      "description": "Through violet tides, prying eyes see the shine of silver hair, floating in the breeze, lest blonde you’d be",
+      "condition": "Equip the Fairy delusion where it can be obtained in Star of Wise Sea B"
     }
   },
   "mikan": {
     "fatal_glitch": {
       "name": "Фатальная ошибка",
       "description": "Буквально неиграбельно...",
-      "condition": "Спровоцируйте событие Глюка Сна в Мире FC."
+      "condition": "Вызовите событие Глюка Сна в Мире FC."
     },
     "sewer_monster": {
       "name": "Чудовище в стоках",
@@ -12093,7 +12297,7 @@
     },
     "hide_squeak": {
       "name": "Мышеловка",
-      "description": "Где-же эти крысы прячутся...",
+      "description": "Где же эти крысы прячутся...",
       "condition": "Привлеките, а затем распугайте крыс на Заброшенной крыше."
     },
     "sparkling_duckling": {
@@ -12162,7 +12366,7 @@
     "splitting_headache": {
       "name": "Голова раскалывается...",
       "description": "Головная боль, тошнота и головокружение полностью занимают меня.",
-      "condition": "Спровоцируйте скрытое событие в Коридорах Мигрени."
+      "condition": "Вызовите скрытое событие в Коридорах Мигрени."
     },
     "indulgence_muzou": {
       "name": "Индульгенция",
@@ -12271,8 +12475,8 @@
       "condition": "See the Ending #3"
     },
     "projector_room_muzou": {
-      "name": "Regret Slideshow",
-      "description": "Viewing your mistake",
+      "name": "Slides of Regret",
+      "description": "Witness your mistake",
       "condition": "Visit the Projector Room"
     },
     "torso_effect": {
@@ -12314,7 +12518,7 @@
     "instant_gratification": {
       "name": "Мгновенное наслаждение",
       "description": "Стоило оно того?",
-      "condition": "Поднимите и сразу-же потратьте в автомате рядом монету в Пастельном мире."
+      "condition": "Поднимите и сразу же потратьте в автомате рядом монету в Пастельном мире."
     },
     "seasons_go": {
       "name": "Смена сезонов",
@@ -12337,7 +12541,7 @@
     "little_witch": {
       "name": "Маленькая ведьма",
       "description": "Направляясь в город с видом на океан.",
-      "condition": "Спровоцируйте событие Полёта."
+      "condition": "Вызовите событие Полёта."
     },
     "secret_journal": {
       "name": "Секретный журнал",
@@ -13654,8 +13858,8 @@
       "condition": "Trigger the Flight event in Ice Temple"
     },
     "ink_wash__iffect": {
-      "name": "Monochromatic Cutie",
-      "description": "Blink and you'll miss her",
+      "name": "You look a little dull",
+      "description": "Where did all your colour go? ",
       "condition": "Obtain the Ink Wash effect. If you have already unlocked it, return in the room where it can be found in Steel Wilds."
     },
     "name_isolated_house": {
@@ -14171,8 +14375,8 @@
       "condition": "Получите Rasta эффект. Если вы уже разблокировали его, вернитесь к месту его нахождения в Cannabis Plains."
     },
     "black_lake": {
-      "name": "Я любила тебя слишком сильно?",
-      "description": "Моё сердце — огромное озеро, черное от яда.",
+      "name": "Dream Sweet In Sea Major",
+      "description": "Drowning in a lake of my own despair. Yet I dream sweetly.",
       "condition": "Посетите Black Lake"
     },
     "strange_tea_party": {
@@ -14404,6 +14608,11 @@
       "name": "Drowning in my feelings",
       "description": "You are the only fish in the sea for me",
       "condition": "Visit the fish room in Bioluminiscent Ocean"
+    },
+    "trauma_900": {
+      "name": "Breaking Point",
+      "description": "The deeper you dwelve, the worse it'll be.",
+      "condition": "Trigger the event in Aitsuki's Room with a Trauma level of 900 or higher"
     }
   },
   "okuri": {
@@ -14544,6 +14753,11 @@
       "name": "My Omega-COOL Sword!",
       "description": "This is just a Sanpuru of my true power, heheh..",
       "condition": "Obtain the omega sword (equip the omega sword near where it is obtained)"
+    },
+    "eyes_event_lightningtsuki_room": {
+      "name": "All Eyes On You",
+      "description": "Stop staring at me with them big ol' eyes!",
+      "condition": "View the Eyes event in Lightningtsuki's Room."
     }
   },
   "space": {
@@ -14581,6 +14795,11 @@
       "name": "Phish",
       "description": "And now, time for your SUITABLY IRONIC PUNISHMENT!",
       "condition": "Get turned into a fish by the Genie in Space Funeral"
+    },
+    "blood_cavern": {
+      "name": "The other side of the Swamp",
+      "description": "Don't let your kindness kill you...",
+      "condition": "Enter the evil BLOOD cavern"
     }
   }
 }

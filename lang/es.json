@@ -536,7 +536,8 @@
       "condition": "Obtén el efecto Enano. Si ya lo has desbloqueado, regresa al Mundo de las velas."
     },
     "severed_head_effect": {
-      "name": "Decapitación",
+      "name": "Beheaded",
+      "description": "Can you please find my body...?",
       "condition": "Obtén el efecto Cabeza Decapitada. Si ya lo has desbloqueado, regresa al Mundo de las Guillotinas."
     },
     "spaceship_crash_event": {
@@ -4047,8 +4048,8 @@
       "condition": "Reach the Black Rose World of House Over the Rainbow in {TIME} or less in Time Trial Mode"
     },
     "frozen_glade": {
-      "name": "Cool Cool Glade",
-      "description": "I wanna take a drink from the river so much...",
+      "name": "Travesty",
+      "description": "An abundance of snowflakes.",
       "condition": "Visit Frozen Glade"
     },
     "vm_kitsune_residence": {
@@ -4751,8 +4752,8 @@
       }
     },
     "cube_of_sweets": {
-      "name": "Cubic Sweets",
-      "description": "Now in 3 different flavors!",
+      "name": "Cake Selection",
+      "description": "Strawberry, Chocolate, Crepe... I don't know which one I want!",
       "condition": "Enter Cube of Sweets"
     },
     "glitch_hell": {
@@ -5609,8 +5610,7 @@
       "condition": "See the woman tangled in wires in Binary World"
     },
     "bear_n_bot_flooded_baths": {
-      "name": "Bear-N-Bot",
-      "description": "Flooded Baths' favorite armored drink vendor!",
+      "name": "A Drink For Every Nyan!!",
       "condition": "Interact with the bear or robot at the drink stand in Flooded Baths"
     },
     "moth_girl_moth_world": {
@@ -5648,8 +5648,8 @@
       "condition": "Visit Demoscene Tapestry Club"
     },
     "ghost_cafe_urban_under": {
-      "name": "Spectral Abode",
-      "description": "Make yourself at home",
+      "name": "Wanna Chill with the Ghost?",
+      "description": "Would you care for a drink?",
       "condition": "Visit the Ghost Cafe in Urban Underworld"
     },
     "akabeko_basement_oddities": {
@@ -5668,9 +5668,9 @@
       "condition": "See the cetus statue in Poseidon Plaza"
     },
     "girl_dream_precint": {
-      "name": "Retaliation",
-      "description": "Protect your loved ones",
-      "condition": "Chainsaw the Detective with turquoise hair in Dream Precinct"
+      "name": "Nice try, Urotsuki",
+      "description": "You may have a chainsaw, but I have this sword...",
+      "condition": "Attempt to chainsaw the Police Chief in Dream Precinct"
     },
     "creature_downfall_garden_a": {
       "name": "The Squisher",
@@ -7321,8 +7321,8 @@
       "condition": "Visit Pop Revoir"
     },
     "pink_house_pastel_dream_sea": {
-      "name": "Pink House Under The Sea",
-      "description": "As you gaze at sky, you see a bunny, hopping around and feasting on the fresh grass near the house",
+      "name": "Secret Pink House in the Pastel Vibrant Sea",
+      "description": "Having fun moving to the left over and over again?",
       "condition": "Reach the pink house in the Sargat Layer of Pastel Dream Sea"
     },
     "city_of_revival_main": {
@@ -7652,8 +7652,8 @@
       "condition": "Meet Lavender in the Blue Cactus Islands' Mirror Lake"
     },
     "2kki_bluescreen": {
-      "name": "GPU Failure",
-      "description": "Aw man... :(",
+      "name": "I Just Fixed You!",
+      "description": "I spent 900 Uro's getting this fixed! What a scam! :(",
       "condition": "Enter the Blue Screen Void"
     },
     "system_sounds_5": {
@@ -8266,8 +8266,7 @@
       "condition": "Visit Silhouette Road"
     },
     "stone_hand_land_visit_ok": {
-      "name": "Stone Hand Flatland Okay",
-      "description": "A great match with menu type 8, okay.",
+      "name": "Pale at Peace",
       "condition": "Visit Stone Hand Flatland"
     },
     "painted_landscape_visit": {
@@ -8575,7 +8574,7 @@
     "mushroom_worlds": {
       "name": "Mushy Shrookki",
       "description": "\"Shimako these mushrooms aren't doing anything fo- WOAH\"",
-      "condition": "Visit the main areas of the following worlds: Vibrant Mushroom World, Sunken Spore Sea, Mushroom World, Spore Forest, and Bleeding Mushroom Garden",
+      "condition": "Visit the main areas of the following worlds: Mushroom World, Sunken Spore Sea, Vibrant Mushroom World, Spore Forest, and Bleeding Mushroom Garden",
       "checkbox": {
         "bleeding_mush_grd": "Bleeding Mushroom Garden",
         "sunken_spore_sea": "Sunken Spore Sea",
@@ -8590,12 +8589,13 @@
       "condition": "Interact with Morita in Coral Shoal"
     },
     "trombone_effect": {
-      "name": "Golden Instrument",
-      "description": "doot doot",
+      "name": "Silly Little Tunes",
+      "description": "The Goofy Urotsuki Band",
       "condition": "Obtain the Trombone effect. If already obtained, return to where you have done so in the Baddies Bar or Acoustic Lounge."
     },
     "visit_muffin_spice": {
-      "name": "Spicy Muffin",
+      "name": "Falls Ballade",
+      "description": "Sugar, spice, and everything nice! Wait, are teleporters also an addition to the flavor?",
       "condition": "Visit Muffin Spice World"
     },
     "visit_sunset_mesa": {
@@ -9135,8 +9135,8 @@
       }
     },
     "ch_train_worlds": {
-      "name": "Memories, Dreams, and Railways",
-      "description": "Recalling the journey took while observing various trains and railways for a long time from morning till night, move forward toward the end of that journey.",
+      "name": "Railfan Girl",
+      "description": "Trains will never leave my heart!",
       "condition": "Visit the following areas with trains and railways: Promnesic Terminal, Old Train Station, Train Tracks, Amplitude, Forgotten Station, Crimson District, Dark Forest, Fragmented Station, Crossing Forest, Labyrinth of Dread, Stereo Station, Frozen Smile World, Underground Subway, Rice Field, Wooded Lakeside A, Ticking Blackout Zone, and Octagonal Grid Hub (Colorless Pier)",
       "checkbox": {
         "forgotten_station": "Forgotten Station",
@@ -9919,6 +9919,196 @@
       "name": "The Great Gingerbread Adventure",
       "description": "Sugary dreams and licorice schemes",
       "condition": "Visit Candyland"
+    },
+    "candlestick_world": {
+      "name": "A lone candlestick in a dark, dark world...",
+      "condition": "Visit Candlestick World"
+    },
+    "ch_theatre_worlds": {
+      "name": "Dramaturgique",
+      "description": "Will you play my play ?",
+      "condition": "Visit the following theatre related worlds: Theatre World, Drains Theater: The Cinema, Story Theatre, The Theatre in Dark Room, Snow White Field: Puppet's Theatre, The Amphitheater in Chainlink lees and The Theatre in Planetarium",
+      "checkbox": {
+        "mechanical_heart": "The Amphitheater in Chainlink lees",
+        "dark_room_theatre": "The Theatre in Dark Room",
+        "drains_theatre_cinema": "Drains Theater: The Cinema",
+        "planetarium_theatre": "The Theatre in Planetarium",
+        "puppet_theatre_swf": "Snow White Field: Puppet's Theatre",
+        "story_theatre": "Story Theatre",
+        "visit_theatre_world": "Theatre World"
+      }
+    },
+    "escape_flesh_dungeon": {
+      "name": "Tender is the Flesh, Sharp is the Fear",
+      "description": "Samsara of cut sinew and crushed bone.",
+      "condition": "Escape the Flesh Dungeon before time runs out"
+    },
+    "jukebox_bug_maze": {
+      "name": "Great Obelisk of Tunes",
+      "description": "This rock knows how to rock!",
+      "condition": "Interact with the Jukebox Stone in Bug Maze"
+    },
+    "monochrome_ranch": {
+      "name": "Cock-a-mow-mow",
+      "condition": "Visit Monochrome Ranch"
+    },
+    "visit_escher_path": {
+      "name": "Intergalactic Jell-O Cubes!",
+      "description": "Now in a whole rainbow of flavors!",
+      "condition": "Visit Escher Path"
+    },
+    "blood_area_spiked_storm": {
+      "name": "Bleeding Dove and Snow",
+      "description": "Who knows what they've both been through...",
+      "condition": "See the Bloody Scene in Spiked Storm"
+    },
+    "collapsed_figure_glitch_aquarium": {
+      "name": "A moving white, figure?",
+      "description": "Struggling and suffering—how long have you been there?",
+      "condition": "See the Collapsed Figure in Glitched Aquarium"
+    },
+    "interconnected_wire_world": {
+      "name": "Sharing Connections",
+      "description": "It's all just wires...",
+      "condition": "Visit Interconnected Wire World"
+    },
+    "monochrome_room_checktowers": {
+      "name": "Entrance To Somewhere",
+      "description": "I dunno what's this but I'm scared help me.",
+      "condition": "Visit the Monochrome Room in Checkered Towers"
+    },
+    "pasteldream_greengirl": {
+      "name": "Misplaced",
+      "description": "What are you doing, aiyo~",
+      "condition": "See all the reactions of the green haired girl in Pastel Dream Sea: Sunken Ship Mansion"
+    },
+    "tunnel_onigiri": {
+      "name": "Sushi Express!",
+      "description": "Well, despite these dark tunnels, the fish population is doing surprisingly well!",
+      "condition": "See the Onigiri in Tunnels"
+    },
+    "virtual_city_halo_girl": {
+      "name": "A cool girl from Virtual City",
+      "description": "An elusive city girl",
+      "condition": "Find two girls with halos in Virtual City"
+    },
+    "visit_circut_board": {
+      "name": "Electric Coulomb!!",
+      "description": "Make sure everything is in place before soldering!",
+      "condition": "Visit Circuit Board"
+    },
+    "visit_vacant_rooms": {
+      "name": "The Rooms of Dreamers, Just Like You.",
+      "description": "\"Call my name through the cream, & i'll hear you scream again.\"",
+      "condition": "Visit Vacant rooms"
+    },
+    "arctic_house_event": {
+      "name": "Fiddle Around and Find Out",
+      "description": "That's why you don't play with the lights.",
+      "condition": "Veiw the event in Hisui's House in Arctic"
+    },
+    "elysium_big_sniper_pool": {
+      "name": "Enjoy your eternal rest",
+      "description": "...but everything still hurts",
+      "condition": "See the laying giant Sniper-san in Elysium pools"
+    },
+    "forgotten_study_tenticles": {
+      "name": "Wriggling away!",
+      "description": "Somewhere in a deserted study, there are tentacles grew from the ground waiting for you...",
+      "condition": "Visit the tentacle room in Forgotten Study"
+    },
+    "paralell_hourglass": {
+      "name": "Tempus Mortis",
+      "description": "Life is short; time and death go hand-in-hand.",
+      "condition": "View the Hourglass in Parallel Graveyard"
+    },
+    "visit_back_halls": {
+      "name": "Out of Bounds. Out of Memory.",
+      "description": "I feel like... I'm right where I'm supposed to be...",
+      "condition": "Visit Back Halls"
+    },
+    "visit_laboratory_main": {
+      "name": "Ordinary laboratory?",
+      "description": "What kind of experiments are these creepy uncles doing...",
+      "condition": "Visit the main area of Laboratory"
+    },
+    "visit_woodwind_isles": {
+      "name": "Breezy Bliss",
+      "description": "Lost amongst new expanses with the harmonious sounds of woodwind echoing all around.",
+      "condition": "Visit Woodwind Isles"
+    },
+    "abandoned_lightlady_tent": {
+      "name": "Mourning Light",
+      "description": "Such a comforting face in such an unfamiliar place... I wonder why everyone is here.",
+      "condition": "Visit the light lady tent in Abandoned Campsite"
+    },
+    "giant_crow_lady_bwh": {
+      "name": "Super Coffee Drinker Crow Deity",
+      "description": "What separates a god from a mortal, if both can appreciate the same simple pleasures?",
+      "condition": "See the giant crow lady in Black Wing Heaven"
+    },
+    "maiden_sunset_school_reactions": {
+      "name": "The sun sets in the west",
+      "description": "Are you watching the blackboard or the teacher?! Pay attention in class!!!",
+      "condition": "See all the reactions from the Shrine maiden teacher in Sunset School"
+    },
+    "monmon_lantern": {
+      "name": "I am going... to smoke you!",
+      "description": "Last words before I spark it?",
+      "condition": "Kill a monon with the Lantern effect in Marijuana Goddess World. If you have already done so, return to Marijuana Goddess World"
+    },
+    "pierside_girl_reactions": {
+      "name": "Let's play!",
+      "description": "This girl looks ghastly at first glance, but she’s actually creepy.",
+      "condition": "See all the reactions of the girl in Pierside Residence"
+    },
+    "visit_memory_town": {
+      "name": "Reise in die Vergangenheit",
+      "description": "Eins, Zwei, Drei, Vier, Fünf, Sechs, Sieben, Acht, Neun, Zehn.",
+      "condition": "Visit Memory Town"
+    },
+    "visit_sky_kingdoms": {
+      "name": "Restoration of What it Used to Be",
+      "description": "2 Kingdoms that ruled the sky; one in ruins, & one in paradise.",
+      "condition": "Visit Sky Kingdom and Restored S​ky Kingdom",
+      "checkbox": {
+        "visit_restored_sky_kingdom": "Restored S​ky Kingdom",
+        "visit_sky_kingdom": "Sky Kingdom"
+      }
+    },
+    "apple_blue_buildings": {
+      "name": "Good Apple",
+      "description": "\"I heard they made a song called Good Apple or something.\"",
+      "condition": "Interact with the green apple in Perfect Blue buildings"
+    },
+    "menu_type_109": {
+      "name": "Forever-Changing Symmetries",
+      "description": "\"Interact with the world and make it fractal out into time.\"",
+      "condition": "Obtain Menu Type 109. If you have already unlocked it, return to Kaleidoscope."
+    },
+    "menu_type_113": {
+      "name": "Finny Fun!",
+      "description": "It's always a great day for fishin'.",
+      "condition": "Give the girl in Lighthouse Cascades a fish. If you have already done so, return to Lighthouse Cascades"
+    },
+    "neon_tropics_big_fish": {
+      "name": "Sea-MYK",
+      "condition": "See the large sea creature in the top-right of Neon Tropics"
+    },
+    "neon_tropics_fish_rave": {
+      "name": "Ichthychoreology",
+      "description": "Fish friends on the dance floor!",
+      "condition": "See the Fish Rave dance event in Neon Tropics"
+    },
+    "visit_pastel_plains": {
+      "name": "I'm so happy!",
+      "description": "That I found Pastel Plains...",
+      "condition": "Visit Pastel Plains"
+    },
+    "visit_snow_black": {
+      "name": "Snow, Black",
+      "description": "The snow falls and the wind blows.",
+      "condition": "Visit Snow Black"
     }
   },
   "flow": {
@@ -11464,8 +11654,8 @@
       "condition": "Dance on the dance floor in Smugglers' Hideout"
     },
     "amillusion_star": {
-      "name": "Warp Star",
-      "description": "Effect 1-1 Clear!",
+      "name": "I’m Gonna Be A Star! (Star!)",
+      "description": "SIXTEEN With JY- oh wait nevermind this is YNOProject…",
       "condition": "Equip the Star key where it can be found in Space"
     },
     "yummy_crepes": {
@@ -11552,6 +11742,10 @@
       "name": "Blade of the Azure Flame",
       "description": "His blade burns with a flame no darkness can extinguish.",
       "condition": "Complete the Givregel Village chase event"
+    },
+    "golden_shamrock_key": {
+      "name": "Gold Danette Trophy",
+      "condition": "Transform into Golden Danaë using the Shamrock key"
     }
   },
   "muma": {
@@ -11834,6 +12028,11 @@
       "name": "Footsteps in Melody",
       "description": "Each step becomes a music note, from daybreak to nightfall.",
       "condition": "Listen to the whole song in Sheet Music"
+    },
+    "balloon_memory": {
+      "name": "We buy balloons... We let them go",
+      "description": "The staircase slips and fades... From the elevator you smile and wave",
+      "condition": "Obtain the balloon memory, if you have already obtained it, return to Monochrome Building"
     }
   },
   "genie": {
@@ -12085,6 +12284,11 @@
       "name": "Strings of Connection",
       "description": "No matter how far apart we are, we can always see each other.",
       "condition": "Meet Yin Ming & :| in Dream Genie in the isolated location of Floating Cube RPG"
+    },
+    "fairy_delusion": {
+      "name": "Faerie’s Slumber",
+      "description": "Through violet tides, prying eyes see the shine of silver hair, floating in the breeze, lest blonde you’d be",
+      "condition": "Equip the Fairy delusion where it can be obtained in Star of Wise Sea B"
     }
   },
   "mikan": {
@@ -12278,8 +12482,8 @@
       "condition": "See the Ending #3"
     },
     "projector_room_muzou": {
-      "name": "Regret Slideshow",
-      "description": "Viewing your mistake",
+      "name": "Slides of Regret",
+      "description": "Witness your mistake",
       "condition": "Visit the Projector Room"
     },
     "torso_effect": {
@@ -13665,8 +13869,8 @@
       "condition": "Trigger the Flight event in Ice Temple"
     },
     "ink_wash__iffect": {
-      "name": "Monochromatic Cutie",
-      "description": "Blink and you'll miss her",
+      "name": "You look a little dull",
+      "description": "Where did all your colour go? ",
       "condition": "Obtain the Ink Wash effect. If you have already unlocked it, return in the room where it can be found in Steel Wilds."
     },
     "name_isolated_house": {
@@ -14182,8 +14386,8 @@
       "condition": "Obtain the Rasta effect. If you already have it, return to where it can be found in the Cannabis Plains."
     },
     "black_lake": {
-      "name": "Did I Love You Too Much?",
-      "description": "My heart is an enormous lake, black with potion",
+      "name": "Dream Sweet In Sea Major",
+      "description": "Drowning in a lake of my own despair. Yet I dream sweetly.",
       "condition": "Visit the Black Lake"
     },
     "strange_tea_party": {
@@ -14415,6 +14619,11 @@
       "name": "Drowning in my feelings",
       "description": "You are the only fish in the sea for me",
       "condition": "Visit the fish room in Bioluminiscent Ocean"
+    },
+    "trauma_900": {
+      "name": "Breaking Point",
+      "description": "The deeper you dwelve, the worse it'll be.",
+      "condition": "Trigger the event in Aitsuki's Room with a Trauma level of 900 or higher"
     }
   },
   "okuri": {
@@ -14555,6 +14764,11 @@
       "name": "My Omega-COOL Sword!",
       "description": "This is just a Sanpuru of my true power, heheh..",
       "condition": "Obtain the omega sword (equip the omega sword near where it is obtained)"
+    },
+    "eyes_event_lightningtsuki_room": {
+      "name": "All Eyes On You",
+      "description": "Stop staring at me with them big ol' eyes!",
+      "condition": "View the Eyes event in Lightningtsuki's Room."
     }
   },
   "space": {
@@ -14592,6 +14806,11 @@
       "name": "Phish",
       "description": "And now, time for your SUITABLY IRONIC PUNISHMENT!",
       "condition": "Get turned into a fish by the Genie in Space Funeral"
+    },
+    "blood_cavern": {
+      "name": "The other side of the Swamp",
+      "description": "Don't let your kindness kill you...",
+      "condition": "Enter the evil BLOOD cavern"
     }
   }
 }

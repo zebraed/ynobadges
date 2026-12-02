@@ -546,7 +546,8 @@
       "condition": "こびとのエフェクトを入手する、すでに入手している場合は蝋燭の世界にもう一度行く。"
     },
     "severed_head_effect": {
-      "name": "斬首",
+      "name": "Beheaded",
+      "description": "Can you please find my body...?",
       "condition": "なまくびのエフェクトを入手する、すでに入手している場合はギロチン部屋かギロチン大部屋にもう一度行く。"
     },
     "spaceship_crash_event": {
@@ -1739,9 +1740,9 @@
       "condition": "2つのバージョンの白い世界を見る"
     },
     "starry_night": {
-      "name": "Starry Depths",
-      "description": "You look quite divine tonight, underneath these vibrant lights...",
-      "condition": "Enter the Starry Night painting in Windswept Scarlet Sands"
+      "name": "星降る深淵",
+      "description": "今夜のあなたはとても神聖に見える この鮮やかな光の中で",
+      "condition": "砂と風:波と月に到達する"
     },
     "victorian_festival": {
       "name": "色の祭典",
@@ -2002,20 +2003,20 @@
       "condition": "チョコレートの通路にある三種類の板チョコの扉を開ける"
     },
     "sad_jellyfish": {
-      "name": "Sad Jellyfish",
-      "description": "Always out of your reach.",
-      "condition": "Witness the sad jellyfish in all areas they appear in: Forest Pier, Chaotic Buildings, Overgrown Condominium, Doll House, Fantasy Isle, Monolith Jungle, Twilight Park, Moonlight Lantern Forest, Black Wilderness, and Watching Forest",
+      "name": "虹色くらげ",
+      "description": "いつだって、あなたに手は届かない。",
+      "condition": "虹色くらげが出現するすべてのエリア（桟橋の森、水の都:森エリア、繁栄巣、人形屋敷、甘い嘘、樹海の遺跡、月明かりの庭園、月街灯の森、黒い線の荒野、眼柱の森）で、その姿を目撃する",
       "checkbox": {
-        "sad_jellyfish_forest_pier": "Forest Pier",
-        "sad_jellyfish_chaotic_buildings": "Chaotic Buildings",
-        "sad_jellyfish_overgrown": "Overgrown Condominium",
-        "sad_jellyfish_doll_house": "Doll House",
-        "sad_jellyfish_fantasy_isle": "Fantasy Isle",
-        "sad_jellyfish_monolith_jungle": "Monolith Jungle",
-        "sad_jellyfish_m_l_forest": "Moonlight Lantern Forest",
-        "sad_jellyfish_twl_park": "Twilight Park",
-        "sad_jellyfish_black_wilderness": "Black Wilderness",
-        "sad_jellyfish_watching_forest": "Watching Forest"
+        "sad_jellyfish_forest_pier": "桟橋の森",
+        "sad_jellyfish_chaotic_buildings": "水の都:森エリア",
+        "sad_jellyfish_overgrown": "繁栄巣",
+        "sad_jellyfish_doll_house": "人形屋敷",
+        "sad_jellyfish_fantasy_isle": "甘い嘘",
+        "sad_jellyfish_monolith_jungle": "樹海の遺跡",
+        "sad_jellyfish_m_l_forest": "月街灯の森",
+        "sad_jellyfish_twl_park": "月明かりの庭園",
+        "sad_jellyfish_black_wilderness": "黒い線の荒野",
+        "sad_jellyfish_watching_forest": "眼柱の森"
       }
     },
     "monmon": {
@@ -4061,8 +4062,8 @@
       "condition": "Time Trial Modeで{TIME}以内に黒薔薇に到達する"
     },
     "frozen_glade": {
-      "name": "さむいさむいカワベ",
-      "description": "今の今まで川の水が飲みたくなることなんてなかったのに...",
+      "name": "Travesty",
+      "description": "An abundance of snowflakes.",
       "condition": "冬の川辺に到達する"
     },
     "vm_kitsune_residence": {
@@ -4099,9 +4100,9 @@
       "condition": "水瓶と蝋燭の迷宮の山脈の壁画で壁画を見る"
     },
     "techno_cdm_eight": {
-      "name": "HachiHachiHachi",
-      "description": "Group of 8 shape-8 creatures on the 8th floor.",
-      "condition": "See the creatures in the shape of eight change their color by using the Boy and Marginal effects on the 8th floor of the Techno Condominium"
+      "name": "8八➇",
+      "description": "8階にいる、数字の8の形をした生き物の群れ。",
+      "condition": "コンドミニアム:8階で、おとこのことマージナルのエフェクトを使用し、8みたいなのの見た目を変化させる"
     },
     "guardian_forest_pier": {
       "name": "森の天使",
@@ -4765,8 +4766,8 @@
       }
     },
     "cube_of_sweets": {
-      "name": "Cubic Sweets",
-      "description": "3種類のフレーバーが登場！",
+      "name": "Cake Selection",
+      "description": "Strawberry, Chocolate, Crepe... I don't know which one I want!",
       "condition": "スイートキューブに到達する"
     },
     "glitch_hell": {
@@ -5623,8 +5624,7 @@
       "condition": "電子塔:ナルでイベントを見る"
     },
     "bear_n_bot_flooded_baths": {
-      "name": "クマandロボ",
-      "description": "浸水浴で人気のドリンク販売員たち！",
+      "name": "A Drink For Every Nyan!!",
       "condition": "浸水浴:陸上エリアにいる白熊店員と赤い店員のいずれかに話しかける"
     },
     "moth_girl_moth_world": {
@@ -5662,8 +5662,8 @@
       "condition": "アローフェスに到達する"
     },
     "ghost_cafe_urban_under": {
-      "name": "幽霊のすみか",
-      "description": "ゆっくりしていってね！",
+      "name": "Wanna Chill with the Ghost?",
+      "description": "Would you care for a drink?",
       "condition": "ネオン高楼:喫茶店に到達する"
     },
     "akabeko_basement_oddities": {
@@ -5682,9 +5682,9 @@
       "condition": "トライデントスクエアで海竜の像を見上げる"
     },
     "girl_dream_precint": {
-      "name": "敵討ち",
-      "description": "愛する人を守るため",
-      "condition": "特殊夢警察署にいる緑髪の探偵さんをチェーンソーで斬る"
+      "name": "Nice try, Urotsuki",
+      "description": "You may have a chainsaw, but I have this sword...",
+      "condition": "Attempt to chainsaw the Police Chief in Dream Precinct"
     },
     "creature_downfall_garden_a": {
       "name": "ふにふにモンスター",
@@ -7321,7 +7321,7 @@
       "condition": "頽廃ネオメトロ:降車駅に到達する"
     },
     "house_of_vases": {
-      "name": "愛しき陶器たち",
+      "name": "Stylish Ceramics",
       "condition": "水瓶と蝋燭の迷宮に到達する"
     },
     "rune_jade_dunes": {
@@ -7335,8 +7335,8 @@
       "condition": "ポップレボアに到達する"
     },
     "pink_house_pastel_dream_sea": {
-      "name": "海の底のピンクの家",
-      "description": "空を見上げると、家の近くでウサギがぴょんぴょん跳ねながら、新鮮な草を夢中で食べているのが見える。",
+      "name": "Secret Pink House in the Pastel Vibrant Sea",
+      "description": "Having fun moving to the left over and over again?",
       "condition": "サルガッ層にあるパステルの隠れ家に到達する"
     },
     "city_of_revival_main": {
@@ -7666,8 +7666,8 @@
       "condition": "鏡湖で病人に会う"
     },
     "2kki_bluescreen": {
-      "name": "GPUの故障",
-      "description": "ああ…… :(",
+      "name": "I Just Fixed You!",
+      "description": "I spent 900 Uro's getting this fixed! What a scam! :(",
       "condition": "error404に到達する"
     },
     "system_sounds_5": {
@@ -8280,8 +8280,7 @@
       "condition": "車道の影に到達する"
     },
     "stone_hand_land_visit_ok": {
-      "name": "白手ね、おっけー。",
-      "description": "メニュータイプ8と相性抜群だよ、おけおけ。",
+      "name": "Pale at Peace",
       "condition": "白手に到達する"
     },
     "painted_landscape_visit": {
@@ -8604,12 +8603,13 @@
       "condition": "コーラルビーチで青ウミウシに話しかける"
     },
     "trombone_effect": {
-      "name": "金ピカの楽器",
-      "description": "ﾌﾟｯﾌﾟｰ",
+      "name": "ちょっとおどけた音色",
+      "description": "ヘンテコうろつき音楽隊",
       "condition": "トロンボーンのエフェクトを入手する。すでに入手している場合は、見つけた場所に行く"
     },
     "visit_muffin_spice": {
-      "name": "スパイシーなマフィン",
+      "name": "滝のバラード",
+      "description": "砂糖にスパイス、それに素敵なもの全部！……あれ、もしかしてテレポーターもその「風味」の一部だったりする？",
       "condition": "甘ったるい香りに到達する"
     },
     "visit_sunset_mesa": {
@@ -9149,8 +9149,8 @@
       }
     },
     "ch_train_worlds": {
-      "name": "思い出と夢と鉄道",
-      "description": "朝から夜まで列車と線路を眺め続けた旅路を思い返しながら、その終着点へ向かおう。",
+      "name": "Railfan Girl",
+      "description": "Trains will never leave my heart!",
       "condition": "以下の列車・鉄道のある世界を訪れる: ルインステーション、第三閉塞、廃線、アンプリチュード、頽廃ネオメトロ:降車駅、バーガンディーシティ、迷いの森、薄片の駅、踏切森林、ヘドロード、ステレオステーション、凍凍笑顔、白街灯の駅、畦道、湖のほとり、二極線、寂れた停留所",
       "checkbox": {
         "forgotten_station": "頽廃ネオメトロ:降車駅",
@@ -9272,7 +9272,7 @@
     },
     "2kki_train_tracks_rat": {
       "name": "線路脇のバク",
-      "description": "Contrary to (un)popular belief, this is not a rat.",
+      "description": "世間で信じられている（あるいは信じられていない）こととは裏腹に、こいつはネズミじゃない。",
       "condition": "廃線:線路エリアで見下ろすバクに会う"
     },
     "cat_cemetery_samhain": {
@@ -9899,40 +9899,230 @@
       "condition": "ワイナリーに到達する"
     },
     "ch_visit_lake_worlds": {
-      "name": "Golden Reed and Little Droplet",
-      "description": "I'm half crazy, all for the lakes of you.",
-      "condition": "Visit the following lake worlds: Aurora Lake, Crystal Lake, Dark Pagoda Lake, Firefly Lake, Fossil Lake, Lake of Bones, Luminous Lake, Red Lily Lake, Rotten Fish Lake, Shattered Lake, Shell Lake, Sprite Lake, Underground Lake, & Weeping Lake",
+      "name": "黄金の葦と小さな雫",
+      "description": "気が狂いそうなんだ、君の湖のためにね",
+      "condition": "以下の湖の世界を訪れる：オーロラ湖、幽晶、湖桟橋、蛍灯遺跡、化石湖、散骨、黄昏の水鏡、彼岸花、骨魚、水月鏡花、しとど、氷点の湖、地底湖、サカタノハナ",
       "checkbox": {
-        "aurora_lake": "Aurora Lake",
-        "crystal_lake_2kki": "Crystal Lake",
-        "dark_pagoda_lake": "Dark Pagoda Lake",
-        "firefly_lake": "Firefly Lake",
-        "fossil_lake": "Fossil Lake",
-        "lake_of_bones": "Lake of Bones",
-        "luminous_lake": "Luminous Lake",
-        "red_lily_lake": "Red Lily Lake",
-        "rotten_fish_lake": "Rotten Fish Lake",
-        "shell_lake": "Shell Lake",
-        "underground_lake": "Underground Lake",
-        "visit_shattered_lake": "Shattered Lake",
-        "visit_sprite_lake": "Sprite Lake",
-        "weeping_lake": "Weeping Lake"
+        "aurora_lake": "オーロラ湖",
+        "crystal_lake_2kki": "幽晶",
+        "dark_pagoda_lake": "湖桟橋",
+        "firefly_lake": "蛍灯遺跡",
+        "fossil_lake": "化石湖",
+        "lake_of_bones": "散骨",
+        "luminous_lake": "黄昏の水鏡",
+        "red_lily_lake": "彼岸花",
+        "rotten_fish_lake": "骨魚",
+        "shell_lake": "しとど",
+        "underground_lake": "地底湖",
+        "visit_shattered_lake": "水月鏡花",
+        "visit_sprite_lake": "氷点の湖",
+        "weeping_lake": "サカタノハナ"
       }
     },
     "dice_effect": {
-      "name": "Dice To Meet You",
-      "description": "I’ll roll and i’ll roll, till I change my luck..",
-      "condition": "Obtain the dice effect. If you have already unlocked it, return to Acerola World"
+      "name": "ダイス・トゥ・ミーチュー",
+      "description": "転がって、転がり続けて、この運命を変えていく……",
+      "condition": "サイコロのエフェクトを入手する。すでに入手している場合は、見つけた場所に行く"
     },
     "snowy_forest": {
-      "name": "Rough Winter",
-      "description": "Why is the winter so rough here..",
-      "condition": "Visit the main area of Snowy Forest"
+      "name": "厳しい冬",
+      "description": "どうしてここの冬はこんなにも厳しいんだろう……",
+      "condition": "目覚めの森に到達する"
     },
     "visit_candy_land": {
-      "name": "The Great Gingerbread Adventure",
-      "description": "Sugary dreams and licorice schemes",
-      "condition": "Visit Candyland"
+      "name": "ジンジャーブレッドの大冒険",
+      "description": "甘い夢と、リコリスの策略。",
+      "condition": "キャンディーランドに到達する"
+    },
+    "candlestick_world": {
+      "name": "暗く暗い世界に佇む、一本のろうそく……",
+      "condition": "燭台の通路に到達する"
+    },
+    "ch_theatre_worlds": {
+      "name": "ドラマツルギー",
+      "description": "私の演劇に出演してくださる？",
+      "condition": "以下の演劇関連の世界を訪れる：メルヘンの通路、廃屋敷、シアタールーム、劇場、絵楽、天体観測所、星の夜",
+      "checkbox": {
+        "mechanical_heart": "天体観測所",
+        "dark_room_theatre": "劇場",
+        "drains_theatre_cinema": "廃屋敷",
+        "planetarium_theatre": "星の夜",
+        "puppet_theatre_swf": "絵楽",
+        "story_theatre": "シアタールーム",
+        "visit_theatre_world": "メルヘンの通路"
+      }
+    },
+    "escape_flesh_dungeon": {
+      "name": "肉は美し、恐怖は鋭し",
+      "description": "\"SAMSARA OF CUT SINEW AND CRUSHED BONE.\"",
+      "condition": "時間切れになる前に、しろいかべの非常口から脱出する"
+    },
+    "jukebox_bug_maze": {
+      "name": "音楽の大オベリスク",
+      "description": "この岩はロックの楽しさを知っている！",
+      "condition": "白黒昆虫部屋にあるジュークボックスを調べる"
+    },
+    "monochrome_ranch": {
+      "name": "コケモッモー",
+      "condition": "無鳴牧場に到達する"
+    },
+    "visit_escher_path": {
+      "name": "銀河を漂うJell-Oのキューブ！",
+      "description": "今なら虹色のフレーバーが勢揃い！",
+      "condition": "プリズムコスモに到達する"
+    },
+    "blood_area_spiked_storm": {
+      "name": "血に塗れる鳩と雪",
+      "description": "彼らがこれまでどんな経験をしてきたのか、誰にも分からない……",
+      "condition": "地吹雪:隔離エリアに到達する"
+    },
+    "collapsed_figure_glitch_aquarium": {
+      "name": "動いてる白い、人影？",
+      "description": "もがき苦しみ、貴方はいつからそこにいる？",
+      "condition": "海月槽:夢の跡で倒れた誰かを見る"
+    },
+    "interconnected_wire_world": {
+      "name": "繋がる絆",
+      "description": "すべてはただの電線でしかない……",
+      "condition": "相互中継に到達する"
+    },
+    "monochrome_room_checktowers": {
+      "name": "どこかへ続く入口",
+      "description": "何なのか分からないけど怖い、誰か助けて",
+      "condition": "藤紫の市松盤面:モノクロ部屋に到達する"
+    },
+    "pasteldream_greengirl": {
+      "name": "場違い",
+      "description": "何やってるの〜、もう〜！",
+      "condition": "沈没船マンションで、着物の女性のすべてのエフェクト反応を見る"
+    },
+    "tunnel_onigiri": {
+      "name": "スシトレイン！",
+      "description": "わあ～！こんな暗いトンネルの中でも、寿司たちはめっちゃ元気に暮らしているんだ！",
+      "condition": "蹉跌路線で寿司のラインダンスを見る"
+    },
+    "virtual_city_halo_girl": {
+      "name": "バーチャルシティのイカした女の子",
+      "description": "神出鬼没なシティガール",
+      "condition": "バーチャルシティでヘイローのついた女の子を2人見つける"
+    },
+    "visit_circut_board": {
+      "name": "電気クーロン！！",
+      "description": "はんだ付けをする前に、すべてが正しい位置にあるか確認しよう！",
+      "condition": "基上のクーロンに到達する"
+    },
+    "visit_vacant_rooms": {
+      "name": "あなたと同じように、夢見る者たちの部屋。",
+      "description": "\"Call my name through the cream, & i'll hear you scream again.\"",
+      "condition": "部屋の群れに到達する"
+    },
+    "arctic_house_event": {
+      "name": "ふざけてみたら痛い目を見る",
+      "description": "だから、人んちの明かりで遊んじゃいけないんだ",
+      "condition": "嵐の極地:コンテナハウスでブレーカースイッチのイベントを見る"
+    },
+    "elysium_big_sniper_pool": {
+      "name": "永遠の安らぎを！",
+      "description": "……それでも、すべてがまだ痛む",
+      "condition": "安息園:プールサイドでスマホを持つ誰かを見る"
+    },
+    "forgotten_study_tenticles": {
+      "name": "うねうねと逃げ出せ！",
+      "description": "人けのない書斎のどこかで、触手たちがあなたを待ち構えている……",
+      "condition": "廃書庫にある小さな壁の穴をくぐりぬけ、触手の部屋に到達する"
+    },
+    "paralell_hourglass": {
+      "name": "死の時",
+      "description": "人生は短い。時と死は常に隣り合わせ。",
+      "condition": "アペンド墓地で砂時計を見る"
+    },
+    "visit_back_halls": {
+      "name": "境界の外へ。記憶の外へ。",
+      "description": "なんだか……自分がいるべき場所にいるような気がする……",
+      "condition": "メゾン黄染に到達する"
+    },
+    "visit_laboratory_main": {
+      "name": "普通の研究所かな？",
+      "description": "あの不気味なおじさんたちは、一体どんな実験をしているんだろう……",
+      "condition": "ラボに到達する"
+    },
+    "visit_woodwind_isles": {
+      "name": "そよ風の至福",
+      "description": "木管楽器の調和のとれた音色が辺り一面に響く中、新たな世界の広がりに迷い込む。",
+      "condition": "木風の島々に到達する"
+    },
+    "abandoned_lightlady_tent": {
+      "name": "弔いの光",
+      "description": "見知らぬ場所で、こんなにも心安らぐ面々に出会うなんて……。どうしてみんなここにいるのかな",
+      "condition": "廃キャンプ場:白魔女のテントに到達する"
+    },
+    "giant_crow_lady_bwh": {
+      "name": "超コーヒー好きの大カラス天使",
+      "description": "神と人間を分かつものは何だろう？ どちらも同じささやかな喜びを味わえるのなら……。",
+      "condition": "黒烏の楽園:謁見の道で大カラス天使に会う"
+    },
+    "maiden_sunset_school_reactions": {
+      "name": "日は西に沈む",
+      "description": "黒板を見てるの？ それとも先生を見てるの！？ 授業に集中しなさい！！！",
+      "condition": "学楽園で巫女教師のすべてのエフェクト反応を見る"
+    },
+    "monmon_lantern": {
+      "name": "燃やして……やる！",
+      "description": "火をつける前に、何か言い残すことはあるか？",
+      "condition": "釈迦世界で、カンテラのエフェクトを使用してもんもんを燃やす。すでに達成している場合は、釈迦世界に戻る"
+    },
+    "pierside_girl_reactions": {
+      "name": "レッツプレイ！",
+      "description": "一見すると恐ろしい姿の女の子だけど、実際に不気味なのは……",
+      "condition": "テスラ桟橋で着物の子供のすべてのエフェクト反応を見る"
+    },
+    "visit_memory_town": {
+      "name": "過去への旅",
+      "description": "アインス、ツヴァイ、ドライ、フィア、フュンフ、ゼクス、ズィーベン、アハト、ノイン、ツェーン。",
+      "condition": "輪郭に到達する"
+    },
+    "visit_sky_kingdoms": {
+      "name": "かつての姿への復興",
+      "description": "空を支配した2つの王国。一方は廃墟となり、もう一方は楽園となった。",
+      "condition": "空中公園と青空パネルに到達する",
+      "checkbox": {
+        "visit_restored_sky_kingdom": "青空パネル",
+        "visit_sky_kingdom": "空中公園"
+      }
+    },
+    "apple_blue_buildings": {
+      "name": "Good Apple",
+      "description": "\"I heard they made a song called Good Apple or something.\"",
+      "condition": "Interact with the green apple in Perfect Blue buildings"
+    },
+    "menu_type_109": {
+      "name": "Forever-Changing Symmetries",
+      "description": "\"Interact with the world and make it fractal out into time.\"",
+      "condition": "Obtain Menu Type 109. If you have already unlocked it, return to Kaleidoscope."
+    },
+    "menu_type_113": {
+      "name": "Finny Fun!",
+      "description": "It's always a great day for fishin'.",
+      "condition": "Give the girl in Lighthouse Cascades a fish. If you have already done so, return to Lighthouse Cascades"
+    },
+    "neon_tropics_big_fish": {
+      "name": "Sea-MYK",
+      "condition": "See the large sea creature in the top-right of Neon Tropics"
+    },
+    "neon_tropics_fish_rave": {
+      "name": "Ichthychoreology",
+      "description": "Fish friends on the dance floor!",
+      "condition": "See the Fish Rave dance event in Neon Tropics"
+    },
+    "visit_pastel_plains": {
+      "name": "I'm so happy!",
+      "description": "That I found Pastel Plains...",
+      "condition": "Visit Pastel Plains"
+    },
+    "visit_snow_black": {
+      "name": "Snow, Black",
+      "description": "The snow falls and the wind blows.",
+      "condition": "Visit Snow Black"
     }
   },
   "flow": {
@@ -10749,7 +10939,7 @@
     "cookies": {
       "name": "クッキー",
       "description": "焼くと美味しくない…",
-      "condition": "Mutant Sunflower WorldのBurnt Cookiesイベントをクリアする"
+      "condition": "奇マワリの世界のぐるぐるでイベントを見る"
     },
     "el_bebe": {
       "name": "el bebe",
@@ -10759,21 +10949,21 @@
     "clay": {
       "name": "隠し地下",
       "description": "これはおそらく何かのオマージュでしょう…",
-      "condition": "Stone Wastelandの隠し部屋に到達する"
+      "condition": "石の荒野のゴミ虫部屋に到達する"
     },
     "fantasy_crystal": {
       "name": "クリスタル オブ ファンタジー",
       "description": "01001110 01000101 01010011",
-      "condition": "NES Worldの屋上に到達する"
+      "condition": "NESの世界の滅亡の光景に到達する"
     },
     "inkblot_test": {
       "name": "ロールシャッハテスト",
-      "condition": "Deranged Faces Zoneで検査イベントを見る"
+      "condition": "発狂顔世界で診察イベントを見る"
     },
     "blockgirl": {
       "name": "Blockgirl",
       "description": "最高の人生を送る",
-      "condition": "Music BoxでBlockgirlに話しかける"
+      "condition": "Music Boxでブロックちゃんに話しかける"
     },
     "deer": {
       "name": "閉じ込められた鹿",
@@ -10783,76 +10973,76 @@
     "dream_flower": {
       "name": "ドリームフラワー",
       "description": "潜在意識によって咲く花",
-      "condition": "Subconscious Gardenにある家に入る"
+      "condition": "潜在意識の庭にある家に入る"
     },
     "dude": {
       "name": "DUDE",
       "description": "DUDE",
-      "condition": "DUDEイベントをクリアする"
+      "condition": "DUDES出現イベントをクリアする"
     },
     "pc98": {
       "name": "旧型PC",
       "description": "まだ使える！",
-      "condition": "PC98 Worldに到達する"
+      "condition": "PC-98の世界に到達する"
     },
     "sun_flower": {
       "name": "太陽に捧げる花",
       "description": "その挑戦に意味はあったんですか？",
-      "condition": "Sun Lord's Wrath eventを見る"
+      "condition": "アストラル遺跡で鷲掴みイベントを見る"
     },
     "turbine": {
       "name": "孤独の凧",
       "description": "手が届かない",
-      "condition": "Turbine Facilityの最奥に到達する"
+      "condition": "タービン施設の最奥に到達する"
     },
     "braille_angel": {
       "name": "点字天使",
       "description": "Goodbye, Totsu",
-      "condition": "Cube Angelイベントを見る"
+      "condition": "さよならイベントを見る"
     },
     "shiny_crystal": {
       "name": "シャイニークリスタル",
       "description": "デジャブ",
-      "condition": "Crystal CavesのStellar Lakeの奥にある島に到達する"
+      "condition": "結晶洞窟の星の泉の奥にある島に到達する"
     },
     "dessert_house": {
       "name": "お菓子の家",
       "description": "美味しそうな家",
-      "condition": "Galleta WorldのTrixieの家に入る"
+      "condition": "お菓子の世界のお菓子な少女の家に入る"
     },
     "eye_flower": {
       "name": "👁華",
-      "condition": "Alien Plants Worldで、ある花の近くでseerエフェクトを使うと、ﾊﾅｶﾞｻｸﾖﾊﾅｶﾞ"
+      "condition": "異常植物の世界で、ある花の近くでseerエフェクトを使うと、ﾊﾅｶﾞｻｸﾖﾊﾅｶﾞ"
     },
     "arcade": {
       "name": "輝くアーケード",
-      "condition": "Concrete Treehouseでアーケードゲームの画面を全て見る"
+      "condition": "コンクリ商業施設でアーケードゲームの画面を全て見る"
     },
     "paper_boat": {
       "name": "ペーパーボート",
-      "condition": "Lantern Lakeでペーパーボートに乗る"
+      "condition": "ランタン湖でペーパーボートに乗る"
     },
     "static": {
       "name": "Pure Static",
-      "condition": "Corroded Dreamのイベントを見る"
+      "condition": "腐食された夢のイベントを見る"
     },
     "hermit_crab": {
       "name": "カクレヤドカリ",
       "condition": "自動販売機でヤドカリを手に入れる"
     },
     "mimic": {
-      "name": "Upside-Down",
+      "name": "逆さ",
       "description": "何かあるんだろう？",
-      "condition": "Upside-Down eventのエリアに到達する"
+      "condition": "霧の工場の逆さのエリアに到達する"
     },
     "cube_racing": {
       "name": "キューブレース",
-      "condition": "Cube Roadで78 Skidoo eventを見る"
+      "condition": "キューブロードでキューブ滑走イベントを見る"
     },
     "cube_road_cat": {
       "name": "深い夢の猫",
       "description": "ニャァアアアオ",
-      "condition": "Cube Roadの猫に話しかける"
+      "condition": "キューブロードのリボン型のネコに話しかける"
     },
     "rainy_garden_powerline": {
       "name": "美しき送電線",
@@ -10862,213 +11052,213 @@
     "seriri": {
       "name": "海の歌う人魚",
       "description": "忘れられたこの地に息づくのはただ嘆きだけ...",
-      "condition": "Mermaid MansionでMermaidを手に入れる"
+      "condition": "海底の屋敷でMermaidを手に入れる"
     },
     "windmill_lake_docks": {
       "name": "大地のための風車",
       "description": "風車、大地のための風車...",
-      "condition": "Windmill Lakeのdocks areaに到達する"
+      "condition": "風車湖の鏡湖に到達する"
     },
     "neon_village_snack_cafe": {
       "name": "あま～いお菓子",
       "description": "どれにする？",
-      "condition": "Neon Villageのカフェでスイーツを買う"
+      "condition": "ネオン通りのお店でスイーツを買う"
     },
     "counting_duck": {
       "name": "...が1匹、アヒルが...",
       "description": "公園の親友と共に、深夜の散歩を楽しもう",
-      "condition": "Duck Worldに到達し、Nightcapエフェクトを使う"
+      "condition": "アヒルの世界に到達し、Nightcapエフェクトを使う"
     },
     "vaporwave_valley": {
       "name": "ヴェイパーウェイヴの谷",
       "description": "妙に懐かしい近未来!",
-      "condition": "Pastel Labyrinthに到達する"
+      "condition": "パステルラビリンスに到達する"
     },
     "snoozing_rodent": {
       "name": "眠り鼠",
       "description": "'=w= zzz...",
-      "condition": "Cabinのネズミに話しかける"
+      "condition": "キャビンの白ネズミに話しかける"
     },
     "underwater_balcony": {
       "name": "海底の不思議",
-      "condition": "SeaにあるMermaid Mansionのバルコニーに到達する"
+      "condition": "海底にある屋敷のバルコニーに到達する"
     },
     "fast_food_toys": {
       "name": "おもちゃ！!",
       "description": "全部集めてみよう！",
-      "condition": "Fast Food Worldにあるおもちゃをすべて探し出し、Shoe Rackを解禁する"
+      "condition": "ファストフード世界にあるおもちゃをすべて探し出し、靴箱を解禁する"
     },
     "totsu_x_ray": {
       "name": "レントゲン",
       "description": "なんでも見える",
-      "condition": "Hat Parkでレントゲンを撮る"
+      "condition": "帽子園でレントゲンを撮る"
     },
     "enamored_yellow": {
       "name": "ムチュウ",
       "description": "空や星を越えても、愛は続く",
-      "condition": "Bumblebee Loungeのバルコニーの向こうで抱き合う人影を見る"
+      "condition": "マルハナバチの世界のバルコニーの向こうで抱き合う人影を見る"
     },
     "ud_trypophobia": {
       "name": "集合体恐怖症",
       "description": "電気のスイッチが見えますね。ほら、どうすればいいのかお判りでしょう...",
-      "condition": "Trixboa eventを見てthe looping fieldに到達する"
+      "condition": "お菓子の世界でｳﾎﾞｧイベントを見て穴に到達する"
     },
     "dog_alphabet": {
       "name": "DはDogのD",
       "description": "かわいい～はじめまして！!",
-      "condition": "Alphabet Towerの犬に話しかける"
+      "condition": "アルファベッ塔のイヌに話しかける"
     },
     "flesh_trees_mound": {
       "name": "Flesh Tree Rave",
       "description": "彼らはあなたに話しかけているみたいだ。彼らが何を言ってるのか、誰が知ってる？",
-      "condition": "Metal MoundsでFlesh Treesイベントを見る"
+      "condition": "金属の丘で肉塊の木のグリッチイベントを見る"
     },
     "shimmering_girl": {
       "name": "Shimmer",
       "description": "She's gone insubstantial!",
-      "condition": "Starlit RoadでSeerエフェクトを使い、sparkly-haired girlを見る"
+      "condition": "星明りの道路でSeerエフェクトを使い、sparkly-haired girlを見る"
     },
     "violet_caves_uv": {
       "name": "Lights On",
       "description": "それらはずっとそこにいた",
-      "condition": "Violet Cavesのメインエリアで、UV Lightエフェクトを使って隠れたシンボルを見る"
+      "condition": "紫紺の洞窟のメインエリアで、UV Lightエフェクトを使って隠れたシンボルを見る"
     },
     "appleworm_birth": {
       "name": "光零れる誕生",
       "description": "また明日ね、新しい友達よ",
-      "condition": "Lightbulb WorldにてApplewormの誕生を見届ける"
+      "condition": "Lightbulb Worldにてネオン虫の誕生を見届ける"
     },
     "origami_flight": {
       "name": "オリガミフライト",
       "description": "空を駆けて世界を巡りましょう",
-      "condition": "Sky Islandsの飛行イベントを見る"
+      "condition": "天空諸島の折り紙飛行イベントを見る"
     },
     "glass_case_hotel": {
       "name": "檻の美貌",
       "description": "彼女は色彩の虜だ",
-      "condition": "Hotelで巨大なガラスに閉じ込められている少女を見つける"
+      "condition": "ホテルでガラスの中の女性を見つける"
     },
     "creature_void_murals": {
       "name": "冷たい血まみれの姿",
       "description": "暖かい癒しが欲しい",
-      "condition": "Void Muralsで傷ついた血まみれの生き物を見る"
+      "condition": "落書き虚空で出血している巨人を見る"
     },
     "uboa_congregation_island": {
       "name": "ありきたりの顔",
       "description": "ありきたりな場所・・・ありきたりな顔・・・",
-      "condition": "Congregation Islandのウボァっぽい生き物に触れる"
+      "condition": "集会島の水色ｳﾎﾞｧに触れる"
     },
     "secret_kaomoji_mall": {
       "name": "マゼンタ色の嘔吐",
       "description": "\"気分が悪い・・・\"",
-      "condition": "Kaomoji Mallで隠れた顔文字を見つける"
+      "condition": "顔文字モールで隠れた顔文字を見つける"
     },
     "balloon_festival_ballons": {
       "name": "フリーバルーンデイ",
-      "condition": "Balloon Festivalで風船を3つ全て集める"
+      "condition": "バルーンフェスティバルで風船を3つ全て集める"
     },
     "sky_the_foundry": {
       "name": "星を目指して",
       "description": "地獄からでも空を見上げることは出来る",
-      "condition": "Foundryで空を見上げる"
+      "condition": "鍛冶場で空を見上げる"
     },
     "jumping_playground": {
       "name": "遊び場の神々",
       "description": "鬼ごっこの永遠の真実について聞いてみよう。",
-      "condition": "Jumping Playgroundに到達する"
+      "condition": "ジャンプの遊び場に到達する"
     },
     "kutotsuki_basement_trainyard": {
       "name": "幽体の夢",
       "description": "何かがおかしい...",
-      "condition": "BasementとLavender Trainyardのそれぞれの隔離エリアのベッドで眠る",
+      "condition": "地階とラベンダー操車場のそれぞれの隔離エリアのベッドで眠る",
       "checkbox": {
-        "totsutsuki_trainyard": "Basement",
-        "kubotsuki_basement": "Lavender Trainyard"
+        "totsutsuki_trainyard": "地階",
+        "kubotsuki_basement": "ラベンダー操車場"
       }
     },
     "mouth_corroded_dream": {
       "name": "作り笑い",
       "description": "痛みをこらえて笑っても、何の解決にもならない。",
-      "condition": "Corroded Dreamで口から血を流している女性が映ったテレビを見る"
+      "condition": "腐食された夢で女性の映像を見る"
     },
     "anglerfish_the_abyss": {
       "name": "深淵の潜行者",
       "description": "暗い海の底を恐れるな、その中に潜むものを恐れよ。",
-      "condition": "The Abyssのチョウチンアンコウの姿を暴く"
+      "condition": "深淵のチョウチンアンコウの姿を暴く"
     },
     "anti_seer_puppet_theater": {
       "name": "操り人形の支配者",
       "description": "私に目をくらまされて、お前には何も見えない。",
-      "condition": "Puppet TheaterでAnti-Seerイベントを見る"
+      "condition": "人形劇場で反預言者の覚醒イベントを見る"
     },
     "jelly_cube_lake": {
       "name": "ゼリーキューブ",
       "description": "このゼリーを全部食べ尽くすのに、どれくらい時間が要るだろう。",
-      "condition": "Jelly Cube Lakeに到達する"
+      "condition": "ゼリーキューブの湖に到達する"
     },
     "peeper_winter_village": {
       "name": "ピーパーパーティー",
       "description": "あなたは今、ふわふわの鳥たちに包囲されています。抵抗しないでください。さもないと、あなたもその一羽になってしまうかもしれません。",
-      "condition": "Winter Villageでpeeperの部屋を見つける"
+      "condition": "冬の村でちっちゃい鳥の部屋を見つける"
     },
     "snail_effect": {
       "name": "ボヨン！",
       "description": "夢世界一の跳ねるカタツムリ！",
-      "condition": "Snailのエフェクトを入手する、すでに入手している場合はSnail Palaceの見つけた場所に行く。"
+      "condition": "Snailのエフェクトを入手する、すでに入手している場合は蝸牛の宮殿の見つけた場所に行く。"
     },
     "star_cactus_desert": {
       "name": "星のとげとげ生命体",
       "description": "サボテンに触れたら、倒れて頭上に星が見えるかもしれない！",
-      "condition": "Star Cactus Desertに到達する"
+      "condition": "星仙人掌砂漠に到達する"
     },
     "butterfly_effect_ud": {
       "name": "私はあなたの小さな蝶",
       "description": "一番かわいい蝶々",
-      "condition": "Butterflyのエフェクトを入手する、すでに入手している場合はFast Food Worldにもう一度行く。"
+      "condition": "Butterflyのエフェクトを入手する、すでに入手している場合はファストフード世界にもう一度行く。"
     },
     "angel_rosetta_cliff": {
       "name": "ロゼッタの崖",
       "description": "彼女はいくつもの言語を話す。",
-      "condition": "Violet CavesのRosetta Cliffで天使を見る"
+      "condition": "紫紺の洞窟の崖で天使を見る"
     },
     "malice_house_star_field": {
       "name": "Little Miss Malice",
       "description": "それ切って！！",
-      "condition": "Star FieldのMalice's HouseでUV Lightのエフェクトになる"
+      "condition": "星の野原の少女の家でUV Lightのエフェクトになる"
     },
     "plant_laboratory": {
       "name": "研究所に咲く蛍光",
       "description": "最も美しい花が咲く場所",
-      "condition": "Plant Laboratoryに到達する"
+      "condition": "植物研究所に到達する"
     },
     "abandoned_pools": {
       "name": "沈むプール",
       "description": "あのランタンみたいになれたらいいのに",
-      "condition": "Abandoned Poolsに到達する"
+      "condition": "廃プールに到達する"
     },
     "urinal_smile_town": {
       "name": "夢の泉",
       "description": "大空に聳える雄大な便器を見よ",
-      "condition": "Smile Townで便器を見つける"
+      "condition": "スマイルタウンで巨大な便器を見つける"
     },
     "nightcap_effect": {
       "name": "夢の中へダイブ",
       "description": "夢の世界へ飛び込む準備は万端！",
-      "condition": "Nightcapのエフェクトを入手する、すでに入手している場合はStar FieldのSky Pathの見つけた場所に行く。"
+      "condition": "Nightcapのエフェクトを入手する、すでに入手している場合は星の野原の天文通路の見つけた場所に行く。"
     },
     "quare_grassy_pipes": {
       "name": "アンドロイド・ピッチャー",
       "description": "なんで邪魔したんだ？集中してたのに！",
-      "condition": "Grassy PipesでQuareの顔を見る"
+      "condition": "生い茂る配管で帽子をかぶった人の顔を見る"
     },
     "worm_clash_mutated_forms": {
       "name": "滲み出る咆哮",
-      "condition": "Clash of Mutated FormsでBisected Wormを見つける"
+      "condition": "変異体の洞窟で緑の蛇クリーチャーを見つける"
     },
     "night_henderson_lake": {
       "name": "夜空を映す鏡",
       "description": "星が水面に触れた夜。",
-      "condition": "Henderson Lakeで夜空を見る"
+      "condition": "ヘンダーソンの湖で夜空を見る"
     },
     "figure_the_secret_woods": {
       "name": "星灯る輪郭の中で",
@@ -11078,112 +11268,112 @@
     "menu_8_overgrown_stairs": {
       "name": "自然のやすらぎ",
       "description": "闇に光を見ることは美しいことなのか？",
-      "condition": "メニュータイプ8を入手する、すでに入手している場合はOvergrown Stairsの見つけた場所に行く。"
+      "condition": "メニュータイプ8を入手する、すでに入手している場合は蓊鬱の階段の見つけた場所に行く。"
     },
     "undersea_magnolia_pier": {
       "name": "海底洞窟",
       "description": "そして私は引き潮の腕に抱かれ恩寵から堕ち、大いなる水底に居場所を得るだろう",
-      "condition": "Magnolia Pierの海底エリアに到達する"
+      "condition": "マグノリア桟橋の水底に到達する"
     },
     "dragon_ceramic_beach": {
       "name": "ドラゴンのねぐら",
       "description": "涼しいところで水でも飲んで休もう！",
-      "condition": "Ceramic Beachのドラゴンの部屋に到達する"
+      "condition": "陶磁のビーチの室内に到達する"
     },
     "tsukimi_celestial_city": {
       "name": "月の乙女",
       "description": "まるでこの世の人ではないみたいだ！",
-      "condition": "Celestial CityでTsukimiを見る"
+      "condition": "天体の街で月見の少女を見る"
     },
     "anesi_plant_laboratory": {
       "name": "花のような少女",
       "description": "花の咲くところに、彼女も咲く。",
-      "condition": "Plant LaboratoryにいるAnesiにSunflowerを使って話しかける"
+      "condition": "植物研究所にいる桃色の髪の少女にSunflowerを使って話しかける"
     },
     "starlight_bistro": {
       "name": "\"スパーク\"リングワイン",
       "description": "きらめく夜のために",
-      "condition": "Starlight Bistroに到達する"
+      "condition": "星光のビストロに到達する"
     },
     "triste_all_seeing_forest": {
       "name": "なんてことないよ",
-      "condition": "All-Seeing ForestでTristeを見つける"
+      "condition": "全視の森で涙する白い人を見つける"
     },
     "marshmallow_effect": {
       "name": "甘味を夢見て",
       "description": "ぷにぷに…おいしい…あまい…マシュマロ…",
-      "condition": "Marshmallowのエフェクトを入手する、すでに入手している場合はTasty Plainsの見つけた場所に行く。"
+      "condition": "Marshmallowのエフェクトを入手する、すでに入手している場合は甘味の平原の見つけた場所に行く。"
     },
     "washing_machine_bubble_lounge": {
       "name": "とつつき洗浄機",
-      "condition": "Bubble Loungeの洗濯機に到達する"
+      "condition": "バブルラウンジの洗濯機に到達する"
     },
     "secret_woods_menu": {
       "name": "一休み",
-      "condition": "メニュータイプ10を入手する、すでに入手している場合はSecret Woodsの見つけた場所に行く。"
+      "condition": "メニュータイプ10を入手する、すでに入手している場合は秘境の森の見つけた場所に行く。"
     },
     "synthwave_central": {
       "name": "レトロ・パラディーソ",
       "description": "ネオンの光が、君と共に夜をこんなにも明るくしてくれる……",
-      "condition": "Synthwave Centralに到達する"
+      "condition": "シンセウェーブ中心街に到達する"
     },
     "alien_rave_selfies": {
       "name": "パーティーエイリアン",
       "description": "写真撮ろうよ！",
-      "condition": "CyberのエフェクトでAlien Raveの全ての住人と自撮りを撮る"
+      "condition": "Cyberのエフェクトでエイリアンレイヴの全ての住人と自撮りを撮る"
     },
     "broken_seagull": {
       "name": "飛べない鳥の友達",
-      "condition": "Broken Seagullイベントを見る"
+      "condition": "シンセウェーブ中心街でアヒルイベントを見る"
     },
     "ud_turtle_hole_event": {
-      "name": "DUDE参上",
+      "name": "野郎ども参上",
       "description": "あとKuboも。",
-      "condition": "All-Seeing ForestでTurtle Holeイベントを見る"
+      "condition": "全視の森で亀ぶん投げイベントを見る"
     },
     "ud_dementia_wake_up": {
       "name": "消灯",
       "description": "持っていることに気付かぬまま失ってしまった。",
-      "condition": "Dementiaで強制起床イベントを見る"
+      "condition": "認知症で忘却イベントを見る"
     },
     "ud_fox_king_reactions": {
       "name": "ふわふわのおうさま",
       "description": "\"きみがおいらをなつけるんなら、おいらのまいにちは、ひかりがあふれたみたいになる。\"",
-      "condition": "巨大なFox Kingを訪れ、Music BoxとLily of the Valleyのエフェクトで反応を見る"
+      "condition": "巨大なキツネの王様を訪れ、Music BoxとLily of the Valleyのエフェクトで反応を見る"
     },
     "ud_violet_cave_dragon": {
       "name": "寝ぼけ眼の気前よさ",
       "description": "ちょっとだけお金持っていっていいから、寝かせて、お願いだから。",
-      "condition": "Violet Cavesの眠っているドラゴンから少しのお金を稼ぐ"
+      "condition": "紫紺の洞窟の眠るドラゴンから少しのお金を稼ぐ"
     },
     "ud_visit_rainy_street": {
       "name": "都会の星々",
       "description": "あらゆる窓の向こうにいる人たちを、みんな愛していると思う。みんな、私の星になってくれて、嬉しい。今夜はとてもみんなが愛しい……",
-      "condition": "Blacklight BarまたはPink DesertからRainy Streetに到達する"
+      "condition": "ブラックライト・バーまたはピンクの砂漠から雨の街に到達する"
     },
     "ud_visit_star_lake": {
       "name": "星明かりのきらめき",
-      "condition": "Star Lakeに到達する"
+      "condition": "星の池に到達する"
     },
     "cheese_congregation_island": {
       "name": "チェダーチェース",
       "description": "勇チーズがあるなら、手を伸ばせ。",
-      "condition": "Congregation Islandのチーズが追いかけてくるエリアから脱出する"
+      "condition": "集会島のチーズ地獄から脱出する"
     },
     "prayer_ice_chapel": {
       "name": "神の温もり",
       "description": "私と共に祈りませんか？",
-      "condition": "Ice ChapelでPrayerイベントを見る"
+      "condition": "氷のチャペルで礼拝イベントを見る"
     },
     "ud_starlit_road_behind": {
       "name": "廃墟の彼方の星",
       "description": "誰も残っていない場所でも、星は消えずに輝いていた。",
-      "condition": "Starlit RoadのGeschäftの裏手に行く"
+      "condition": "星明りの道路のコンビニから崖に行く"
     },
     "weird_haus": {
-      "name": "Weird House",
-      "description": "Once upon a time, lived a little Totsu in a very weird, little house.",
-      "condition": "Visit the Weirdhaus in Berdplace"
+      "name": "変な家",
+      "description": "むかしむかし、とても奇妙なちいさな家に、とつという小さなこどもが住んでいました。",
+      "condition": "雛鳥の地のコテージに到達する"
     }
   },
   "braingirl": {
@@ -11478,8 +11668,8 @@
       "condition": "Smugglers' Hideoutのダンスフロアで踊る"
     },
     "amillusion_star": {
-      "name": "ワープスター",
-      "description": "エフェクト 1-1 クリア！",
+      "name": "I’m Gonna Be A Star! (Star!)",
+      "description": "SIXTEEN With JY─　あ待って忘れて、これYNOProjectだった……",
       "condition": "流れ星のキーをSpaceの見つけた場所で使う"
     },
     "yummy_crepes": {
@@ -11566,6 +11756,10 @@
       "name": "蒼炎の刃",
       "description": "彼の剣に宿る炎を、いかなる闇も消すことはできない。",
       "condition": "Givregel Villageの追跡イベントを成功させる"
+    },
+    "golden_shamrock_key": {
+      "name": "ゴールドDanetteトロフィー",
+      "condition": "福のキーを使って金のDanaëになる"
     }
   },
   "muma": {
@@ -11848,6 +12042,11 @@
       "name": "足跡からなるメロディ",
       "description": "夜明けから日暮れまで、一歩一歩が音符となる。",
       "condition": "Sheet Musicで曲全体を聞く"
+    },
+    "balloon_memory": {
+      "name": "\"We buy balloons... We let them go\"",
+      "description": "\"The staircase slips and fades... From the elevator you smile and wave\"",
+      "condition": "風船のメモリーを入手する、すでに入手している場合はMonochrome Buildingにもう一度行く。"
     }
   },
   "genie": {
@@ -12099,6 +12298,11 @@
       "name": "繋がりの糸",
       "description": "どんなに離れていたとしても、いつでも互いの姿を見られる。",
       "condition": "Dream GenieのFloating Cube RPGの隔離エリアで阴明と:|に会う"
+    },
+    "fairy_delusion": {
+      "name": "妖精のまどろみ",
+      "description": "紫色の波間から、詮索好きの視線が、そよ風に揺れる銀髪の輝きを捉える。もしあなたが金髪だったら、そうはならなかっただろうに。",
+      "condition": "Star of Wise Sea BのFairyのDelusionを入手した場所でFairyのDelusionになる"
     }
   },
   "mikan": {
@@ -12292,8 +12496,8 @@
       "condition": "END3を見る"
     },
     "projector_room_muzou": {
-      "name": "後悔のスライドショー",
-      "description": "自らの過ちを眺めている",
+      "name": "後悔の映写",
+      "description": "自らの過ちを目撃する",
       "condition": "投影に到達する"
     },
     "torso_effect": {
@@ -13679,8 +13883,8 @@
       "condition": "Ice TempleでFlightイベントを見る"
     },
     "ink_wash__iffect": {
-      "name": "モノクロのかわいこちゃん",
-      "description": "まばたきしてると見逃すよ",
+      "name": "You look a little dull",
+      "description": "Where did all your colour go? ",
       "condition": "すみぬきエフェクトを入手する、すでに入手している場合は、もう一度Steel Wildsの見つけた場所に行く。"
     },
     "name_isolated_house": {
@@ -13742,8 +13946,8 @@
       "condition": "げんしょくのエフェクトを入手する、すでに入手している場合はMonochrome Cityの見つけた場所に行く。"
     },
     "see_angel_monochrome": {
-      "name": "Shadow Angel",
-      "condition": "See the Angel event in Monochrome Islands"
+      "name": "影の天使",
+      "condition": "Monochrome IslandsでAngelイベントを見る"
     }
   },
   "oneshot": {
@@ -14196,8 +14400,8 @@
       "condition": "ラスタのエフェクトを入手する、すでに入手している場合はCannabis Plainsの見つけた場所に行く。"
     },
     "black_lake": {
-      "name": "貴方を愛しすぎた？",
-      "description": "巨大な湖の心は薬で黒く染まった",
+      "name": "\"Dream Sweet In Sea Major\"",
+      "description": "自らの絶望の湖に溺れ、それでも甘い夢を見る。",
       "condition": "Black Lakeに到達する"
     },
     "strange_tea_party": {
@@ -14426,9 +14630,14 @@
       "condition": "Noirの海岸のエリアに到達する"
     },
     "fish_bar_bioluminiscent": {
-      "name": "Drowning in my feelings",
-      "description": "You are the only fish in the sea for me",
-      "condition": "Visit the fish room in Bioluminiscent Ocean"
+      "name": "感情に溺れている",
+      "description": "私にとって、あなたは海の中にいるたった一匹の魚",
+      "condition": "Bioluminescent Oceanの魚の部屋に到達する"
+    },
+    "trauma_900": {
+      "name": "臨界点",
+      "description": "深く掘り下げれば掘り下げるほど、事態は悪化する。",
+      "condition": "Aitsuki's Roomでトラウマ値を900以上にしてイベントを見る"
     }
   },
   "okuri": {
@@ -14569,6 +14778,11 @@
       "name": "ぼくのオメガクールソード！",
       "description": "これは真の力のさんぷるだよ、へへへ……",
       "condition": "オメガソードを入手する(入手した場所の近くでオメガソードになる)"
+    },
+    "eyes_event_lightningtsuki_room": {
+      "name": "みんながみてる",
+      "description": "その大きな目で見つめるのをやめて！",
+      "condition": "誕生日の彼の部屋でイベントを見る"
     }
   },
   "space": {
@@ -14606,6 +14820,11 @@
       "name": "Phish",
       "description": "And now, time for your SUITABLY IRONIC PUNISHMENT!",
       "condition": "Get turned into a fish by the Genie in Space Funeral"
+    },
+    "blood_cavern": {
+      "name": "The other side of the Swamp",
+      "description": "Don't let your kindness kill you...",
+      "condition": "Enter the evil BLOOD cavern"
     }
   }
 }

@@ -35,6 +35,7 @@
 * Akxzii
 * AlfaDream
 * Amadeus
+* Amamo
 * Ame
 * AmeTokage
 * anglerfishchef
@@ -42,9 +43,11 @@
 * Anii
 * Animatic
 * Anju
+* anonww
 * Antarlik
 * ApeMan
 * Aring
+* AriTheMoth
 * arksynapse
 * aronek
 * Arumita
@@ -99,6 +102,7 @@
 * deadsquid
 * deg
 * denji9099
+* depipisthief
 * desktopghost
 * DolphinDan
 * DreamBird
@@ -148,6 +152,7 @@
 * Hyo
 * Iesu
 * Ivinous
+* Jaderabbit
 * Jameson
 * jams
 * JEAN
@@ -166,6 +171,7 @@
 * Kasatate
 * Kazecita
 * Kekwet
+* kirieshka
 * Kirieshka
 * KitsuneYume
 * klayfruit
@@ -268,6 +274,7 @@
 * Proselyte
 * Proton
 * psigh
+* punkitt
 * pureko
 * quowl
 * RadioNF
@@ -281,6 +288,8 @@
 * ribon996
 * Riqo
 * Risena
+* Rita
+* Rollenets
 * rooliette
 * Rooy
 * rosaregard
@@ -332,9 +341,13 @@
 * sugarbones
 * Sugarcan3333
 * summersn0w
+* sunoka
+* sylvonis
+* Sylvonis
 * systemaciel
 * taechan
 * taintedeve
+* takikomi
 * Takofuusen
 * talyis
 * Tamarindo
@@ -381,6 +394,7 @@
 * yayoimaika
 * YouArentDistorted
 * Youli
+* yukicao
 * Yumebako
 * Yuni
 * z1krispy
@@ -418,6 +432,7 @@
 
 * Fonvight
 * zakernichny
+* Veridian74
 
 ### Vietnamese
 
